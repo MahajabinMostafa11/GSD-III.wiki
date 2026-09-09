@@ -1,15 +1,23 @@
 ---
 type: source-summary
+title: "Publications GSD Corpus"
+description: "The 811-record bibliographic corpus of GSD-III literature this wiki is built from."
 up: "[[GSD-III]]"
 source: "raw sources/publications_gsd.json"
+ingestion_depth: abstract
 concept: "[[GSD-III]]"
 dependsOn: "[[Corpus-Curation-Pipeline]]"
 tags: [corpus, bibliography, literature-review]
+lifecycle: active
+sources: ["raw sources/publications_gsd.json"]
+updated: 2026-09-09
 ---
 
 # Publications GSD Corpus
 
 `raw sources/publications_gsd.json` is a bibliographic corpus of 811 publications on [GSD-III](GSD-III) ([*concept*](Edge-Types#concept)), assembled by triangulating Google Scholar, PubMed, and Web of Science and passing a subset through an LLM-based enrichment pass. All statistics below are from a direct script pass over the file on 2026-09-09 (811 records total).
+
+**No `evidence:` grade on this page.** This page describes the bibliographic corpus itself, not a study or clinical claim — the A–R evidence scale grades the strength of a piece of evidence, which doesn't apply to a dataset of citations. Every individual paper cited from this corpus carries its own evidence grade on the synthesis or source-summary page that cites it.
 
 ## Contribution
 

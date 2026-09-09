@@ -1,9 +1,16 @@
 ---
 type: source-summary
+title: "Cheng 2007 — AGL Ubiquitination Links Cori Disease and Lafora Disease"
+description: "AGL ubiquitination links the molecular mechanisms of Cori disease and Lafora disease."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1101/gad.1553207"
+ingestion_depth: abstract
 concept: "[[GSD-III]]"
 tags: [AGL, molecular-mechanism, ubiquitination, Lafora-disease]
+evidence: C
+lifecycle: stable
+sources: ["https://doi.org/10.1101/gad.1553207"]
+updated: 2026-09-09
 ---
 
 # Cheng 2007 — AGL Ubiquitination Links Cori Disease and Lafora Disease

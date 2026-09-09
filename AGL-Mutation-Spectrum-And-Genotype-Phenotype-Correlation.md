@@ -1,8 +1,14 @@
 ---
 type: synthesis
+title: "AGL Mutation Spectrum And Genotype-Phenotype Correlation"
+description: "What AGL genotype does and doesn't predict about GSD-III clinical severity, across population, mutation, and inheritance evidence."
 up: "[[Publications-GSD-Corpus]]"
 concept: "[[GSD-III]]"
 tags: [AGL, genotype-phenotype, synthesis]
+evidence: C
+lifecycle: active
+sources: ["raw sources/publications_gsd.json"]
+updated: 2026-09-09
 ---
 
 # AGL Mutation Spectrum And Genotype-Phenotype Correlation

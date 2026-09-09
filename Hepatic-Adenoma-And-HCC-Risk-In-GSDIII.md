@@ -1,8 +1,14 @@
 ---
 type: synthesis
+title: "Hepatic Adenoma And HCC Risk In GSD-III"
+description: "Liver-cancer risk in GSD-III: real but comparatively modest, and more visible with longer follow-up."
 up: "[[Publications-GSD-Corpus]]"
 concept: "[[GSD-III]]"
 tags: [hepatocellular-carcinoma, hepatocellular-adenoma, synthesis]
+evidence: C
+lifecycle: active
+sources: ["raw sources/publications_gsd.json"]
+updated: 2026-09-09
 ---
 
 # Hepatic Adenoma And HCC Risk In GSD-III

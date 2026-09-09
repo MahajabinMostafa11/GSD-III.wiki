@@ -1,10 +1,17 @@
 ---
 type: source-summary
+title: "Hindmarsh 1995 — Polycystic Ovaries in Hepatic GSD"
+description: "Polycystic ovaries and hyperinsulinism are prevalent in hepatic glycogen storage disease, including GSD-III."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1111/j.1365-2265.1995.tb02686.x"
+ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[Systemic-And-Endocrine-Complications-Of-GSDIII]]"
 tags: [PCOS, hyperinsulinism, endocrine, GSD-I]
+evidence: C
+lifecycle: stable
+sources: ["https://doi.org/10.1111/j.1365-2265.1995.tb02686.x"]
+updated: 2026-09-09
 ---
 
 # Hindmarsh 1995 — Polycystic Ovaries in Hepatic GSD

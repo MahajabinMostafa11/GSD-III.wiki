@@ -1,10 +1,17 @@
 ---
 type: source-summary
+title: "Hubert 2016 — GSD-III Natural History (ISGSDIII)"
+description: "The largest GSD-III natural-history cohort in this wiki (175 patients), covering diagnosis, genotype, management, and outcome."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1007/s10545-016-9932-2"
+ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: ["[[AGL-Mutation-Spectrum-And-Genotype-Phenotype-Correlation]]", "[[Cardiac-And-Muscle-Involvement-In-GSDIII]]", "[[Hepatic-Adenoma-And-HCC-Risk-In-GSDIII]]"]
 tags: [clinical-cohort, natural-history, ISGSDIII]
+evidence: B
+lifecycle: stable
+sources: ["https://doi.org/10.1007/s10545-016-9932-2"]
+updated: 2026-09-09
 ---
 
 # Hubert 2016 — GSD-III Natural History (ISGSDIII)

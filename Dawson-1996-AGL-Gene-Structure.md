@@ -1,10 +1,17 @@
 ---
 type: source-summary
+title: "Dawson 1996 — Structural Organization of the Human AGL Gene"
+description: "The AGL gene's full genomic structure and two tissue-specific promoters."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1006/geno.1996.0611"
+ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[AGL-Gene-And-Protein-Structure]]"
 tags: [AGL, gene-structure, promoter, tissue-specific-expression]
+evidence: C
+lifecycle: stable
+sources: ["https://doi.org/10.1006/geno.1996.0611"]
+updated: 2026-09-09
 ---
 
 # Dawson 1996 — Structural Organization of the Human AGL Gene

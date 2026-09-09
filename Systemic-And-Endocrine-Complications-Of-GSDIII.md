@@ -1,8 +1,14 @@
 ---
 type: synthesis
+title: "Systemic And Endocrine Complications Of GSD-III"
+description: "GSD-III complications outside the liver/cardiac/muscle triad: endocrine, bone, renal, growth, and more."
 up: "[[Publications-GSD-Corpus]]"
 concept: "[[GSD-III]]"
 tags: [endocrine, bone, renal, diabetes, synthesis]
+evidence: C
+lifecycle: active
+sources: ["raw sources/publications_gsd.json"]
+updated: 2026-09-09
 ---
 
 # Systemic And Endocrine Complications Of GSD-III

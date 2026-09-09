@@ -1,8 +1,14 @@
 ---
 type: synthesis
+title: "Diagnostic Approaches For GSD-III"
+description: "How GSD-III diagnosis shifted from invasive tissue biopsy toward blood-based genetic and biochemical testing."
 up: "[[Publications-GSD-Corpus]]"
 concept: "[[GSD-III]]"
 tags: [diagnosis, enzyme-assay, synthesis]
+evidence: C
+lifecycle: active
+sources: ["raw sources/publications_gsd.json"]
+updated: 2026-09-09
 ---
 
 # Diagnostic Approaches For GSD-III

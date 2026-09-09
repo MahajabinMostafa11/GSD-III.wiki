@@ -1,6 +1,9 @@
 ---
 type: index
-up: "[[WIKI-INDEX]]"
+title: "GSD-III Wiki Home"
+description: "Human-facing entry point and navigation for the GSD-III project wiki."
+lifecycle: active
+updated: 2026-09-09
 ---
 
 # GSD-III

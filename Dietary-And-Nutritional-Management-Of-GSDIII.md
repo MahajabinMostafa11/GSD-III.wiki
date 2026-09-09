@@ -1,8 +1,14 @@
 ---
 type: synthesis
+title: "Dietary And Nutritional Management Of GSD-III"
+description: "How GSD-III's dietary treatment recommendations shifted from carbohydrate-centric to higher-protein and ketogenic approaches."
 up: "[[Publications-GSD-Corpus]]"
 concept: "[[GSD-III]]"
 tags: [diet, nutrition, treatment, synthesis]
+evidence: C
+lifecycle: active
+sources: ["raw sources/publications_gsd.json"]
+updated: 2026-09-09
 ---
 
 # Dietary And Nutritional Management Of GSD-III

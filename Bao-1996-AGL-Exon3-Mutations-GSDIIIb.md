@@ -1,10 +1,17 @@
 ---
 type: source-summary
+title: "Bao 1996 — Exon 3 Mutations Distinguish GSD-IIIb from GSD-IIIa"
+description: "Exon 3 AGL mutations distinguish the muscle-sparing GSD-IIIb subtype from GSD-IIIa."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1172/JCI118799"
+ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: ["[[AGL-Gene-And-Protein-Structure]]", "[[AGL-Mutation-Spectrum-And-Genotype-Phenotype-Correlation]]", "[[Cardiac-And-Muscle-Involvement-In-GSDIII]]"]
 tags: [AGL, exon-3, GSD-IIIb, tissue-specific-expression]
+evidence: C
+lifecycle: stable
+sources: ["https://doi.org/10.1172/JCI118799"]
+updated: 2026-09-09
 ---
 
 # Bao 1996 — Exon 3 Mutations Distinguish GSD-IIIb from GSD-IIIa

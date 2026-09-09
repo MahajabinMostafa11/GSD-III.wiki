@@ -1,10 +1,17 @@
 ---
 type: source-summary
+title: "Trioche 1997 — Hepatocellular Adenomas in GSD-I and GSD-III"
+description: "Hepatocellular adenomas in a 43-patient GSD-I/III series, the most-cited paper in the pilot batch."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1097/00005176-199703000-00008"
+ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[Hepatic-Adenoma-And-HCC-Risk-In-GSDIII]]"
 tags: [hepatocellular-adenoma, GSD-I, long-term-follow-up]
+evidence: C
+lifecycle: stable
+sources: ["https://doi.org/10.1097/00005176-199703000-00008"]
+updated: 2026-09-09
 ---
 
 # Trioche 1997 — Hepatocellular Adenomas in GSD-I and GSD-III

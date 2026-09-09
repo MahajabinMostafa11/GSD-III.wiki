@@ -1,6 +1,10 @@
 ---
 type: index
+title: "Index — GSD-III"
+description: "Catalog of every wiki page, organized by category."
 up: "[[Home_GSD-III]]"
+lifecycle: active
+updated: 2026-09-09
 ---
 
 # Index — GSD-III

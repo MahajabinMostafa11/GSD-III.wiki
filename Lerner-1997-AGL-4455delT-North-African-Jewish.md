@@ -1,10 +1,17 @@
 ---
 type: source-summary
+title: "Lerner 1997 — 4455delT: A Founder AGL Mutation in North African Jewish GSD-IIIa"
+description: "A founder AGL mutation (4,455delT) prevalent in North African Jewish GSD-IIIa patients."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://pubmed.ncbi.nlm.nih.gov/9412782/"
+ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[AGL-Mutation-Spectrum-And-Genotype-Phenotype-Correlation]]"
 tags: [AGL, founder-mutation, population-genetics, GSD-IIIa]
+evidence: C
+lifecycle: stable
+sources: ["https://pubmed.ncbi.nlm.nih.gov/9412782/"]
+updated: 2026-09-09
 ---
 
 # Lerner 1997 — 4455delT: A Founder AGL Mutation in North African Jewish GSD-IIIa

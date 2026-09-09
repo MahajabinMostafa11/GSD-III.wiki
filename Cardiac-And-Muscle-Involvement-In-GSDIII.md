@@ -1,8 +1,14 @@
 ---
 type: synthesis
+title: "Cardiac And Muscle Involvement In GSD-III"
+description: "Cardiomyopathy and myopathy in GSD-III, by subtype, across six decades of evidence, including a disputed neuropathy question."
 up: "[[Publications-GSD-Corpus]]"
 concept: "[[GSD-III]]"
 tags: [cardiomyopathy, myopathy, synthesis]
+evidence: C
+lifecycle: active
+sources: ["raw sources/publications_gsd.json"]
+updated: 2026-09-09
 ---
 
 # Cardiac And Muscle Involvement In GSD-III

@@ -1,10 +1,17 @@
 ---
 type: source-summary
+title: "Mogahed — Low Bone Mineral Density in Children with GSD-III"
+description: "Low bone mineral density in a pediatric GSD-III cohort (low-confidence source metadata)."
 up: "[[Publications-GSD-Corpus]]"
 source: "raw sources/publications_gsd.json"
+ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[Cardiac-And-Muscle-Involvement-In-GSDIII]]"
 tags: [bone-mineral-density, vitamin-D, myopathy, low-confidence-metadata]
+evidence: D
+lifecycle: stable
+sources: ["raw sources/publications_gsd.json"]
+updated: 2026-09-09
 ---
 
 # Mogahed — Low Bone Mineral Density in Children with GSD-III

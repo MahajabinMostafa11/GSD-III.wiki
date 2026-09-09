@@ -1,10 +1,17 @@
 ---
 type: source-summary
+title: "Demo 2007 — Hepatocellular Carcinoma as a Long-Term GSD-III Complication"
+description: "A single-center case series asking whether hepatocellular carcinoma is a real long-term GSD-III complication."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1016/j.jhep.2006.09.022"
+ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[Hepatic-Adenoma-And-HCC-Risk-In-GSDIII]]"
 tags: [hepatocellular-carcinoma, liver-cirrhosis, long-term-complication]
+evidence: C
+lifecycle: stable
+sources: ["https://doi.org/10.1016/j.jhep.2006.09.022"]
+updated: 2026-09-09
 ---
 
 # Demo 2007 — Hepatocellular Carcinoma as a Long-Term GSD-III Complication

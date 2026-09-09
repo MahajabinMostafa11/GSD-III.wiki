@@ -1,8 +1,14 @@
 ---
 type: synthesis
+title: "AGL Gene And Protein Structure"
+description: "AGL's molecular identity, gene/protein structure, tissue-specific expression, and protein turnover, synthesized across the literature."
 up: "[[Publications-GSD-Corpus]]"
 concept: "[[GSD-III]]"
 tags: [AGL, molecular-biology, synthesis]
+evidence: C
+lifecycle: active
+sources: ["raw sources/publications_gsd.json"]
+updated: 2026-09-09
 ---
 
 # AGL Gene And Protein Structure

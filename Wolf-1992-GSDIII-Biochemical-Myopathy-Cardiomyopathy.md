@@ -1,10 +1,17 @@
 ---
 type: source-summary
+title: "Wolf 1992 — Biochemical Subtype Predicts Myopathy and Cardiomyopathy in GSD-III"
+description: "Biochemical subtype (tissue enzyme presence) predicts myopathy and cardiomyopathy risk in GSD-III."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.7326/0003-4819-116-11-896"
+ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: ["[[Cardiac-And-Muscle-Involvement-In-GSDIII]]", "[[AGL-Mutation-Spectrum-And-Genotype-Phenotype-Correlation]]"]
 tags: [myopathy, cardiomyopathy, GSD-IIIb, GSD-IIId, biochemical-subtype]
+evidence: C
+lifecycle: stable
+sources: ["https://doi.org/10.7326/0003-4819-116-11-896"]
+updated: 2026-09-09
 ---
 
 # Wolf 1992 — Biochemical Subtype Predicts Myopathy and Cardiomyopathy in GSD-III

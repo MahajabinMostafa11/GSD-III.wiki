@@ -1,7 +1,11 @@
 ---
 type: index
+title: "Edge Types"
+description: "The typed-edge predicate vocabulary used in this wiki's frontmatter and inline annotations."
 up: "[[SCHEMA_GSD-III]]"
 tags: [conventions, vocabulary, kg]
+lifecycle: active
+updated: 2026-09-09
 ---
 
 # Edge Types

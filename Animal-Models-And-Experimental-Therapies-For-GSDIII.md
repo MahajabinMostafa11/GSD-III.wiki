@@ -1,8 +1,14 @@
 ---
 type: synthesis
+title: "Animal Models And Experimental Therapies For GSD-III"
+description: "Animal and cell models of GSD-III and the experimental (non-dietary) therapies tested in them."
 up: "[[Publications-GSD-Corpus]]"
 concept: "[[GSD-III]]"
 tags: [animal-model, gene-therapy, experimental-therapy, synthesis]
+evidence: C
+lifecycle: active
+sources: ["raw sources/publications_gsd.json"]
+updated: 2026-09-09
 ---
 
 # Animal Models And Experimental Therapies For GSD-III

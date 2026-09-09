@@ -1,10 +1,17 @@
 ---
 type: source-summary
+title: "Sannier 2011 — Ketogenic/High-Protein Diet for GSD-III Cardiomyopathy"
+description: "A single-patient case report of ketogenic/high-protein diet improving GSD-III cardiomyopathy."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1203/PDR.0b013e318232154f"
+ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[Cardiac-And-Muscle-Involvement-In-GSDIII]]"
 tags: [cardiomyopathy, ketogenic-diet, case-report, treatment]
+evidence: D
+lifecycle: stable
+sources: ["https://doi.org/10.1203/PDR.0b013e318232154f"]
+updated: 2026-09-09
 ---
 
 # Sannier 2011 — Ketogenic/High-Protein Diet for GSD-III Cardiomyopathy

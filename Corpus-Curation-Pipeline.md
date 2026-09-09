@@ -1,14 +1,21 @@
 ---
 type: concept
+title: "Corpus Curation Pipeline"
+description: "The record schema and quality-control methodology used to triangulate this wiki's bibliographic corpus."
 up: "[[Publications-GSD-Corpus]]"
 feedsInto: "[[Publications-GSD-Corpus]]"
 tags: [corpus, methodology, literature-review]
 hub: true
+lifecycle: active
+sources: ["raw sources/publications_gsd.json"]
+updated: 2026-09-09
 ---
 
 # Corpus Curation Pipeline
 
 This page documents the record schema and quality-control fields the [Publications GSD Corpus](Publications-GSD-Corpus) ([*feedsInto*](Edge-Types#feedsInto)) uses to triangulate multi-source bibliographic search results into one deduplicated, quality-flagged dataset.
+
+**No `evidence:` grade on this page.** This page describes a curation methodology, not a clinical or mechanistic claim about GSD-III itself — the A–R evidence scale doesn't map onto a description of how records were deduplicated and quality-flagged.
 
 ## Three-source triangulation
 

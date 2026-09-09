@@ -1,10 +1,17 @@
 ---
 type: source-summary
+title: "Fahiminiya 2014 — WES in Consanguineous Qatari Families Reclassifies a GSD-III Diagnosis"
+description: "Whole-exome sequencing reclassifies a suspected GSD-III diagnosis as GSD9C in a consanguineous Qatari family."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1111/cge.12280"
+ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[Corpus-Curation-Pipeline]]"
 tags: [differential-diagnosis, whole-exome-sequencing, misdiagnosis, consanguinity]
+evidence: C
+lifecycle: stable
+sources: ["https://doi.org/10.1111/cge.12280"]
+updated: 2026-09-09
 ---
 
 # Fahiminiya 2014 — WES in Consanguineous Qatari Families Reclassifies a GSD-III Diagnosis

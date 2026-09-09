@@ -1,10 +1,17 @@
 ---
 type: source-summary
+title: "Enghild 1992 — Molecular Cloning of Human Muscle AGL cDNA"
+description: "The first cloning of human muscle AGL cDNA."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://pubmed.ncbi.nlm.nih.gov/1374391/"
+ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[AGL-Gene-And-Protein-Structure]]"
 tags: [AGL, cDNA-cloning, molecular-biology]
+evidence: C
+lifecycle: stable
+sources: ["https://pubmed.ncbi.nlm.nih.gov/1374391/"]
+updated: 2026-09-09
 ---
 
 # Enghild 1992 — Molecular Cloning of Human Muscle AGL cDNA

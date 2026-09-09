@@ -1,10 +1,15 @@
 ---
 type: entity
+title: "GSD-III"
+description: "Glycogen Storage Disease Type III (Cori/Forbes disease), an AGL debranching-enzyme deficiency with liver, cardiac, and muscle involvement."
 up: "[[Home_GSD-III]]"
 ontology_id: MONDO:0009291
 ontology_label: glycogen storage disease III
 tags: [disease, metabolic-disorder, glycogen-storage-disease]
 hub: true
+lifecycle: stable
+sources: ["raw sources/publications_gsd.json"]
+updated: 2026-09-09
 ---
 
 # GSD-III

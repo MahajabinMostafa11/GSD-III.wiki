@@ -1,10 +1,17 @@
 ---
 type: source-summary
+title: "Weinstein 2008 — Liver Transplantation in GSD: When It Is (and Isn't) Warranted"
+description: "When liver transplantation is (and isn't) warranted for GSD, including GSD-III specifically."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1111/j.1399-3046.2007.00803.x"
+ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[Hepatic-Adenoma-And-HCC-Risk-In-GSDIII]]"
 tags: [liver-transplantation, treatment, GSD-I, GSD-IV]
+evidence: C
+lifecycle: stable
+sources: ["https://doi.org/10.1111/j.1399-3046.2007.00803.x"]
+updated: 2026-09-09
 ---
 
 # Weinstein 2008 — Liver Transplantation in GSD: When It Is (and Isn't) Warranted
