@@ -7,7 +7,7 @@ tags: [hepatocellular-carcinoma, hepatocellular-adenoma, synthesis]
 
 # Hepatic Adenoma And HCC Risk In GSD-III
 
-Four papers in this wiki's pilot batch trace an evolving picture of liver-cancer risk in GSD-III — a real risk, but a comparatively modest one, that became more visible with longer follow-up.
+Sixteen papers in this wiki trace an evolving picture of liver-cancer risk in GSD-III — a real risk, but a comparatively modest one, that became more visible with longer follow-up.
 
 ## The evidence, in chronological (not risk) order
 
@@ -33,6 +33,14 @@ Two more corpus papers add further data points on how common liver tumors/severe
 
 - **Oterdoom, Van Buuren & Verweij 2015** (*Journal of Gastrointestinal and Liver Diseases*, [doi:10.15403/jgld.2014.1121.244.had](https://doi.org/10.15403/jgld.2014.1121.244.had), PMID 26697579): a 63-year-old GSD-III patient developed recurrent HCC in the presence of multiple liver adenomas but **no underlying cirrhosis and no metabolic disturbance resembling GSD**. Every other HCC case in this cluster (Demo 2007, Ballarin 2000, Meerman 1997) occurred alongside cirrhosis — this is the first documented exception, raising the possibility of a direct adenoma-to-carcinoma pathway in GSD-III (as already recognized in GSD-I) independent of cirrhosis. This is a genuine revision to this synthesis's working model, not just an additional data point: "surveillance because cirrhosis raises HCC risk" is not the same claim as "surveillance because GSD-III itself raises HCC risk," and this case supports the broader, more cautious claim.
 - **Fellows, Atkinson & Toghill 1983** (*Journal of Clinical Pathology*, [doi:10.1136/jcp.36.4.431](https://doi.org/10.1136/jcp.36.4.431), PMID 6572629): 2 adult GSD-III cases, one with cirrhosis — among the earliest documented adult GSD-III liver disease cases, and a data point for how long the "cirrhosis is possible" observation has existed without changing routine practice until much later reviews (Smith 2019, Oterdoom 2015) pushed for systematic surveillance.
+
+## Further evidence: transplant outcomes, a fatal case, and a subtype hypothesis
+
+- **Zobeiri 2017** (*International Journal of Organ Transplantation Medicine*, PMID 29321839; no DOI recorded): a 40-year-old man with GSD-IIIa, liver cirrhosis, and significant muscle weakness had a **good outcome** from liver transplantation up to 28 months of follow-up, despite the progressive myopathy that made the transplant's expected benefit uncertain beforehand.
+- **Ishige-Wada, Kondo & Murase 2013** (*Clinica Chimica Acta*, [doi:10.1016/j.cca.2013.05.007](https://doi.org/10.1016/j.cca.2013.05.007), PMID 23688858), cited in more depth on [AGL Mutation Spectrum And Genotype Phenotype Correlation](AGL-Mutation-Spectrum-And-Genotype-Phenotype-Correlation): a GSD-IIIa patient with 2 novel AGL mutations and liver cirrhosis was successfully treated with living-donor liver transplantation — a third successful transplant outcome in this cluster, alongside Meerman 1997 and Zobeiri 2017.
+- **Tanaka, Kobayashi & Imadachi 1995**, also cited on [Cardiac And Muscle Involvement In GSD-III](Cardiac-And-Muscle-Involvement-In-GSDIII): a case of cirrhosis plus hypertrophic cardiomyopathy prompted the authors to hypothesize that involvement of one vs. the other AGL catalytic site (transferase vs. glucosidase), or differing tissue-specific expression, might determine which GSD-III patients develop cirrhosis resembling GSD-IV's — a hypothesis, not something this wiki's corpus confirms elsewhere.
+- **Chihara, Sugio & Matsushita 1998** (*Internal Medicine*, [doi:10.2169/internalmedicine.37.1055](https://doi.org/10.2169/internalmedicine.37.1055), PMID 9932641): a 45-year-old woman with GSD-IIIa **died** of esophageal variceal hemorrhage secondary to cirrhosis-driven portal hypertension — a fatal outcome distinct from HCC itself, and a reminder that cirrhosis in GSD-III carries its own mortality risk (variceal bleeding) independent of malignant transformation.
+- **Al-Bahlani et al. 2023** (*Pediatric Transplantation*, [doi:10.1111/petr.14603](https://doi.org/10.1111/petr.14603), PMID 37658594): primarily a case series on domino liver transplantation for maple syrup urine disease, in which one of twelve domino-recipient pairs had GSD-III as the underlying indication — included here only because it is the sole domino-transplant data point touching GSD-III in this corpus, not because the paper is substantively about GSD-III.
 
 ## Conclusion (the tension, stated rather than flattened)
 
