@@ -3,6 +3,7 @@ type: concept
 up: "[[Publications-GSD-Corpus]]"
 feedsInto: "[[Publications-GSD-Corpus]]"
 tags: [corpus, methodology, literature-review]
+hub: true
 ---
 
 # Corpus Curation Pipeline
@@ -23,6 +24,16 @@ Two independent boolean+reason pairs exist for downstream curation, distinct in 
 The distinction matters for any future filtering: `needs_review == True` should route to a human/LLM triage step, while `corpus_excluded == True` should be a hard filter from downstream analysis. Neither has been exercised yet, so any wiki page or query treating the current corpus as "fully triaged" would be overstating what the data supports.
 
 This is not a hypothetical concern: [Fahiminiya 2014](Fahiminiya-2014-WES-Qatar-GSD9C-Misdiagnosis) documents a real case where a patient with an initial clinical diagnosis of GSD-III was reclassified as GSD9C (a different enzyme deficiency, PHKG2 not AGL) once whole-exome sequencing was performed — that paper carries a `supports` edge to this page for exactly this reason. A corpus built from clinical-diagnosis-era literature can plausibly include records like this — cases whose original GSD-III label was later corrected in the literature or would be corrected today — which is exactly the failure mode the `needs_review` flag exists to catch once a triage pass runs.
+
+## Corpus recall imprecision (a second, distinct quality concern)
+
+`needs_review` above is about *misdiagnosis* — a record correctly about GSD-III whose underlying diagnosis later proved wrong. A related but distinct problem is *recall imprecision*: a keyword-driven literature search pulling in records that are not really about GSD-III at all. Three examples surfaced while processing this corpus: **Nelson 1984** (a maize/plant-biology paper about a homologous debranching-enzyme deficiency in corn, matched on "debranching enzyme deficiency" with no connection to the human disease), **Lange 1980** (a GSD type Ib mechanism paper that used a GSD-III patient's tissue only as one of three comparison specimens), and **Cocjin 1994** (about GSD type IV, not III). None of these are `needs_review` candidates in the misdiagnosis sense — they are not wrong about a GSD-III diagnosis, they are simply not substantively about GSD-III. This wiki does not give them dedicated GSD-III source-summary pages for that reason; they are noted here as a corpus-quality observation rather than silently treated as GSD-III evidence anywhere else in this wiki.
+
+This page is marked `hub: true`: every synthesis page's citation-scaling note links here, and this page is not expected to individually link back to each one — see the Index for the full list of synthesis pages that reference this policy.
+
+## Citation scaling for large batches
+
+As the paper count ingested into this wiki grows past the original 13-paper pilot, not every paper gets its own `type: source-summary` page. A paper whose full contribution is captured as evidence for one (or more) `type: synthesis` page is cited there directly — author names, year, journal, DOI/PMID, and the specific fact it contributes — rather than given a separate page whose only content would duplicate what the synthesis page already says. A paper only gets its own page when its contribution does not fit any existing or new synthesis theme (see [Hindmarsh 1995](Hindmarsh-1995-Polycystic-Ovaries-Hepatic-GSD) for an example: the only paper on GSD-III reproductive/endocrine complications ingested so far, with no second paper yet to synthesize it with). This keeps every ingested paper accounted for somewhere in the wiki without requiring hundreds of thin, duplicative pages.
 
 ## LLM enrichment (`claude_enrichment`)
 

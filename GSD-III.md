@@ -23,14 +23,23 @@ The disease's literature base is tracked as the [Publications GSD Corpus](Public
 
 This page is marked `hub: true`: every paper page in the corpus carries a `concept` edge pointing here, and this page is not expected to enumerate each one individually in return (that would duplicate the [Publications GSD Corpus](Publications-GSD-Corpus) paper listing and the Index). See the Index or the corpus page for the full paper catalog; this page links only to the synthesis pages and the corpus/pipeline pages directly.
 
-## Findings from the literature (pilot batch)
+## Findings from the literature
 
-A pilot batch of 13 corpus papers has been read in full and synthesized into four recurring-finding pages, each drawing on multiple independent papers rather than any single one:
+The corpus has been read and synthesized into recurring-finding pages, each drawing on multiple independent papers rather than any single one:
 
-- [AGL Gene And Protein Structure](AGL-Gene-And-Protein-Structure) — the gene's genomic organization and tissue-specific isoforms
+- [AGL Gene And Protein Structure](AGL-Gene-And-Protein-Structure) — the gene's genomic organization, tissue-specific isoforms, and protein structure
 - [AGL Mutation Spectrum And Genotype Phenotype Correlation](AGL-Mutation-Spectrum-And-Genotype-Phenotype-Correlation) — which genotype features do (and don't) predict clinical course
-- [Cardiac And Muscle Involvement In GSD-III](Cardiac-And-Muscle-Involvement-In-GSDIII) — cardiomyopathy/myopathy risk by subtype
+- [Cardiac And Muscle Involvement In GSD-III](Cardiac-And-Muscle-Involvement-In-GSDIII) — cardiomyopathy/myopathy risk by subtype, and how it progresses with age
 - [Hepatic Adenoma And HCC Risk In GSD-III](Hepatic-Adenoma-And-HCC-Risk-In-GSDIII) — liver cancer risk, and how the evidence for it grew with follow-up time
+- [Dietary And Nutritional Management Of GSD-III](Dietary-And-Nutritional-Management-Of-GSDIII) — how treatment guidance shifted from carbohydrate-centric feeding toward higher-protein and ketogenic approaches
+- [Diagnostic Approaches For GSD-III](Diagnostic-Approaches-For-GSDIII) — the shift from tissue biopsy toward blood-sample and genetic testing
+- [Animal Models And Experimental Therapies For GSD-III](Animal-Models-And-Experimental-Therapies-For-GSDIII) — mouse and canine models and the experimental (non-dietary) therapies tested in them
+
+Some findings do not yet have a second paper to synthesize with and stand alone instead: [Hindmarsh 1995](Hindmarsh-1995-Polycystic-Ovaries-Hepatic-GSD) (reproductive/endocrine complications) and [Fahiminiya 2014](Fahiminiya-2014-WES-Qatar-GSD9C-Misdiagnosis) (a documented GSD3-to-GSD9C misdiagnosis, relevant to corpus quality).
+
+## General reviews of GSD-III (in the context of all glycogen storage diseases)
+
+Several broad reviews of the glycogen storage disease family ground this page's basic description in real citations rather than uncited domain knowledge: Ozen 2007 (*World Journal of Gastroenterology*, PMID 17552001) and its 2023 update by Gumus & Ozen (same journal, PMID 37476587) both give the GSD-IIIa (liver+muscle) vs. IIIb (liver-only) split and an overall GSD incidence of 1 per 20,000–43,000 live births; Wolfsdorf & Holm 1999 (*Endocrinology and Metabolism Clinics of North America*, PMID 10609121) is the source for the "hypoglycaemia risk diminishes with age, liver shrinks at puberty, but cirrhosis/myopathy/cardiomyopathy can still develop in adulthood" framing; Angelini 2015 (*BBA — Molecular Basis of Disease*, PMID 24997454) situates GSD-III (as Cori disease) among the broader spectrum of metabolic myopathies. None of these four has its own wiki page — see [Corpus Curation Pipeline](Corpus-Curation-Pipeline) for why.
 
 ## See also
 
@@ -40,3 +49,7 @@ A pilot batch of 13 corpus papers has been read in full and synthesized into fou
 - [AGL Mutation Spectrum And Genotype Phenotype Correlation](AGL-Mutation-Spectrum-And-Genotype-Phenotype-Correlation)
 - [Cardiac And Muscle Involvement In GSD-III](Cardiac-And-Muscle-Involvement-In-GSDIII)
 - [Hepatic Adenoma And HCC Risk In GSD-III](Hepatic-Adenoma-And-HCC-Risk-In-GSDIII)
+- [Dietary And Nutritional Management Of GSD-III](Dietary-And-Nutritional-Management-Of-GSDIII)
+- [Diagnostic Approaches For GSD-III](Diagnostic-Approaches-For-GSDIII)
+- [Animal Models And Experimental Therapies For GSD-III](Animal-Models-And-Experimental-Therapies-For-GSDIII)
+- [Hindmarsh 1995](Hindmarsh-1995-Polycystic-Ovaries-Hepatic-GSD)

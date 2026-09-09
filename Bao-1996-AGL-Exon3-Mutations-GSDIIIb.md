@@ -46,3 +46,4 @@ DOI: [10.1172/JCI118799](https://doi.org/10.1172/JCI118799) · PMID: 8755644.
 - [Dawson 1996](Dawson-1996-AGL-Gene-Structure) — the structural explanation for the tissue-specific expression this paper observes
 - [Wolf 1992](Wolf-1992-GSDIII-Biochemical-Myopathy-Cardiomyopathy) — the biochemical counterpart to this paper's genotype finding
 - [Lerner 1997](Lerner-1997-AGL-4455delT-North-African-Jewish) — a different, IIIa-associated founder mutation
+- [Diagnostic Approaches For GSD-III](Diagnostic-Approaches-For-GSDIII) — this paper's exon 3 finding is also the basis for diagnosing GSD-IIIb from a blood sample rather than a muscle biopsy

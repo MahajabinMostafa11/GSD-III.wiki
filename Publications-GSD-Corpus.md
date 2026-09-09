@@ -50,17 +50,19 @@ The mechanics of how the triangulation, overlap categorization, and enrichment a
 
 This corpus is the raw material for the `scripts/kg/lookup-ontology-term.py` ontology-binding workflow (project repo's `ontology-binding` skill) and for any future per-record or per-theme wiki pages (e.g. subtype-specific literature synthesis, if the `keywords` field is later mined).
 
-## Individual paper pages (pilot batch)
+## Individual paper pages and synthesis coverage
 
-704 of the 811 records have a usable abstract (>20 characters); 107 are title/author-only stubs. As a pilot, 13 of those 704 — chosen for citation count and topical diversity — have been given their own `type: source-summary` page, and 4 recurring findings across them have been consolidated into `type: synthesis` pages rather than repeated on each paper's page. The remaining ~691 abstracted records do not yet have dedicated pages; scaling the pilot to more of the corpus is future work, not implied by anything on this page.
+704 of the 811 records have a usable abstract (>20 characters); 107 are title/author-only stubs. Every processed record ends up in one of three places: (a) cited as evidence inside a `type: synthesis` page alongside other papers making a related claim, (b) given its own `type: source-summary` page when its contribution doesn't fit any synthesis theme, or (c) flagged as a corpus recall-imprecision case on [Corpus Curation Pipeline](Corpus-Curation-Pipeline) when it isn't substantively about GSD-III at all. As of this ingest, 53 of the 704 abstracted records have been processed this way (the original 13-paper pilot plus a first 40-record scaled batch); the remaining ~651 are being worked through in further batches of the same ingest — see `log_GSD-III.md` for progress.
 
-Paper pages (grouped by which synthesis page they feed, where applicable):
+Dedicated paper pages (`type: source-summary`):
 
 - **AGL gene/protein structure**: [Enghild 1992](Enghild-1992-AGL-cDNA-Cloning), [Dawson 1996](Dawson-1996-AGL-Gene-Structure), [Bao 1996](Bao-1996-AGL-Exon3-Mutations-GSDIIIb), [Cheng 2007](Cheng-2007-AGL-Ubiquitination-Cori-Lafora) (related, not folded in) → [AGL Gene And Protein Structure](AGL-Gene-And-Protein-Structure)
 - **Genotype-phenotype correlation**: [Wolf 1992](Wolf-1992-GSDIII-Biochemical-Myopathy-Cardiomyopathy), [Bao 1996](Bao-1996-AGL-Exon3-Mutations-GSDIIIb), [Lerner 1997](Lerner-1997-AGL-4455delT-North-African-Jewish), [Hubert 2016](Hubert-2016-GSDIII-Natural-History) → [AGL Mutation Spectrum And Genotype Phenotype Correlation](AGL-Mutation-Spectrum-And-Genotype-Phenotype-Correlation)
 - **Cardiac/muscle involvement**: [Wolf 1992](Wolf-1992-GSDIII-Biochemical-Myopathy-Cardiomyopathy), [Bao 1996](Bao-1996-AGL-Exon3-Mutations-GSDIIIb), [Mogahed](Mogahed-Low-BMD-GSDIII), [Sannier 2011](Sannier-2011-Ketogenic-Diet-GSDIII-Cardiomyopathy), [Hubert 2016](Hubert-2016-GSDIII-Natural-History) → [Cardiac And Muscle Involvement In GSD-III](Cardiac-And-Muscle-Involvement-In-GSDIII)
 - **Hepatic adenoma/HCC risk**: [Trioche 1997](Trioche-1997-Hepatocellular-Adenomas-GSD-I-III), [Demo 2007](Demo-2007-GSDIII-Hepatocellular-Carcinoma), [Weinstein 2008](Weinstein-2008-Liver-Transplantation-GSD), [Hubert 2016](Hubert-2016-GSDIII-Natural-History) → [Hepatic Adenoma And HCC Risk In GSD-III](Hepatic-Adenoma-And-HCC-Risk-In-GSDIII)
-- **Standalone (no consolidation yet)**: [Fahiminiya 2014](Fahiminiya-2014-WES-Qatar-GSD9C-Misdiagnosis) — a documented GSD3-to-GSD9C misdiagnosis reclassification, cited on [Corpus Curation Pipeline](Corpus-Curation-Pipeline) as a real-world precedent for the `needs_review` flag
+- **Standalone (no matching theme yet)**: [Fahiminiya 2014](Fahiminiya-2014-WES-Qatar-GSD9C-Misdiagnosis) (misdiagnosis precedent for `needs_review`), [Hindmarsh 1995](Hindmarsh-1995-Polycystic-Ovaries-Hepatic-GSD) (reproductive/endocrine complications)
+
+Synthesis pages populated mostly or entirely from author/year/DOI citations rather than dedicated pages (see [Corpus Curation Pipeline](Corpus-Curation-Pipeline) for why): [Dietary And Nutritional Management Of GSD-III](Dietary-And-Nutritional-Management-Of-GSDIII), [Diagnostic Approaches For GSD-III](Diagnostic-Approaches-For-GSDIII), [Animal Models And Experimental Therapies For GSD-III](Animal-Models-And-Experimental-Therapies-For-GSDIII).
 
 ## Quotes worth keeping
 
