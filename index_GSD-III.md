@@ -19,4 +19,8 @@ Catalog of all wiki pages, organized by category.
 ## Concepts
 - [Corpus Curation Pipeline](Corpus-Curation-Pipeline) — three-source triangulation, needs_review/corpus_excluded quality flags, and LLM-based venue/peer-review enrichment methodology
 
+## Reference
+- [SCHEMA](SCHEMA_GSD-III) — wiki conventions, frontmatter, and maintenance operations
+- [Edge-Types](Edge-Types) — the 16-predicate typed-edge vocabulary for frontmatter and inline annotations
+
 <!-- Add pages here as the wiki grows -->
