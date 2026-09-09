@@ -75,6 +75,10 @@ Two more historical case reports round out the earliest characterization era: **
 
 - **Ikeda, Makino & Matsubara 2023** (*Glycoconjugate Journal*, DOI/PMID not recorded), from the same research group as Uno 2024 and Carry 2026 above: using defined fluorogenic biantennary dextrins, found the *prevailing* model of how GDE's two catalytic activities sequentially process the phosphorylase-limit branch is incomplete — 4-alpha-glucanotransferase's actual donor/acceptor substrate behavior differs from the textbook mechanism, and the enzyme's debranching activity toward real glycogen substrate increases when longer linear maltooligosaccharide chains are present in the reaction. This is a genuine revision to the field's basic biochemical model of the reaction GDE performs, not merely a new measurement tool — this wiki flags it as such rather than treating it as one more confirmatory substrate-specificity study alongside Uno 2024's.
 
+## An earlier substrate-specificity precursor
+
+- **Yamamoto, Watanabe & Makino 2009** (*Journal of Biochemistry*, [doi:10.1093/jb.mvp012](https://doi.org/10.1093/jb.mvp012), PMID none recorded): from the same Osaka research group behind Uno 2024, Ikeda 2023, and Carry 2026 above, examined the activator-binding site for 4-alpha-glucanotransferase in porcine liver GDE using fluorogenic dextrins — the earliest paper in this specific substrate-specificity research lineage, establishing the methodology the group's later human-enzyme work builds on.
+
 ## Where this intersects with the project
 
 This is the molecular-mechanism substrate for [Cardiac And Muscle Involvement In GSD-III](Cardiac-And-Muscle-Involvement-In-GSDIII) (why IIIb spares muscle) and for [AGL Mutation Spectrum And Genotype Phenotype Correlation](AGL-Mutation-Spectrum-And-Genotype-Phenotype-Correlation) (why genotype maps, imperfectly, to subtype).
