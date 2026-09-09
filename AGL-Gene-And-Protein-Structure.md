@@ -79,6 +79,10 @@ Two more historical case reports round out the earliest characterization era: **
 
 - **Yamamoto, Watanabe & Makino 2009** (*Journal of Biochemistry*, [doi:10.1093/jb.mvp012](https://doi.org/10.1093/jb.mvp012), PMID none recorded): from the same Osaka research group behind Uno 2024, Ikeda 2023, and Carry 2026 above, examined the activator-binding site for 4-alpha-glucanotransferase in porcine liver GDE using fluorogenic dextrins — the earliest paper in this specific substrate-specificity research lineage, establishing the methodology the group's later human-enzyme work builds on.
 
+## The foundational catalytic-residue discovery
+
+- **Nakayama, Tabata & Yamamoto 2001** (*Journal of Biological Chemistry*, DOI/PMID not recorded): using site-directed mutagenesis on yeast GDE, identified the specific catalytic residues for each of AGL's two activities — Asp-535, Glu-564, and Asp-670 for transferase activity; Asp-1086 and Asp-1147 for glucosidase activity — demonstrating the two activities are structurally independent, located at different sites on the same polypeptide. This is the foundational biochemical discovery underlying every later disease-mutation-to-enzyme-activity correlation in this cluster (Cheng 2009's carbohydrate-binding-domain findings, Gokcay 2009's R1147G isolated-glucosidase-deficiency mutation, Fateen 2009's L620P isolated-transferase-deficiency mutation) — those clinical mutations make mechanistic sense precisely because this paper first mapped which residues belong to which activity.
+
 ## Where this intersects with the project
 
 This is the molecular-mechanism substrate for [Cardiac And Muscle Involvement In GSD-III](Cardiac-And-Muscle-Involvement-In-GSDIII) (why IIIb spares muscle) and for [AGL Mutation Spectrum And Genotype Phenotype Correlation](AGL-Mutation-Spectrum-And-Genotype-Phenotype-Correlation) (why genotype maps, imperfectly, to subtype).
