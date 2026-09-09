@@ -7,7 +7,7 @@ tags: [hepatocellular-carcinoma, hepatocellular-adenoma, synthesis]
 
 # Hepatic Adenoma And HCC Risk In GSD-III
 
-Nineteen papers in this wiki trace an evolving picture of liver-cancer risk in GSD-III — a real risk, but a comparatively modest one, that became more visible with longer follow-up.
+Twenty-three-plus papers in this wiki (script-verified count, see [index_GSD-III](index_GSD-III)) trace an evolving picture of liver-cancer risk in GSD-III — a real risk, but a comparatively modest one, that became more visible with longer follow-up.
 
 ## The evidence, in chronological (not risk) order
 
