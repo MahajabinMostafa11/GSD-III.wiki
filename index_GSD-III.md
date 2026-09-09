@@ -31,14 +31,14 @@ Catalog of all wiki pages, organized by category.
 - [Hindmarsh 1995](Hindmarsh-1995-Polycystic-Ovaries-Hepatic-GSD) — polycystic ovaries and hyperinsulinism in hepatic GSD, standalone (no matching second paper yet)
 
 ## Syntheses
-- [AGL Gene And Protein Structure](AGL-Gene-And-Protein-Structure) — gene/cDNA/protein structure, tissue-specific expression, and protein turnover/autophagy, from 11 papers
-- [AGL Mutation Spectrum And Genotype Phenotype Correlation](AGL-Mutation-Spectrum-And-Genotype-Phenotype-Correlation) — what genotype does and doesn't predict, from 16 papers
-- [Cardiac And Muscle Involvement In GSD-III](Cardiac-And-Muscle-Involvement-In-GSDIII) — cardiomyopathy/myopathy by subtype, from 20 papers
-- [Hepatic Adenoma And HCC Risk In GSD-III](Hepatic-Adenoma-And-HCC-Risk-In-GSDIII) — liver cancer risk evolving with follow-up time, from 9 papers
-- [Dietary And Nutritional Management Of GSD-III](Dietary-And-Nutritional-Management-Of-GSDIII) — treatment guidance shift from carbohydrate-centric to higher-protein/ketogenic/lipid/fructose approaches, from 9 papers
-- [Diagnostic Approaches For GSD-III](Diagnostic-Approaches-For-GSDIII) — shift from tissue biopsy toward blood/genetic testing, from 7 papers
-- [Animal Models And Experimental Therapies For GSD-III](Animal-Models-And-Experimental-Therapies-For-GSDIII) — mouse/canine models and experimental therapies, from 8 papers
-- [Systemic And Endocrine Complications Of GSD-III](Systemic-And-Endocrine-Complications-Of-GSDIII) — reproductive endocrinology, bone density, renal function, and diabetes, from 7 papers
+- [AGL Gene And Protein Structure](AGL-Gene-And-Protein-Structure) — gene/cDNA/protein structure, tissue-specific expression, and protein turnover/autophagy, from 14 papers
+- [AGL Mutation Spectrum And Genotype Phenotype Correlation](AGL-Mutation-Spectrum-And-Genotype-Phenotype-Correlation) — what genotype does and doesn't predict, from 23 papers
+- [Cardiac And Muscle Involvement In GSD-III](Cardiac-And-Muscle-Involvement-In-GSDIII) — cardiomyopathy/myopathy by subtype, from 25 papers
+- [Hepatic Adenoma And HCC Risk In GSD-III](Hepatic-Adenoma-And-HCC-Risk-In-GSDIII) — liver cancer risk evolving with follow-up time (including HCC without cirrhosis), from 11 papers
+- [Dietary And Nutritional Management Of GSD-III](Dietary-And-Nutritional-Management-Of-GSDIII) — treatment guidance shift from carbohydrate-centric to higher-protein/ketogenic/lipid/fructose approaches, from 13 papers
+- [Diagnostic Approaches For GSD-III](Diagnostic-Approaches-For-GSDIII) — shift from tissue biopsy toward blood/genetic testing, from 14 papers
+- [Animal Models And Experimental Therapies For GSD-III](Animal-Models-And-Experimental-Therapies-For-GSDIII) — mouse/canine/rat models and 6 distinct experimental therapy strategies, from 12 papers
+- [Systemic And Endocrine Complications Of GSD-III](Systemic-And-Endocrine-Complications-Of-GSDIII) — reproductive endocrinology and pregnancy, bone density, renal function, growth, and diabetes, from 12 papers
 
 ## Concepts
 - [Corpus Curation Pipeline](Corpus-Curation-Pipeline) — three-source triangulation, needs_review/corpus_excluded quality flags, and LLM-based venue/peer-review enrichment methodology
