@@ -32,15 +32,15 @@ Catalog of all wiki pages, organized by category.
 
 ## Syntheses
 - [AGL Gene And Protein Structure](AGL-Gene-And-Protein-Structure) — gene/cDNA/protein structure, tissue-specific expression, and protein turnover/autophagy, from 26 papers
-- [AGL Mutation Spectrum And Genotype Phenotype Correlation](AGL-Mutation-Spectrum-And-Genotype-Phenotype-Correlation) — what genotype does and doesn't predict, from 84 papers
-- [Cardiac And Muscle Involvement In GSD-III](Cardiac-And-Muscle-Involvement-In-GSDIII) — cardiomyopathy/myopathy by subtype, incl. a disputed neuropathy question, from 56+ papers
+- [AGL Mutation Spectrum And Genotype Phenotype Correlation](AGL-Mutation-Spectrum-And-Genotype-Phenotype-Correlation) — what genotype does and doesn't predict, from 87 papers
+- [Cardiac And Muscle Involvement In GSD-III](Cardiac-And-Muscle-Involvement-In-GSDIII) — cardiomyopathy/myopathy by subtype, incl. a disputed neuropathy question, from 61+ papers
 - [Hepatic Adenoma And HCC Risk In GSD-III](Hepatic-Adenoma-And-HCC-Risk-In-GSDIII) — liver cancer risk evolving with follow-up time (including HCC without cirrhosis, a proposed lysosomal-glycophagy mechanism, and a post-transplant myopathy caveat), from 29 papers
-- [Dietary And Nutritional Management Of GSD-III](Dietary-And-Nutritional-Management-Of-GSDIII) — treatment guidance shift from carbohydrate-centric to higher-protein/ketogenic/lipid/fructose approaches, incl. the cluster's two randomized trials and a new gut-microbiome thread, from 40+ papers
-- [Diagnostic Approaches For GSD-III](Diagnostic-Approaches-For-GSDIII) — shift from tissue biopsy toward blood/genetic testing, incl. a near-universal urinary biomarker and a disputed facial-phenotype claim, from 46 papers
-- [Animal Models And Experimental Therapies For GSD-III](Animal-Models-And-Experimental-Therapies-For-GSDIII) — mouse/canine/rat/hiPSC/nematode models, 8 distinct experimental therapy strategies, and 1 combination, from 29 papers
-- [Systemic And Endocrine Complications Of GSD-III](Systemic-And-Endocrine-Complications-Of-GSDIII) — reproductive endocrinology/pregnancy, bone, renal, growth, diabetes, blood pressure, pulmonary/ocular/CNS/pancreatic involvement, dental manifestations, erythrocyte-membrane findings, and a disputed atherosclerosis-risk question, from 42+ papers
+- [Dietary And Nutritional Management Of GSD-III](Dietary-And-Nutritional-Management-Of-GSDIII) — treatment guidance shift from carbohydrate-centric to higher-protein/ketogenic/lipid/fructose approaches, incl. the cluster's two randomized trials and a new gut-microbiome thread, from 42+ papers
+- [Diagnostic Approaches For GSD-III](Diagnostic-Approaches-For-GSDIII) — shift from tissue biopsy toward blood/genetic testing, incl. a near-universal urinary biomarker and a disputed facial-phenotype claim, from 50 papers
+- [Animal Models And Experimental Therapies For GSD-III](Animal-Models-And-Experimental-Therapies-For-GSDIII) — mouse/canine/rat/hiPSC/nematode models, 8 distinct experimental therapy strategies, and 1 combination, from 30 papers
+- [Systemic And Endocrine Complications Of GSD-III](Systemic-And-Endocrine-Complications-Of-GSDIII) — reproductive endocrinology/pregnancy, bone, renal, growth, diabetes, blood pressure, pulmonary/ocular/CNS/pancreatic involvement, dental manifestations, erythrocyte-membrane findings, and a disputed atherosclerosis-risk question, from 45+ papers
 
-Paper counts above are from a direct script pass counting distinct PMIDs and dedicated-page links per synthesis page (2026-09-09, refreshed after batch 15), not hand-tallied. Counts are conservative lower bounds where a cited paper has no PMID or DOI recorded in the corpus.
+Paper counts above are from a direct script pass counting distinct PMIDs and dedicated-page links per synthesis page (2026-09-09, refreshed after batch 16), not hand-tallied. Counts are conservative lower bounds where a cited paper has no PMID or DOI recorded in the corpus.
 
 ## Concepts
 - [Corpus Curation Pipeline](Corpus-Curation-Pipeline) — three-source triangulation, needs_review/corpus_excluded quality flags, and LLM-based venue/peer-review enrichment methodology
