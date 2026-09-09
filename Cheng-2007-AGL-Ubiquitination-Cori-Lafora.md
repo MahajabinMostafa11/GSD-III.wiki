@@ -23,7 +23,7 @@ The G1448R AGL variant cannot bind glycogen and is unstable, but that instabilit
 
 ## Where this intersects with the project
 
-This is the only protein-regulation-level paper in the pilot batch, distinct from the gene-structural-characterization work on [AGL Gene And Protein Structure](AGL-Gene-And-Protein-Structure) (that page covers gene/cDNA structure; this paper covers post-translational protein stability and turnover) — related in subject but not folded into that synthesis, since it evidences a different kind of claim (regulation, not structure).
+This is the only protein-regulation-level paper in the pilot batch, distinct from the gene-structural-characterization work on [AGL Gene And Protein Structure](AGL-Gene-And-Protein-Structure) (that page covers gene/cDNA structure; this paper covers post-translational protein stability and turnover, in its "Protein turnover and autophagy" section) — related in subject but not folded into that synthesis, since it evidences a different kind of claim (regulation, not structure). A later corpus paper, Cheng, Saltiel & Omichi 2009, studies this same G1448R variant again alongside three other missense mutations and connects it to [AGL Mutation Spectrum And Genotype Phenotype Correlation](AGL-Mutation-Spectrum-And-Genotype-Phenotype-Correlation).
 
 ## Quote
 

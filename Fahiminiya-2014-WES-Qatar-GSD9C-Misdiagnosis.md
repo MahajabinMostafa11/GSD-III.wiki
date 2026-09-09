@@ -38,3 +38,4 @@ DOI: [10.1111/cge.12280](https://doi.org/10.1111/cge.12280) · PMID: 24102521.
 - [Publications GSD Corpus](Publications-GSD-Corpus)
 - [GSD-III](GSD-III)
 - [Corpus Curation Pipeline](Corpus-Curation-Pipeline) — where this paper's misdiagnosis example is cited as a rationale for the `needs_review` flag
+- [Diagnostic Approaches For GSD-III](Diagnostic-Approaches-For-GSDIII) — cites Djordjevic 2018 as a smaller-scale echo of this paper's point that sequencing, not clinical impression, resolves GSD subtype

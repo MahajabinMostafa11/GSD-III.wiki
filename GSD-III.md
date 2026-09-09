@@ -34,12 +34,13 @@ The corpus has been read and synthesized into recurring-finding pages, each draw
 - [Dietary And Nutritional Management Of GSD-III](Dietary-And-Nutritional-Management-Of-GSDIII) — how treatment guidance shifted from carbohydrate-centric feeding toward higher-protein and ketogenic approaches
 - [Diagnostic Approaches For GSD-III](Diagnostic-Approaches-For-GSDIII) — the shift from tissue biopsy toward blood-sample and genetic testing
 - [Animal Models And Experimental Therapies For GSD-III](Animal-Models-And-Experimental-Therapies-For-GSDIII) — mouse and canine models and the experimental (non-dietary) therapies tested in them
+- [Systemic And Endocrine Complications Of GSD-III](Systemic-And-Endocrine-Complications-Of-GSDIII) — reproductive endocrinology, bone density, renal function, and diabetes
 
-Some findings do not yet have a second paper to synthesize with and stand alone instead: [Hindmarsh 1995](Hindmarsh-1995-Polycystic-Ovaries-Hepatic-GSD) (reproductive/endocrine complications) and [Fahiminiya 2014](Fahiminiya-2014-WES-Qatar-GSD9C-Misdiagnosis) (a documented GSD3-to-GSD9C misdiagnosis, relevant to corpus quality).
+[Fahiminiya 2014](Fahiminiya-2014-WES-Qatar-GSD9C-Misdiagnosis) (a documented GSD3-to-GSD9C misdiagnosis) remains a standalone finding, relevant to corpus quality rather than clinical synthesis.
 
 ## General reviews of GSD-III (in the context of all glycogen storage diseases)
 
-Several broad reviews of the glycogen storage disease family ground this page's basic description in real citations rather than uncited domain knowledge: Ozen 2007 (*World Journal of Gastroenterology*, PMID 17552001) and its 2023 update by Gumus & Ozen (same journal, PMID 37476587) both give the GSD-IIIa (liver+muscle) vs. IIIb (liver-only) split and an overall GSD incidence of 1 per 20,000–43,000 live births; Wolfsdorf & Holm 1999 (*Endocrinology and Metabolism Clinics of North America*, PMID 10609121) is the source for the "hypoglycaemia risk diminishes with age, liver shrinks at puberty, but cirrhosis/myopathy/cardiomyopathy can still develop in adulthood" framing; Angelini 2015 (*BBA — Molecular Basis of Disease*, PMID 24997454) situates GSD-III (as Cori disease) among the broader spectrum of metabolic myopathies. None of these four has its own wiki page — see [Corpus Curation Pipeline](Corpus-Curation-Pipeline) for why.
+Several broad reviews of the glycogen storage disease family ground this page's basic description in real citations rather than uncited domain knowledge: Ozen 2007 (*World Journal of Gastroenterology*, PMID 17552001) and its 2023 update by Gumus & Ozen (same journal, PMID 37476587) both give the GSD-IIIa (liver+muscle) vs. IIIb (liver-only) split and an overall GSD incidence of 1 per 20,000–43,000 live births; Wolfsdorf & Holm 1999 (*Endocrinology and Metabolism Clinics of North America*, PMID 10609121) is the source for the "hypoglycaemia risk diminishes with age, liver shrinks at puberty, but cirrhosis/myopathy/cardiomyopathy can still develop in adulthood" framing; Angelini 2015 (*BBA — Molecular Basis of Disease*, PMID 24997454) situates GSD-III (as Cori disease) among the broader spectrum of metabolic myopathies; Berling, Ronzitti & Wahbi 2021 (*Journal of Inherited Metabolic Disease*, PMID 33368379) is a more recent, GSD-III-specific narrative review focused on neuromuscular, cardiac, and therapeutic aspects (rather than the broader all-GSD-types framing of the other four). None of these five has its own wiki page — see [Corpus Curation Pipeline](Corpus-Curation-Pipeline) for why.
 
 ## See also
 
@@ -52,4 +53,5 @@ Several broad reviews of the glycogen storage disease family ground this page's 
 - [Dietary And Nutritional Management Of GSD-III](Dietary-And-Nutritional-Management-Of-GSDIII)
 - [Diagnostic Approaches For GSD-III](Diagnostic-Approaches-For-GSDIII)
 - [Animal Models And Experimental Therapies For GSD-III](Animal-Models-And-Experimental-Therapies-For-GSDIII)
-- [Hindmarsh 1995](Hindmarsh-1995-Polycystic-Ovaries-Hepatic-GSD)
+- [Systemic And Endocrine Complications Of GSD-III](Systemic-And-Endocrine-Complications-Of-GSDIII)
+- [Fahiminiya 2014](Fahiminiya-2014-WES-Qatar-GSD9C-Misdiagnosis)

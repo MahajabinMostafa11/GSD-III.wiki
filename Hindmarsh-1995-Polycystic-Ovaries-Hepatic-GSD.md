@@ -3,12 +3,13 @@ type: source-summary
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1111/j.1365-2265.1995.tb02686.x"
 concept: "[[GSD-III]]"
+supports: "[[Systemic-And-Endocrine-Complications-Of-GSDIII]]"
 tags: [PCOS, hyperinsulinism, endocrine, GSD-I]
 ---
 
 # Hindmarsh 1995 — Polycystic Ovaries in Hepatic GSD
 
-Hindmarsh & Lee, "The prevalence of polycystic ovaries in the hepatic glycogen storage diseases: its association with hyperinsulinism" (*Clinical Endocrinology*, 1995, [doi:10.1111/j.1365-2265.1995.tb02686.x](https://doi.org/10.1111/j.1365-2265.1995.tb02686.x), PMID 7634500, 46 citations) is the only paper in this wiki addressing reproductive/endocrine complications of GSD-III, and does not yet have a matching second paper to synthesize with — it stands alone rather than being forced into an existing theme.
+Hindmarsh & Lee, "The prevalence of polycystic ovaries in the hepatic glycogen storage diseases: its association with hyperinsulinism" (*Clinical Endocrinology*, 1995, [doi:10.1111/j.1365-2265.1995.tb02686.x](https://doi.org/10.1111/j.1365-2265.1995.tb02686.x), PMID 7634500, 46 citations) was originally ingested as a standalone finding with no matching theme. A later batch surfaced enough further endocrine/bone/renal papers to justify [Systemic And Endocrine Complications Of GSD-III](Systemic-And-Endocrine-Complications-Of-GSDIII) ([*supports*](Edge-Types#supports)), so this page's finding is now also consolidated there alongside a corroborating paper (Lee & Leonard 1995) — exactly the "fold into a new synthesis" path [Corpus Curation Pipeline](Corpus-Curation-Pipeline)'s citation-scaling policy anticipated for standalone pages.
 
 ## Contribution
 
@@ -23,7 +24,7 @@ A cross-sectional study of 27 patients (13 GSD-Ia, 14 GSD-III) plus 9 normal adu
 
 ## Where this intersects with the project
 
-This finding does not fit any of this wiki's existing synthesis themes (hepatic/HCC risk, cardiac/muscle, genotype-phenotype, gene/protein structure, diet, diagnostics, animal models) — it is a distinct organ system (reproductive/endocrine) not otherwise represented. If a future ingest surfaces a second paper on GSD-III reproductive or endocrine complications, this page should be folded into a new synthesis rather than staying solitary indefinitely. This is exactly the "standalone page" case [Corpus Curation Pipeline](Corpus-Curation-Pipeline) describes under its citation-scaling policy.
+See [Systemic And Endocrine Complications Of GSD-III](Systemic-And-Endocrine-Complications-Of-GSDIII) for the fuller picture, including an independent corroboration of this paper's central finding.
 
 ## Quote
 
@@ -35,5 +36,6 @@ DOI: [10.1111/j.1365-2265.1995.tb02686.x](https://doi.org/10.1111/j.1365-2265.19
 
 ## See also
 
+- [Systemic And Endocrine Complications Of GSD-III](Systemic-And-Endocrine-Complications-Of-GSDIII)
 - [GSD-III](GSD-III)
 - [Publications GSD Corpus](Publications-GSD-Corpus)

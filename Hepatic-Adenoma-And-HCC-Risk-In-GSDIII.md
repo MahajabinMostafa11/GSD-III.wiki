@@ -24,6 +24,11 @@ Three more corpus papers add an important complication: liver disease can be sev
 - **Smith, Mavis & Kishnani 2019** (*Genetics in Medicine*, [doi:10.1038/s41436-019-0561-7](https://doi.org/10.1038/s41436-019-0561-7), PMID 31263214): in 26 pediatric GSD-III patients (23 IIIa, 3 IIIb), 6 of 7 patients biopsied at a median age of 1.25 years already had **severe liver fibrosis**, even as aminotransferases and other injury markers declined significantly with age (p<0.001) — direct evidence that the well-known "liver enzymes normalize with age" pattern in GSD-III does not mean the underlying liver disease is resolving; the authors explicitly call for systematic biochemical/radiological monitoring rather than relying on falling enzyme levels as reassurance.
 - **Wolf & Coleman 1992** (*Journal of Inherited Metabolic Disease* — a different 1992 Wolf paper from the one already in this wiki's pilot batch, [doi:10.1007/BF01800225](https://doi.org/10.1007/BF01800225), PMID 1293383): in 13 patients, serum liver enzymes (AST/ALT/LDH/ALP) were markedly elevated in infancy and declined around puberty alongside decreasing liver size, yet periportal fibrosis and micronodular cirrhosis were still histologically present during childhood — an earlier, smaller-scale version of the same enzyme-normalization-without-resolution pattern Smith 2019 later confirmed at larger scale.
 
+Two more corpus papers add further data points on how common liver tumors/severe disease actually are:
+
+- **Ballarin, Annese & Servidei 2000** (*Journal of Clinical Gastroenterology*, [doi:10.1097/00004836-200007000-00020](https://doi.org/10.1097/00004836-200007000-00020), PMID 10914784): a single adult GSD-IIIa case progressing from fibrosis to cirrhosis to HCC; the paper's own literature count at the time was only **8 cirrhosis cases and 2 HCC cases** ever described in GSD-III — a useful historical marker of how rare confirmed HCC still was as of 2000, shortly after Demo 2007's larger series changed that picture.
+- **Mather, Owens & Dicks-Mireaux 1994** (*British Journal of Radiology*, [doi:10.1259/0007-1285-67-803-1062](https://doi.org/10.1259/0007-1285-67-803-1062), PMID 7820397): hepatic ultrasound in 24 GSD-III patients found marked parenchymal changes in 25% (6/24), and 1 adult GSD-III patient (vs. 6 GSD-I patients) had a hepatic tumor among 70 patients studied across GSD types — a lower tumor rate than Trioche 1997's 25% adenoma figure, though the two studies measure different things (any hepatic tumor on ultrasound vs. adenoma specifically confirmed).
+
 ## Conclusion (the tension, stated rather than flattened)
 
 These four papers are not contradictory, but they emphasize different things: Trioche (1997) and Demo (2007) — the same research lineage a decade apart — show HCC risk becoming visible with longer follow-up (absent in the shorter 1997 window, confirmed at 2/45 by 2007), which argues for continued lifelong surveillance regardless of symptoms. Weinstein (2008) and Hubert (2016), looking at the disease more broadly, both frame liver disease as real but comparatively minor next to GSD-III's other systemic complications (cardiac, muscular) and next to GSD-I/IV's liver burden. This wiki holds both readings rather than resolving them into one number: **surveillance is warranted because HCC is a real, accumulating risk with age; transplantation is rarely warranted because liver disease alone is not the dominant morbidity in most GSD-IIIa patients.**
@@ -32,7 +37,7 @@ Two further complications from the wider corpus sharpen this picture rather than
 
 ## Where this intersects with the project
 
-Complements [Cardiac And Muscle Involvement In GSD-III](Cardiac-And-Muscle-Involvement-In-GSDIII) as the other major organ-system morbidity thread in this pilot batch.
+Complements [Cardiac And Muscle Involvement In GSD-III](Cardiac-And-Muscle-Involvement-In-GSDIII) and [Systemic And Endocrine Complications Of GSD-III](Systemic-And-Endocrine-Complications-Of-GSDIII) as organ-system morbidity threads documented separately because their evidence draws on mostly distinct papers. Rigoldi 2020's high-fat dietary intervention, cited on [Dietary And Nutritional Management Of GSD-III](Dietary-And-Nutritional-Management-Of-GSDIII), explicitly flags HCC risk as a long-term monitoring concern for that approach.
 
 ## See also
 
@@ -41,5 +46,7 @@ Complements [Cardiac And Muscle Involvement In GSD-III](Cardiac-And-Muscle-Invol
 - [Hubert 2016](Hubert-2016-GSDIII-Natural-History)
 - [Weinstein 2008](Weinstein-2008-Liver-Transplantation-GSD)
 - [Cardiac And Muscle Involvement In GSD-III](Cardiac-And-Muscle-Involvement-In-GSDIII)
+- [Systemic And Endocrine Complications Of GSD-III](Systemic-And-Endocrine-Complications-Of-GSDIII)
+- [Dietary And Nutritional Management Of GSD-III](Dietary-And-Nutritional-Management-Of-GSDIII)
 - [GSD-III](GSD-III)
 - [Publications GSD Corpus](Publications-GSD-Corpus)
