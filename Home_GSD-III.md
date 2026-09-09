@@ -14,12 +14,12 @@ Welcome to the project wiki. This is an LLM-maintained knowledge base that grows
 
 ## Categories
 
-<!-- As top-level categories emerge in index_GSD-III.md, mirror their
-     headers here with 1-3 representative links per category. This is a
-     curated human-facing nav surface, not a comprehensive catalog —
-     leave that to the Index. -->
+### Entities
+- [GSD-III](GSD-III) — the disease this project tracks
 
-*No categories yet. Add them here as the wiki grows.*
+### Literature
+- [Publications GSD Corpus](Publications-GSD-Corpus) — the 811-record bibliographic corpus
+- [Corpus Curation Pipeline](Corpus-Curation-Pipeline) — how that corpus is triangulated and quality-checked
 
 ## Getting Started
 
