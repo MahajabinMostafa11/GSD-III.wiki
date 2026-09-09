@@ -7,7 +7,7 @@ tags: [diet, nutrition, treatment, synthesis]
 
 # Dietary And Nutritional Management Of GSD-III
 
-Twenty-five papers in this wiki trace how GSD-III's dietary treatment recommendation shifted over time — from carbohydrate-centric feeding toward higher-protein and, more recently, ketogenic approaches — and one review's explicit warning that maintaining normal blood sugar alone is not enough.
+Twenty-eight papers in this wiki trace how GSD-III's dietary treatment recommendation shifted over time — from carbohydrate-centric feeding toward higher-protein and, more recently, ketogenic approaches — and one review's explicit warning that maintaining normal blood sugar alone is not enough.
 
 ## The evolving picture
 
@@ -49,6 +49,12 @@ This wiki's pilot batch already covers [Sannier 2011](Sannier-2011-Ketogenic-Die
 - **Rossi, Derks & Gruenert et al. 2025** (*Journal of Inherited Metabolic Disease*, [doi:10.1002/jimd.70040](https://doi.org/10.1002/jimd.70040), PMID 40360288): a formal consensus statement (114 healthcare providers, 148 patients/caregivers, 28+21 countries) reached agreement on 12 of 16 CGM-related statements for liver GSDs, endorsing CGM as standard of care while noting reimbursement remains a practical barrier — the field's most current, most broadly-endorsed statement on glucose monitoring specifically.
 - **Grunert, Rossi & Derks 2025** (*Molecular Genetics and Metabolism*, [doi:10.1016/j.ymgme.2025.109129](https://doi.org/10.1016/j.ymgme.2025.109129), PMID 40435569): a companion international survey (67 respondents, 28 countries, ~2650 liver-GSD patients) found significant center-to-center variation in monitoring parameters and treatment approaches for liver GSDs **despite** guidelines like Cano 2023's existing — direct evidence that a published national guideline does not by itself standardize practice internationally, and a call for standardized outcome measures across centers.
 - **Van Teeffelen-Heithoff, Schmidt & Ullrich 1988** (*Acta Paediatrica Scandinavica*, [doi:10.1111/j.1651-2227.1988.tb10695.x](https://doi.org/10.1111/j.1651-2227.1988.tb10695.x), PMID 3134793): 3 GSD-III patients (of 7 total patients across GSD-I/III/pyruvate carboxylase deficiency) were successfully switched from continuous nocturnal gastric drip feeding to nocturnal uncooked-cornstarch-in-yogurt feeding, with unchanged clinical/laboratory findings over up to 30 months — an early demonstration that cornstarch is a viable, more convenient substitute for continuous tube feeding specifically, distinct from Balistreri 1990's and Greene 1987's focus on cornstarch as *initial* therapy.
+
+## Further evidence: two more CGM studies and a general ketogenic-diet review
+
+- **Agarwala, Malik & Kalaivani 2025** (*Journal of Pediatric Gastroenterology and Nutrition*, [doi:10.1002/jpn3.12391](https://doi.org/10.1002/jpn3.12391), PMID 39487091): a pre-post CGM study in 20 Asian Indian GSD children (3 GSD-III) found CGM-guided dietary adjustment significantly reduced hypoglycemia duration in all patients re-tested, with improved height/BMI in GSD-I and GSD-III patients — real-world evidence CGM-guided adjustment (not just monitoring) can change outcomes, complementing Venema 2024's more diagnostic use of CGM.
+- **Akin, Goksoy & Kumru Akin 2025** (*Journal of Pediatric Endocrinology and Metabolism*, [doi:10.1515/jpem-2024-0597](https://doi.org/10.1515/jpem-2024-0597), PMID 40056050): CGM in 5 GSD-III patients (of 12 total) confirmed growth retardation and universal fatty liver/hepatomegaly despite nutritional intake matching guideline recommendations — evidence that following dietary guidelines does not guarantee normal growth outcomes, a specific instance of the broader "guidelines don't standardize outcomes" point Grunert 2025 makes above.
+- **Gokcay, San & Gökçay 2024** (*Clinical and Experimental Health Sciences*, PMID none recorded): a general review of ketogenic-diet interventions across inborn errors of metabolism, noting favorable but only case-report/small-series-level evidence for myopathic glycogen storage diseases — a broader-scope echo of this cluster's own conclusion that ketogenic/high-fat approaches remain preliminarily evidenced.
 
 ## Conclusion (honestly scoped)
 
