@@ -22,6 +22,8 @@ Two independent boolean+reason pairs exist for downstream curation, distinct in 
 
 The distinction matters for any future filtering: `needs_review == True` should route to a human/LLM triage step, while `corpus_excluded == True` should be a hard filter from downstream analysis. Neither has been exercised yet, so any wiki page or query treating the current corpus as "fully triaged" would be overstating what the data supports.
 
+This is not a hypothetical concern: [Fahiminiya 2014](Fahiminiya-2014-WES-Qatar-GSD9C-Misdiagnosis) documents a real case where a patient with an initial clinical diagnosis of GSD-III was reclassified as GSD9C (a different enzyme deficiency, PHKG2 not AGL) once whole-exome sequencing was performed — that paper carries a `supports` edge to this page for exactly this reason. A corpus built from clinical-diagnosis-era literature can plausibly include records like this — cases whose original GSD-III label was later corrected in the literature or would be corrected today — which is exactly the failure mode the `needs_review` flag exists to catch once a triage pass runs.
+
 ## LLM enrichment (`claude_enrichment`)
 
 A subset of records (220 of 811, per the current snapshot) carry a `claude_enrichment` object produced by feeding the record's metadata to an LLM (`model: claude-sonnet-4-6` in every populated record observed) to classify:
@@ -37,3 +39,4 @@ This is judgment-call metadata, not ground truth — `likely_peer_reviewed` is a
 
 - [Publications GSD Corpus](Publications-GSD-Corpus) — the dataset this pipeline produces, with current record counts
 - [GSD-III](GSD-III) — the disease the corpus is about
+- [Fahiminiya 2014](Fahiminiya-2014-WES-Qatar-GSD9C-Misdiagnosis) — the misdiagnosis-reclassification precedent behind the `needs_review` flag

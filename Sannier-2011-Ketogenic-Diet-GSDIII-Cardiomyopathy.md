@@ -1,0 +1,38 @@
+---
+type: source-summary
+up: "[[Publications-GSD-Corpus]]"
+source: "https://doi.org/10.1203/PDR.0b013e318232154f"
+concept: "[[GSD-III]]"
+supports: "[[Cardiac-And-Muscle-Involvement-In-GSDIII]]"
+tags: [cardiomyopathy, ketogenic-diet, case-report, treatment]
+---
+
+# Sannier 2011 — Ketogenic/High-Protein Diet for GSD-III Cardiomyopathy
+
+Sannier, De Lonlay, Arnoux, et al., "Successful treatment of severe cardiomyopathy in glycogen storage disease type III with D,L-3-hydroxybutyrate, ketogenic and high-protein diet" (*Pediatric Research*, 2011, [doi:10.1203/PDR.0b013e318232154f](https://doi.org/10.1203/PDR.0b013e318232154f), PMID 21857385, 113 citations) is a single-patient case report of an experimental treatment for GSD-III cardiomyopathy.
+
+## Contribution
+
+Standard GSD-III treatment (frequent high-carbohydrate meals) has no effect on cardiomyopathy. This report describes a 2-month-old infant with familial GSD-III complicated by cardiomyopathy (whose sibling had already died of the same complication at 11 months) treated instead with synthetic ketone bodies (D,L-3-hydroxybutyrate), a 2:1 ketogenic diet, and a high-protein diet to favor gluconeogenesis over glycolysis.
+
+## Key finding (single patient, 24-month follow-up)
+
+Echocardiography showed cardiomyopathy improvement at 24 months on this regimen, with growth and liver size remaining normal, no observed side effects, and blood glucose/insulin staying within normal ranges. The authors are explicit that this is one case and needs confirmation in more patients.
+
+## Where this intersects with the project
+
+This is the pilot batch's only treatment-intervention paper for cardiac involvement, complementing the cohort- and mechanism-level cardiac findings on [Cardiac And Muscle Involvement In GSD-III](Cardiac-And-Muscle-Involvement-In-GSDIII) ([*supports*](Edge-Types#supports)) with a concrete (if single-patient, unreplicated-at-scale) therapeutic approach.
+
+## Quote
+
+> "These findings show that synthetic ketone bodies as well as low-carbohydrate, high-lipid, and high-protein diet may be a more beneficial therapeutic choice for GSD III patients with cardiomyopathy. These encouraging data need to be confirmed in more GSD III patients."
+
+## Link to the source
+
+DOI: [10.1203/PDR.0b013e318232154f](https://doi.org/10.1203/PDR.0b013e318232154f) · PMID: 21857385.
+
+## See also
+
+- [Publications GSD Corpus](Publications-GSD-Corpus)
+- [GSD-III](GSD-III)
+- [Cardiac And Muscle Involvement In GSD-III](Cardiac-And-Muscle-Involvement-In-GSDIII)

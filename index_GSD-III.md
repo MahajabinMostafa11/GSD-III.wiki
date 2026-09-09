@@ -15,6 +15,25 @@ Catalog of all wiki pages, organized by category.
 
 ## Source summaries
 - [Publications GSD Corpus](Publications-GSD-Corpus) — 811-record bibliographic corpus of GSD-III literature (Google Scholar/PubMed/Web of Science, 1959–2026)
+- [Hubert 2016](Hubert-2016-GSDIII-Natural-History) — 175-patient ISGSDIII natural-history cohort; largest paper in the pilot batch
+- [Fahiminiya 2014](Fahiminiya-2014-WES-Qatar-GSD9C-Misdiagnosis) — WES reclassifies a GSD3 diagnosis as GSD9C; precedent for the `needs_review` flag
+- [Sannier 2011](Sannier-2011-Ketogenic-Diet-GSDIII-Cardiomyopathy) — case report: ketogenic/high-protein diet improves GSD-III cardiomyopathy
+- [Weinstein 2008](Weinstein-2008-Liver-Transplantation-GSD) — liver transplantation rarely warranted for GSD-IIIa specifically
+- [Cheng 2007](Cheng-2007-AGL-Ubiquitination-Cori-Lafora) — AGL ubiquitination links Cori disease and Lafora disease mechanistically
+- [Demo 2007](Demo-2007-GSDIII-Hepatocellular-Carcinoma) — HCC confirmed in 2/45 patients in a single-center series
+- [Lerner 1997](Lerner-1997-AGL-4455delT-North-African-Jewish) — 4,455delT founder AGL mutation in North African Jewish GSD-IIIa
+- [Trioche 1997](Trioche-1997-Hepatocellular-Adenomas-GSD-I-III) — hepatic adenomas in 25% of a 43-patient GSD-I/III series, most-cited paper in the pilot batch
+- [Dawson 1996](Dawson-1996-AGL-Gene-Structure) — AGL gene's 85 kb/35-exon structure and two tissue-specific promoters
+- [Bao 1996](Bao-1996-AGL-Exon3-Mutations-GSDIIIb) — exon 3 mutations distinguish GSD-IIIb from GSD-IIIa
+- [Wolf 1992](Wolf-1992-GSDIII-Biochemical-Myopathy-Cardiomyopathy) — biochemical subtype predicts myopathy/cardiomyopathy
+- [Enghild 1992](Enghild-1992-AGL-cDNA-Cloning) — first cloning of human muscle AGL cDNA
+- [Mogahed](Mogahed-Low-BMD-GSDIII) — low bone mineral density in a pediatric GSD-III cohort (weak metadata, flagged)
+
+## Syntheses
+- [AGL Gene And Protein Structure](AGL-Gene-And-Protein-Structure) — gene/cDNA structure and tissue-specific expression, from 3 papers
+- [AGL Mutation Spectrum And Genotype Phenotype Correlation](AGL-Mutation-Spectrum-And-Genotype-Phenotype-Correlation) — what genotype does and doesn't predict, from 4 papers
+- [Cardiac And Muscle Involvement In GSD-III](Cardiac-And-Muscle-Involvement-In-GSDIII) — cardiomyopathy/myopathy by subtype, from 5 papers
+- [Hepatic Adenoma And HCC Risk In GSD-III](Hepatic-Adenoma-And-HCC-Risk-In-GSDIII) — liver cancer risk evolving with follow-up time, from 4 papers
 
 ## Concepts
 - [Corpus Curation Pipeline](Corpus-Curation-Pipeline) — three-source triangulation, needs_review/corpus_excluded quality flags, and LLM-based venue/peer-review enrichment methodology

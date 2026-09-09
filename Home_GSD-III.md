@@ -20,6 +20,12 @@ Welcome to the project wiki. This is an LLM-maintained knowledge base that grows
 ### Literature
 - [Publications GSD Corpus](Publications-GSD-Corpus) — the 811-record bibliographic corpus
 - [Corpus Curation Pipeline](Corpus-Curation-Pipeline) — how that corpus is triangulated and quality-checked
+- [Hubert 2016](Hubert-2016-GSDIII-Natural-History) — the 175-patient natural-history cohort, largest paper ingested so far
+
+### Syntheses
+- [AGL Mutation Spectrum And Genotype Phenotype Correlation](AGL-Mutation-Spectrum-And-Genotype-Phenotype-Correlation)
+- [Cardiac And Muscle Involvement In GSD-III](Cardiac-And-Muscle-Involvement-In-GSDIII)
+- [Hepatic Adenoma And HCC Risk In GSD-III](Hepatic-Adenoma-And-HCC-Risk-In-GSDIII)
 
 ## Getting Started
 
