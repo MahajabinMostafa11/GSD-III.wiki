@@ -31,7 +31,7 @@ Hepatic involvement in GSD-III is generally considered mild and self-limiting, i
 
 ## Where this intersects with the project
 
-This paper, together with [Trioche 1997](Trioche-1997-Hepatocellular-Adenomas-GSD-I-III) (same senior author lineage — both include Chen, Y.T. — but a full decade earlier), forms the backbone of [GSD-III Hepatic Adenoma And HCC Risk](GSD-III-Hepatic-Adenoma-And-HCC-Risk) ([*supports*](Edge-Types#supports)): Trioche's 1997 cohort saw adenomas but "no evidence of malignant transformation... during the follow-up period," while this 2007 paper, following patients longer, found confirmed malignant transformation in 2/45 cases — the synthesis page treats this as an evolving, longer-follow-up picture rather than a contradiction.
+This paper, together with [Trioche 1997](Trioche-1997-Hepatocellular-Adenomas-GSD-I-III) (same senior author lineage — both include Chen, Y.T. — but a full decade earlier), forms the backbone of [GSD-III Hepatic Adenoma And HCC Risk](GSD-III-Hepatic-Adenoma-And-HCC-Risk) ([*supports*](Edge-Types#supports)): Trioche's 1997 cohort saw adenomas but "no evidence of malignant transformation... during the follow-up period," while this 2007 paper, following patients longer, found confirmed malignant transformation in 2/45 cases — that page treats this as an evolving, longer-follow-up picture rather than a contradiction.
 
 ## Quote
 

@@ -21,9 +21,11 @@ Reduced bone mineral density (BMD) is real in GSD-III, but its cause is not sett
 - **Colao, Parenti & Del Puente 2016**: 9 patients had reduced BMD vs. 18 matched controls, with lower IGF-1/insulin/osteocalcin and higher CTX (bone resorption marker); BMD z-score correlated inversely with cholesterol/triglycerides and directly with IGF-1/IGFBP3 ratio — suggesting the metabolic (hyperlipidemic) disturbance itself, not reduced physical activity (which did not differ from controls), drives bone loss.
 - **Akin & Goksoy 2025**: a Turkish cohort of 31 children with rare metabolic disorders found low BMD prevalent across disease groups, correlated with calcium intake and vitamin D status rather than disease type specifically — broad corroboration of Colao 2016's metabolic-mechanism finding rather than independent GSD-III-specific evidence, since results were not broken out by disease.
 - **Alibrahimi, Gorial & Khunda 2025**: a 19-year-old developed **avascular necrosis** of the hip — the first bone complication distinct from reduced BMD itself, managed with dietary adjustment, lipid-lowering agents, and osteoporosis therapy.
+- **[Mogahed](Mogahed-Low-BMD-GSDIII)** (low-confidence source metadata): in a pediatric cohort (ages 5–18), 52% had low BMD, 2 of those with osteoporosis, alongside 84% vitamin D2 deficiency and 40% elevated PTH — a broadly consistent picture with Colao 2016's cohort, though this paper does not report the cholesterol/triglyceride correlation Colao's does.
 
 ## See also
 
 - [Growth And Growth Hormone In GSD-III](Growth-And-Growth-Hormone-In-GSD-III)
 - [Lipid Metabolism In GSD-III](Lipid-Metabolism-In-GSD-III)
+- [Mogahed](Mogahed-Low-BMD-GSDIII)
 - [GSD-III](GSD-III)

@@ -31,7 +31,7 @@ Across 43 patients with GSD-I and GSD-III, followed with yearly abdominal ultras
 
 ## Where this intersects with the project
 
-This is the earlier half of the two-paper HCC-risk arc synthesized on [GSD-III Hepatic Adenoma And HCC Risk](GSD-III-Hepatic-Adenoma-And-HCC-Risk) ([*supports*](Edge-Types#supports)): a decade later, [Demo 2007](Demo-2007-GSDIII-Hepatocellular-Carcinoma) — sharing an author (Chen, Y.T.) with this paper — followed patients longer and did find confirmed HCC. The synthesis page treats this as evidence accumulating with follow-up time, not as this paper being wrong.
+This is the earlier half of the two-paper HCC-risk arc synthesized on [GSD-III Hepatic Adenoma And HCC Risk](GSD-III-Hepatic-Adenoma-And-HCC-Risk) ([*supports*](Edge-Types#supports)): a decade later, [Demo 2007](Demo-2007-GSDIII-Hepatocellular-Carcinoma) — sharing an author (Chen, Y.T.) with this paper — followed patients longer and did find confirmed HCC. That page treats this as evidence accumulating with follow-up time, not as this paper being wrong.
 
 ## Quote
 

@@ -28,7 +28,7 @@ Echocardiography showed cardiomyopathy improvement at 24 months on this regimen,
 
 ## Where this intersects with the project
 
-This is the pilot batch's only treatment-intervention paper for cardiac involvement, complementing the cohort- and mechanism-level cardiac findings on [GSD-III Cardiomyopathy Prevalence And Progression](GSD-III-Cardiomyopathy-Prevalence-And-Progression) ([*supports*](Edge-Types#supports)) with a concrete (if single-patient, unreplicated-at-scale) therapeutic approach. It is also cited as the flagship case report on [High-Protein And Ketogenic Diets For GSD-III](High-Protein-And-Ketogenic-Diets-For-GSD-III), the synthesis page consolidating this and several other diet-based intervention papers.
+This is the pilot batch's only treatment-intervention paper for cardiac involvement, complementing the cohort- and mechanism-level cardiac findings on [GSD-III Cardiomyopathy Prevalence And Progression](GSD-III-Cardiomyopathy-Prevalence-And-Progression) ([*supports*](Edge-Types#supports)) with a concrete (if single-patient, unreplicated-at-scale) therapeutic approach. It is also cited as the flagship case report on [High-Protein And Ketogenic Diets For GSD-III](High-Protein-And-Ketogenic-Diets-For-GSD-III), the page consolidating this and several other diet-based intervention papers.
 
 ## Quote
 

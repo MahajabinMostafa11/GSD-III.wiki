@@ -30,7 +30,7 @@ Only 2 of the 44 reviewed transplant cases were GSD-III at all — the authors' 
 
 ## Where this intersects with the project
 
-This paper is the dissenting/qualifying voice in [GSD-III Hepatic Adenoma And HCC Risk](GSD-III-Hepatic-Adenoma-And-HCC-Risk) ([*supports*](Edge-Types#supports)): it does not deny that HCC risk exists (it explicitly names HCC risk as a valid transplant indication), but it frames liver disease as a comparatively minor overall morbidity source in GSD-IIIa relative to GSD-I/IV — a scope qualifier the synthesis page states explicitly rather than flattening into a uniform "liver risk" claim.
+This paper is the dissenting/qualifying voice in [GSD-III Hepatic Adenoma And HCC Risk](GSD-III-Hepatic-Adenoma-And-HCC-Risk) ([*supports*](Edge-Types#supports)): it does not deny that HCC risk exists (it explicitly names HCC risk as a valid transplant indication), but it frames liver disease as a comparatively minor overall morbidity source in GSD-IIIa relative to GSD-I/IV — a scope qualifier that page states explicitly rather than flattening into a uniform "liver risk" claim.
 
 ## Quote
 

@@ -26,7 +26,7 @@ Glycogen Storage Disease Type III (GSD-III), also known as Cori disease or Forbe
 
 The disease's literature base is tracked as the [Publications GSD Corpus](Publications-GSD-Corpus), a bibliographic corpus of 811 records assembled via the process described in [Corpus Curation Pipeline](Corpus-Curation-Pipeline). (The `concept` edge between the two pages is asserted on the corpus page, which is the literature page discussing this disease concept — see [Edge-Types](Edge-Types#concept) for the domain/range convention.)
 
-This page is marked `hub: true`: every paper page in the corpus carries a `concept` edge pointing here, and this page is not expected to enumerate each one individually in return (that would duplicate the [Publications GSD Corpus](Publications-GSD-Corpus) paper listing and the Index). See the Index or the corpus page for the full paper catalog; this page links only to the synthesis pages and the corpus/pipeline pages directly.
+This page is marked `hub: true`: every paper page in the corpus carries a `concept` edge pointing here, and this page is not expected to enumerate each one individually in return (that would duplicate the [Publications GSD Corpus](Publications-GSD-Corpus) paper listing and the Index). See the Index or the corpus page for the full paper catalog; this page links only to a representative set of topic pages and the corpus/pipeline pages directly.
 
 ## Findings from the literature
 
