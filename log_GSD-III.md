@@ -275,3 +275,11 @@ Chronological record of wiki activity.
 - Rebuilt `Home_GSD-III.md` and `index_GSD-III.md` from scratch to list every one of the ~106 pages directly by category — no synthesis-page or "hub" indirection
 - The 14 pilot-batch `source-summary` pages are untouched, per explicit instruction to keep them "as it was"; no new source-summary pages were added in this pass
 - Verified after: scripted YAML-frontmatter + internal-link-resolution check across all 106 pages, 0 failures (log_GSD-III.md's own historical entries referencing the now-deleted page names are left as an append-only record of past state, not rewritten); every non-nav page carries a resolving `up:` breadcrumb
+
+## [2026-09-11] lint | Full wiki health check after the knowledge-graph rebuild
+- by: MahajabinMostafa11 via claude-code
+- Ran all 10 lint checks over all 106 pages: 0 orphans, 0 dead links, 0 stale claims, 0 `type: untyped` pages, naming convention clean, all 5 special files present and well-formed
+- `scripts/wiki-reciprocity.py` found 116 one-way-link violations (expected after restructuring 8 mega-pages into ~82 focused ones) — resolved all of them: marked 3 pages `hub: true` (AGL-Genotype-Phenotype-Correlation, Publications-GSD-Corpus, GSD-III-Cardiomyopathy-Prevalence-And-Progression — each receives many natural inbound links from child pages, same pattern as GSD-III.md and Corpus-Curation-Pipeline.md) which resolved 42 of the 116, then added the remaining 74 missing back-references programmatically from the script's own output; re-run confirms 0 violations
+- Closed a pre-existing gap (not introduced this session): added `tags:`/`sources:` to `Edge-Types.md` and the 4 nav files (`Home_GSD-III.md`, `SCHEMA_GSD-III.md`, `index_GSD-III.md`, `log_GSD-III.md`), and added `log_GSD-III` to the Index's Overview section
+- Two candidate missing-concept-pages noted but not created (borderline, each is currently a brief aside on 4 pages rather than a substantial independent topic): "glycophagy," "vacuolar myopathy"
+- `Corpus-Curation-Pipeline.md` and `Publications-GSD-Corpus.md` show as missing `evidence:` but this is intentional and already explained in each page's own body text (corpus/methodology pages, not clinical claims), not a real gap
