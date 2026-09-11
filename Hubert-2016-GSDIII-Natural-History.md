@@ -6,7 +6,7 @@ up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1007/s10545-016-9932-2"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
-supports: ["[[AGL-Mutation-Spectrum-And-Genotype-Phenotype-Correlation]]", "[[Cardiac-And-Muscle-Involvement-In-GSDIII]]", "[[Hepatic-Adenoma-And-HCC-Risk-In-GSDIII]]"]
+supports: ["[[AGL-Genotype-Phenotype-Correlation]]", "[[GSD-III-Cardiomyopathy-Prevalence-And-Progression]]", "[[GSD-III-Hepatic-Adenoma-And-HCC-Risk]]"]
 tags: [clinical-cohort, natural-history, ISGSDIII]
 evidence: B
 lifecycle: stable
@@ -28,12 +28,12 @@ The International Study on Glycogen Storage Disease Type III (ISGSDIII) is a ret
 - Presenting sign was almost always **hepatomegaly**, before age 1.5 years.
 - Chronic complications in this cohort: liver (cirrhosis, adenoma, and/or HCC in **11%**), heart (cardiac involvement in **58%**, cardiomyopathy specifically in **15%**, generally presenting in early childhood), muscle (pain in **34%**).
 - Type 2 diabetes in 8/91 adult patients (9%).
-- **No significant correlation was found between (non-)missense AGL genotype and hepatic, cardiac, or muscular complications in adult patients** — a direct qualifier on genotype-phenotype claims made in earlier, smaller studies (see [AGL Mutation Spectrum And Genotype Phenotype Correlation](AGL-Mutation-Spectrum-And-Genotype-Phenotype-Correlation)).
+- **No significant correlation was found between (non-)missense AGL genotype and hepatic, cardiac, or muscular complications in adult patients** — a direct qualifier on genotype-phenotype claims made in earlier, smaller studies (see [AGL Genotype-Phenotype Correlation](AGL-Genotype-Phenotype-Correlation)).
 - The authors conclude the cohort shows real clinical heterogeneity and call for a prospective international patient registry.
 
 ## Where this intersects with the project
 
-This is the corpus's reference natural-history paper for GSD-III as a whole — its 11%/58%/15%/34% complication rates are the largest-cohort anchor figures this pilot batch has for hepatic, cardiac, and muscular involvement. It directly informs three synthesis pages in this wiki: [AGL Mutation Spectrum And Genotype Phenotype Correlation](AGL-Mutation-Spectrum-And-Genotype-Phenotype-Correlation) ([*supports*](Edge-Types#supports)), [Cardiac And Muscle Involvement In GSD-III](Cardiac-And-Muscle-Involvement-In-GSDIII) ([*supports*](Edge-Types#supports)), and [Hepatic Adenoma And HCC Risk In GSD-III](Hepatic-Adenoma-And-HCC-Risk-In-GSDIII) ([*supports*](Edge-Types#supports)).
+This is the corpus's reference natural-history paper for GSD-III as a whole — its 11%/58%/15%/34% complication rates are the largest-cohort anchor figures this pilot batch has for hepatic, cardiac, and muscular involvement. It directly informs three synthesis pages in this wiki: [AGL Genotype-Phenotype Correlation](AGL-Genotype-Phenotype-Correlation) ([*supports*](Edge-Types#supports)), [GSD-III Cardiomyopathy Prevalence And Progression](GSD-III-Cardiomyopathy-Prevalence-And-Progression) ([*supports*](Edge-Types#supports)), and [GSD-III Hepatic Adenoma And HCC Risk](GSD-III-Hepatic-Adenoma-And-HCC-Risk) ([*supports*](Edge-Types#supports)).
 
 ## Quote
 
@@ -47,6 +47,6 @@ DOI: [10.1007/s10545-016-9932-2](https://doi.org/10.1007/s10545-016-9932-2) · P
 
 - [Publications GSD Corpus](Publications-GSD-Corpus) — the corpus this paper is part of
 - [GSD-III](GSD-III) — the disease entity
-- [AGL Mutation Spectrum And Genotype Phenotype Correlation](AGL-Mutation-Spectrum-And-Genotype-Phenotype-Correlation)
-- [Cardiac And Muscle Involvement In GSD-III](Cardiac-And-Muscle-Involvement-In-GSDIII)
-- [Hepatic Adenoma And HCC Risk In GSD-III](Hepatic-Adenoma-And-HCC-Risk-In-GSDIII)
+- [AGL Genotype-Phenotype Correlation](AGL-Genotype-Phenotype-Correlation)
+- [GSD-III Cardiomyopathy Prevalence And Progression](GSD-III-Cardiomyopathy-Prevalence-And-Progression)
+- [GSD-III Hepatic Adenoma And HCC Risk](GSD-III-Hepatic-Adenoma-And-HCC-Risk)

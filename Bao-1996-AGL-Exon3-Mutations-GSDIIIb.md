@@ -6,7 +6,7 @@ up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1172/JCI118799"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
-supports: ["[[AGL-Gene-And-Protein-Structure]]", "[[AGL-Mutation-Spectrum-And-Genotype-Phenotype-Correlation]]", "[[Cardiac-And-Muscle-Involvement-In-GSDIII]]"]
+supports: ["[[AGL-Gene-Structure-And-Cloning]]", "[[AGL-Genotype-Phenotype-Correlation]]", "[[GSD-III-Cardiomyopathy-Prevalence-And-Progression]]"]
 tags: [AGL, exon-3, GSD-IIIb, tissue-specific-expression]
 evidence: C
 lifecycle: stable
@@ -31,7 +31,7 @@ Most GSD-III patients lack debranching enzyme (GDE) activity in both liver and m
 
 ## Where this intersects with the project
 
-This paper is the earliest molecular link between AGL genotype, tissue-specific gene expression (structurally explained a year later in [Dawson 1996](Dawson-1996-AGL-Gene-Structure)), and the IIIa/IIIb clinical split that determines whether a patient develops muscle disease (see [Cardiac And Muscle Involvement In GSD-III](Cardiac-And-Muscle-Involvement-In-GSDIII)). It anchors three synthesis pages: [AGL Gene And Protein Structure](AGL-Gene-And-Protein-Structure), [AGL Mutation Spectrum And Genotype Phenotype Correlation](AGL-Mutation-Spectrum-And-Genotype-Phenotype-Correlation), and [Cardiac And Muscle Involvement In GSD-III](Cardiac-And-Muscle-Involvement-In-GSDIII) ([*supports*](Edge-Types#supports) on all three).
+This paper is the earliest molecular link between AGL genotype, tissue-specific gene expression (structurally explained a year later in [Dawson 1996](Dawson-1996-AGL-Gene-Structure)), and the IIIa/IIIb clinical split that determines whether a patient develops muscle disease (see [GSD-III Cardiomyopathy Prevalence And Progression](GSD-III-Cardiomyopathy-Prevalence-And-Progression)). It anchors three synthesis pages: [AGL Gene Structure And Cloning](AGL-Gene-Structure-And-Cloning), [AGL Genotype-Phenotype Correlation](AGL-Genotype-Phenotype-Correlation), and [GSD-III Cardiomyopathy Prevalence And Progression](GSD-III-Cardiomyopathy-Prevalence-And-Progression) ([*supports*](Edge-Types#supports) on all three).
 
 This paper's clinical correlation (exon 3 mutations → GSD-IIIb → no muscle disease) is the molecular counterpart to [Wolf 1992](Wolf-1992-GSDIII-Biochemical-Myopathy-Cardiomyopathy)'s independent biochemical finding that GSD-IIIb patients (enzyme-normal in muscle) have no myopathy/cardiomyopathy — the two papers converge from genotype and biochemistry respectively. It contrasts with [Lerner 1997](Lerner-1997-AGL-4455delT-North-African-Jewish)'s 4,455delT founder mutation, which maps to GSD-IIIa (both tissues affected) rather than the IIIb-specific exon 3 mutations described here — together the two papers illustrate that AGL's mutation spectrum includes both subtype-specific mutation classes and population-specific founder alleles.
 
@@ -47,10 +47,10 @@ DOI: [10.1172/JCI118799](https://doi.org/10.1172/JCI118799) · PMID: 8755644.
 
 - [Publications GSD Corpus](Publications-GSD-Corpus)
 - [GSD-III](GSD-III)
-- [AGL Gene And Protein Structure](AGL-Gene-And-Protein-Structure)
-- [AGL Mutation Spectrum And Genotype Phenotype Correlation](AGL-Mutation-Spectrum-And-Genotype-Phenotype-Correlation)
-- [Cardiac And Muscle Involvement In GSD-III](Cardiac-And-Muscle-Involvement-In-GSDIII)
+- [AGL Gene Structure And Cloning](AGL-Gene-Structure-And-Cloning)
+- [AGL Genotype-Phenotype Correlation](AGL-Genotype-Phenotype-Correlation)
+- [GSD-III Cardiomyopathy Prevalence And Progression](GSD-III-Cardiomyopathy-Prevalence-And-Progression)
 - [Dawson 1996](Dawson-1996-AGL-Gene-Structure) — the structural explanation for the tissue-specific expression this paper observes
 - [Wolf 1992](Wolf-1992-GSDIII-Biochemical-Myopathy-Cardiomyopathy) — the biochemical counterpart to this paper's genotype finding
 - [Lerner 1997](Lerner-1997-AGL-4455delT-North-African-Jewish) — a different, IIIa-associated founder mutation
-- [Diagnostic Approaches For GSD-III](Diagnostic-Approaches-For-GSDIII) — this paper's exon 3 finding is also the basis for diagnosing GSD-IIIb from a blood sample rather than a muscle biopsy
+- [GSD-III Genetic And Prenatal Testing](GSD-III-Genetic-And-Prenatal-Testing) — this paper's exon 3 finding is also the basis for diagnosing GSD-IIIb from a blood sample rather than a muscle biopsy

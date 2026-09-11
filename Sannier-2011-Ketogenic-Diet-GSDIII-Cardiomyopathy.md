@@ -6,7 +6,7 @@ up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1203/PDR.0b013e318232154f"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
-supports: "[[Cardiac-And-Muscle-Involvement-In-GSDIII]]"
+supports: "[[GSD-III-Cardiomyopathy-Prevalence-And-Progression]]"
 tags: [cardiomyopathy, ketogenic-diet, case-report, treatment]
 evidence: D
 lifecycle: stable
@@ -28,7 +28,7 @@ Echocardiography showed cardiomyopathy improvement at 24 months on this regimen,
 
 ## Where this intersects with the project
 
-This is the pilot batch's only treatment-intervention paper for cardiac involvement, complementing the cohort- and mechanism-level cardiac findings on [Cardiac And Muscle Involvement In GSD-III](Cardiac-And-Muscle-Involvement-In-GSDIII) ([*supports*](Edge-Types#supports)) with a concrete (if single-patient, unreplicated-at-scale) therapeutic approach. It is also cited as the flagship case report on [Dietary And Nutritional Management Of GSD-III](Dietary-And-Nutritional-Management-Of-GSDIII), the synthesis page consolidating this and several other diet-based intervention papers.
+This is the pilot batch's only treatment-intervention paper for cardiac involvement, complementing the cohort- and mechanism-level cardiac findings on [GSD-III Cardiomyopathy Prevalence And Progression](GSD-III-Cardiomyopathy-Prevalence-And-Progression) ([*supports*](Edge-Types#supports)) with a concrete (if single-patient, unreplicated-at-scale) therapeutic approach. It is also cited as the flagship case report on [High-Protein And Ketogenic Diets For GSD-III](High-Protein-And-Ketogenic-Diets-For-GSD-III), the synthesis page consolidating this and several other diet-based intervention papers.
 
 ## Quote
 
@@ -42,4 +42,4 @@ DOI: [10.1203/PDR.0b013e318232154f](https://doi.org/10.1203/PDR.0b013e318232154f
 
 - [Publications GSD Corpus](Publications-GSD-Corpus)
 - [GSD-III](GSD-III)
-- [Cardiac And Muscle Involvement In GSD-III](Cardiac-And-Muscle-Involvement-In-GSDIII)
+- [GSD-III Cardiomyopathy Prevalence And Progression](GSD-III-Cardiomyopathy-Prevalence-And-Progression)

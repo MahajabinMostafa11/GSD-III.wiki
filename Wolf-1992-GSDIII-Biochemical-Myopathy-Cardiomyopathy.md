@@ -6,7 +6,7 @@ up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.7326/0003-4819-116-11-896"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
-supports: ["[[Cardiac-And-Muscle-Involvement-In-GSDIII]]", "[[AGL-Mutation-Spectrum-And-Genotype-Phenotype-Correlation]]"]
+supports: ["[[GSD-III-Cardiomyopathy-Prevalence-And-Progression]]", "[[AGL-Genotype-Phenotype-Correlation]]"]
 tags: [myopathy, cardiomyopathy, GSD-IIIb, GSD-IIId, biochemical-subtype]
 evidence: C
 lifecycle: stable
@@ -30,7 +30,7 @@ A case series across three referral centers asking whether a specific GSD-III bi
 
 ## Where this intersects with the project
 
-This is the earliest, and most direct, evidence in this pilot batch for the claim that biochemical/tissue subtype — not just clinical presentation — predicts cardiac and muscular morbidity in GSD-III, feeding [Cardiac And Muscle Involvement In GSD-III](Cardiac-And-Muscle-Involvement-In-GSDIII) ([*supports*](Edge-Types#supports)) directly. It also predates and complements [Bao 1996](Bao-1996-AGL-Exon3-Mutations-GSDIIIb)'s molecular explanation for the IIIa/IIIb tissue-specificity split, so it also supports [AGL Mutation Spectrum And Genotype Phenotype Correlation](AGL-Mutation-Spectrum-And-Genotype-Phenotype-Correlation) as the clinical-correlation half of that story.
+This is the earliest, and most direct, evidence in this pilot batch for the claim that biochemical/tissue subtype — not just clinical presentation — predicts cardiac and muscular morbidity in GSD-III, feeding [GSD-III Cardiomyopathy Prevalence And Progression](GSD-III-Cardiomyopathy-Prevalence-And-Progression) ([*supports*](Edge-Types#supports)) directly. It also predates and complements [Bao 1996](Bao-1996-AGL-Exon3-Mutations-GSDIIIb)'s molecular explanation for the IIIa/IIIb tissue-specificity split, so it also supports [AGL Genotype-Phenotype Correlation](AGL-Genotype-Phenotype-Correlation) as the clinical-correlation half of that story.
 
 ## Quote
 
@@ -44,6 +44,6 @@ DOI: [10.7326/0003-4819-116-11-896](https://doi.org/10.7326/0003-4819-116-11-896
 
 - [Publications GSD Corpus](Publications-GSD-Corpus)
 - [GSD-III](GSD-III)
-- [Cardiac And Muscle Involvement In GSD-III](Cardiac-And-Muscle-Involvement-In-GSDIII)
-- [AGL Mutation Spectrum And Genotype Phenotype Correlation](AGL-Mutation-Spectrum-And-Genotype-Phenotype-Correlation)
+- [GSD-III Cardiomyopathy Prevalence And Progression](GSD-III-Cardiomyopathy-Prevalence-And-Progression)
+- [AGL Genotype-Phenotype Correlation](AGL-Genotype-Phenotype-Correlation)
 - [Bao 1996](Bao-1996-AGL-Exon3-Mutations-GSDIIIb) — the molecular explanation for the IIIa/IIIb split this paper observes clinically

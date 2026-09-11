@@ -6,7 +6,7 @@ up: "[[Publications-GSD-Corpus]]"
 source: "raw sources/publications_gsd.json"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
-supports: "[[Cardiac-And-Muscle-Involvement-In-GSDIII]]"
+supports: "[[GSD-III-Cardiomyopathy-Prevalence-And-Progression]]"
 tags: [bone-mineral-density, vitamin-D, myopathy, low-confidence-metadata]
 evidence: D
 lifecycle: stable
@@ -32,7 +32,7 @@ The only paper in this pilot batch addressing skeletal/bone-mineral-density comp
 
 ## Where this intersects with the project
 
-The cardiac-hypertrophy and myopathy/CK findings here are a secondary line of supporting evidence for [Cardiac And Muscle Involvement In GSD-III](Cardiac-And-Muscle-Involvement-In-GSDIII) ([*supports*](Edge-Types#supports)); the paper's primary finding (bone mineral density) does not yet have its own synthesis page in this wiki — this is the only skeletal/BMD paper ingested so far, and one paper alone is not enough to synthesize a "combined ideas" page from (a future ingest bringing in more bone-density literature could justify one).
+The cardiac-hypertrophy and myopathy/CK findings here are a secondary line of supporting evidence for [GSD-III Cardiomyopathy Prevalence And Progression](GSD-III-Cardiomyopathy-Prevalence-And-Progression) ([*supports*](Edge-Types#supports)); the paper's primary finding (bone mineral density) does not yet have its own synthesis page in this wiki — this is the only skeletal/BMD paper ingested so far, and one paper alone is not enough to synthesize a "combined ideas" page from (a future ingest bringing in more bone-density literature could justify one).
 
 ## Quote
 
@@ -46,4 +46,4 @@ No DOI or PubMed ID is present in this corpus record — the only locator availa
 
 - [Publications GSD Corpus](Publications-GSD-Corpus)
 - [GSD-III](GSD-III)
-- [Cardiac And Muscle Involvement In GSD-III](Cardiac-And-Muscle-Involvement-In-GSDIII)
+- [GSD-III Cardiomyopathy Prevalence And Progression](GSD-III-Cardiomyopathy-Prevalence-And-Progression)

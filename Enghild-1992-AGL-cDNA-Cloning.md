@@ -6,7 +6,7 @@ up: "[[Publications-GSD-Corpus]]"
 source: "https://pubmed.ncbi.nlm.nih.gov/1374391/"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
-supports: "[[AGL-Gene-And-Protein-Structure]]"
+supports: "[[AGL-Gene-Structure-And-Cloning]]"
 tags: [AGL, cDNA-cloning, molecular-biology]
 evidence: C
 lifecycle: stable
@@ -32,7 +32,7 @@ Clones and sequences the full-length cDNA for human muscle glycogen debranching 
 
 ## Where this intersects with the project
 
-This is the earliest molecular-biology paper in the pilot batch and the direct predecessor to [Dawson 1996](Dawson-1996-AGL-Gene-Structure)'s full genomic characterization — together they anchor [AGL Gene And Protein Structure](AGL-Gene-And-Protein-Structure) ([*supports*](Edge-Types#supports)).
+This is the earliest molecular-biology paper in the pilot batch and the direct predecessor to [Dawson 1996](Dawson-1996-AGL-Gene-Structure)'s full genomic characterization — together they anchor [AGL Gene Structure And Cloning](AGL-Gene-Structure-And-Cloning) ([*supports*](Edge-Types#supports)).
 
 ## Quote
 
@@ -46,5 +46,5 @@ PMID: [1374391](https://pubmed.ncbi.nlm.nih.gov/1374391/). No DOI is recorded fo
 
 - [Publications GSD Corpus](Publications-GSD-Corpus)
 - [GSD-III](GSD-III)
-- [AGL Gene And Protein Structure](AGL-Gene-And-Protein-Structure)
+- [AGL Gene Structure And Cloning](AGL-Gene-Structure-And-Cloning)
 - [Dawson 1996](Dawson-1996-AGL-Gene-Structure) — the later, full genomic-structure paper building on this cDNA

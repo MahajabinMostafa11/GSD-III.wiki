@@ -6,7 +6,7 @@ up: "[[Publications-GSD-Corpus]]"
 source: "https://pubmed.ncbi.nlm.nih.gov/9412782/"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
-supports: "[[AGL-Mutation-Spectrum-And-Genotype-Phenotype-Correlation]]"
+supports: "[[AGL-Genotype-Phenotype-Correlation]]"
 tags: [AGL, founder-mutation, population-genetics, GSD-IIIa]
 evidence: C
 lifecycle: stable
@@ -28,7 +28,7 @@ A single mutation — deletion of T at position 4,455 (**4,455delT**) in the AGL
 
 ## Where this intersects with the project
 
-This is a genotype-phenotype and population-genetics data point for [AGL Mutation Spectrum And Genotype Phenotype Correlation](AGL-Mutation-Spectrum-And-Genotype-Phenotype-Correlation) ([*supports*](Edge-Types#supports)): unlike [Bao 1996](Bao-1996-AGL-Exon3-Mutations-GSDIIIb), which found exon 3 mutations specifically associated with the IIIb subtype, this founder mutation is associated with IIIa (both liver and muscle affected) and illustrates that AGL's mutation spectrum includes population-specific founder alleles, not only sporadic private mutations.
+This is a genotype-phenotype and population-genetics data point for [AGL Genotype-Phenotype Correlation](AGL-Genotype-Phenotype-Correlation) ([*supports*](Edge-Types#supports)): unlike [Bao 1996](Bao-1996-AGL-Exon3-Mutations-GSDIIIb), which found exon 3 mutations specifically associated with the IIIb subtype, this founder mutation is associated with IIIa (both liver and muscle affected) and illustrates that AGL's mutation spectrum includes population-specific founder alleles, not only sporadic private mutations.
 
 ## Quote
 
@@ -42,5 +42,5 @@ PMID: [9412782](https://pubmed.ncbi.nlm.nih.gov/9412782/). No DOI is recorded fo
 
 - [Publications GSD Corpus](Publications-GSD-Corpus)
 - [GSD-III](GSD-III)
-- [AGL Mutation Spectrum And Genotype Phenotype Correlation](AGL-Mutation-Spectrum-And-Genotype-Phenotype-Correlation)
+- [AGL Genotype-Phenotype Correlation](AGL-Genotype-Phenotype-Correlation)
 - [Bao 1996](Bao-1996-AGL-Exon3-Mutations-GSDIIIb) — a different, IIIb-specific mutation class

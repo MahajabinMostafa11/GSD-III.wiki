@@ -1,0 +1,33 @@
+---
+type: entity
+title: "Exon 3 Mutations (17delAG / Q6X) — Distinguish GSD-IIIb From GSD-IIIa"
+description: "Two exon-3 AGL mutations (17delAG frameshift, Q6X nonsense) specific to the muscle-sparing GSD-IIIb subtype."
+up: "[[AGL-Genotype-Phenotype-Correlation]]"
+concept: "[[GSD-III]]"
+tags: [AGL, mutation, genotype-phenotype, batch/2026-09-11-kg-rebuild]
+lifecycle: stable
+sources: ["raw sources/publications_gsd.json"]
+updated: 2026-09-11
+---
+
+# Exon 3 Mutations (17delAG / Q6X) — Distinguish GSD-IIIb From GSD-IIIa
+
+Two distinct exon-3 AGL mutations — a **17delAG** frameshift (truncated protein at codon 25) and a **Q6X** nonsense mutation — are, in the largest samples studied, specific to the muscle-sparing **GSD-IIIb** subtype.
+
+## Discovery and specificity
+
+[Bao 1996](Bao-1996-AGL-Exon3-Mutations-GSDIIIb) found 17delAG in 8 of 10 additional GSD-IIIb patients and Q6X in 1 of the remaining 2, with neither mutation appearing in 31 GSD-IIIa patients, 2 GSD-IIId patients, or 28 normal controls studied. [Austin, Boyette & Kishnani 2010](https://doi.org/10.1097/GIM.0b013e3181d94eaa) (PMID 20648714, *Genetics in Medicine*) sequenced 34 patients and found both mutations in every GSD-IIIb patient tested in that larger sample — reinforcing Bao's original finding rather than complicating it, while the paper's broader conclusion is that most patients carry *private* (non-recurrent) mutations requiring full gene sequencing rather than a targeted panel.
+
+## Not the only IIIb cause
+
+[Hashimoto, Endo & Murase 1998](https://doi.org/10.1007/s004390050646) (PMID 9490286, *Human Genetics*) described a homozygous GSD-IIIb patient with **no exon 3 mutation at all** — instead a novel splice-site mutation at the intron-32 acceptor site (see [Mutation IVS32 Splice Variant](Mutation-IVS32-Splice-Variant)). This is a direct complication of, not a refutation of, Bao's finding: exon 3 mutations remain the *most common* documented cause of IIIb in the largest samples, just not the only one.
+
+## Clinical application
+
+Exon 3 mutation testing can distinguish IIIb from IIIa from a blood sample, avoiding a muscle biopsy — see [GSD-III Genetic And Prenatal Testing](GSD-III-Genetic-And-Prenatal-Testing). [Chan, Lee & Lam 2004](https://doi.org/10.1016/j.ymgme.2004.07.017) (PMID 15542399) used the *absence* of exon 3 mutations to diagnose GSD-IIIa (rather than IIIb) in 2 Hong Kong Chinese patients — a direct clinical application of this rule.
+
+## See also
+
+- [AGL Genotype-Phenotype Correlation](AGL-Genotype-Phenotype-Correlation)
+- [Mutation IVS32 Splice Variant](Mutation-IVS32-Splice-Variant)
+- [GSD-III Genetic And Prenatal Testing](GSD-III-Genetic-And-Prenatal-Testing)

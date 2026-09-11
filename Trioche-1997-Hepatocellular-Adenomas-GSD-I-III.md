@@ -6,7 +6,7 @@ up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1097/00005176-199703000-00008"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
-supports: "[[Hepatic-Adenoma-And-HCC-Risk-In-GSDIII]]"
+supports: "[[GSD-III-Hepatic-Adenoma-And-HCC-Risk]]"
 tags: [hepatocellular-adenoma, GSD-I, long-term-follow-up]
 evidence: C
 lifecycle: stable
@@ -31,7 +31,7 @@ Across 43 patients with GSD-I and GSD-III, followed with yearly abdominal ultras
 
 ## Where this intersects with the project
 
-This is the earlier half of the two-paper HCC-risk arc synthesized on [Hepatic Adenoma And HCC Risk In GSD-III](Hepatic-Adenoma-And-HCC-Risk-In-GSDIII) ([*supports*](Edge-Types#supports)): a decade later, [Demo 2007](Demo-2007-GSDIII-Hepatocellular-Carcinoma) — sharing an author (Chen, Y.T.) with this paper — followed patients longer and did find confirmed HCC. The synthesis page treats this as evidence accumulating with follow-up time, not as this paper being wrong.
+This is the earlier half of the two-paper HCC-risk arc synthesized on [GSD-III Hepatic Adenoma And HCC Risk](GSD-III-Hepatic-Adenoma-And-HCC-Risk) ([*supports*](Edge-Types#supports)): a decade later, [Demo 2007](Demo-2007-GSDIII-Hepatocellular-Carcinoma) — sharing an author (Chen, Y.T.) with this paper — followed patients longer and did find confirmed HCC. The synthesis page treats this as evidence accumulating with follow-up time, not as this paper being wrong.
 
 ## Quote
 
@@ -45,5 +45,5 @@ DOI: [10.1097/00005176-199703000-00008](https://doi.org/10.1097/00005176-1997030
 
 - [Publications GSD Corpus](Publications-GSD-Corpus)
 - [GSD-III](GSD-III)
-- [Hepatic Adenoma And HCC Risk In GSD-III](Hepatic-Adenoma-And-HCC-Risk-In-GSDIII)
+- [GSD-III Hepatic Adenoma And HCC Risk](GSD-III-Hepatic-Adenoma-And-HCC-Risk)
 - [Demo 2007](Demo-2007-GSDIII-Hepatocellular-Carcinoma) — the later paper in the same evidence arc

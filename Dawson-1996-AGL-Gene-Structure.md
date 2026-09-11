@@ -6,7 +6,7 @@ up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1006/geno.1996.0611"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
-supports: "[[AGL-Gene-And-Protein-Structure]]"
+supports: "[[AGL-Gene-Structure-And-Cloning]]"
 tags: [AGL, gene-structure, promoter, tissue-specific-expression]
 evidence: C
 lifecycle: stable
@@ -31,7 +31,7 @@ AGL is a multifunctional enzyme (1,4-alpha-D-glucan transferase and amylo-1,6-gl
 
 ## Where this intersects with the project
 
-Alongside [Enghild 1992](Enghild-1992-AGL-cDNA-Cloning)'s cDNA cloning, this paper anchors [AGL Gene And Protein Structure](AGL-Gene-And-Protein-Structure) ([*supports*](Edge-Types#supports)): together the two papers establish AGL's molecular identity from cDNA sequence (1992) through to full genomic/promoter structure (1996). The two-promoter, tissue-specific-isoform finding here is also the structural explanation underlying why some AGL mutations affect liver and muscle differently (see [Bao 1996](Bao-1996-AGL-Exon3-Mutations-GSDIIIb) on exon 3 mutations and the IIIa/IIIb split).
+Alongside [Enghild 1992](Enghild-1992-AGL-cDNA-Cloning)'s cDNA cloning, this paper anchors [AGL Gene Structure And Cloning](AGL-Gene-Structure-And-Cloning) ([*supports*](Edge-Types#supports)): together the two papers establish AGL's molecular identity from cDNA sequence (1992) through to full genomic/promoter structure (1996). The two-promoter, tissue-specific-isoform finding here is also the structural explanation underlying why some AGL mutations affect liver and muscle differently (see [Bao 1996](Bao-1996-AGL-Exon3-Mutations-GSDIIIb) on exon 3 mutations and the IIIa/IIIb split).
 
 ## Quote
 
@@ -45,6 +45,6 @@ DOI: [10.1006/geno.1996.0611](https://doi.org/10.1006/geno.1996.0611) · PMID: 8
 
 - [Publications GSD Corpus](Publications-GSD-Corpus)
 - [GSD-III](GSD-III)
-- [AGL Gene And Protein Structure](AGL-Gene-And-Protein-Structure)
+- [AGL Gene Structure And Cloning](AGL-Gene-Structure-And-Cloning)
 - [Enghild 1992](Enghild-1992-AGL-cDNA-Cloning) — the earlier cDNA-cloning paper this one builds on
 - [Bao 1996](Bao-1996-AGL-Exon3-Mutations-GSDIIIb) — ties this gene structure to the IIIa/IIIb mutation split

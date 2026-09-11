@@ -1,0 +1,28 @@
+---
+type: entity
+title: "Founder Mutation Cohort: Faroe Islands"
+description: "The Faroese GSD-IIIa founder population, carrying the R408X mutation at one of the highest documented prevalences worldwide."
+up: "[[Research-Groups-And-Cohorts]]"
+concept: "[[GSD-III]]"
+tags: [population-genetics, founder-mutation, batch/2026-09-11-kg-rebuild]
+lifecycle: stable
+sources: ["raw sources/publications_gsd.json"]
+updated: 2026-09-11
+---
+
+# Founder Mutation Cohort: Faroe Islands
+
+The Faroe Islands host a GSD-IIIa founder population carrying [R408X](Mutation-R408X) (c.1222C>T).
+
+## History and prevalence
+
+[Cohn, Henningsen & Wang 1975](https://doi.org/10.1159/000152716) (PMID 1056894, *Human Heredity*) provided the original documentation — 7 cases in 2 related families (78 members studied), establishing autosomal recessive inheritance and a "high" local incidence, 26 years before [Simonsen 2001](https://doi.org/10.1038/sj.ejhg.5200632) named the specific mutation and quantified the exact prevalence at 1:3100–3600. [Joensen, Steuerwald & Rasmussen 2006](https://pubmed.ncbi.nlm.nih.gov/16494802/) (PMID 16494802, *Ugeskrift for Læger*) documented the founder-effect mutation alongside two other unrelated inborn errors of metabolism also elevated in this population.
+
+## Recurrence elsewhere
+
+R408X was later found independently in Hong Kong Chinese patients on a different haplotype ([Chan 2004](https://doi.org/10.1016/j.ymgme.2004.07.017)) — proof the mutation arose more than once, not that it spread from the Faroes.
+
+## See also
+
+- [Mutation R408X](Mutation-R408X)
+- [Research Groups And Cohorts](Research-Groups-And-Cohorts)

@@ -1,0 +1,41 @@
+---
+type: concept
+title: "GSD-III Cardiac Imaging And Arrhythmia Risk"
+description: "GSD-III's cardiac phenotype mimics hypertrophic cardiomyopathy on screening echo, and atrioventricular-node glycogen deposition is the likely anatomical substrate for arrhythmia risk."
+up: "[[GSD-III]]"
+concept: "[[GSD-III]]"
+tags: [cardiac, imaging, arrhythmia]
+evidence: C
+lifecycle: stable
+sources: ["raw sources/publications_gsd.json"]
+updated: 2026-09-11
+---
+
+# GSD-III Cardiac Imaging And Arrhythmia Risk
+
+GSD-III's cardiac phenotype looks similar to hypertrophic cardiomyopathy (HCM) on screening echo but does not carry the same functional/arrhythmic risk profile — though real arrhythmia and sudden-death risk exists, anatomically explained by atrioventricular-node glycogen deposition.
+
+## Mimicking, and distinguishing from, HCM
+
+**Baig, Lee & McKenna 1997** compared 5 GSD-III patients with LVH against 10 matched HCM patients — blood pressure response to exercise, thallium scintigraphy, and 24-hour ECG were all **normal** in the GSD-III group, unlike true HCM. Risk stratification must account for etiology before assuming HCM-level risk. **Sampieri et al. 1997** and **Tanaka, Kobayashi & Imadachi 1995** each report a single-case obstructive hypertrophic cardiomyopathy in GSD-III, the first requiring endomyocardial biopsy for correct diagnosis — reinforcing how closely the phenotype can mimic primary HCM at presentation.
+
+## Sudden death and mortality
+
+**Gautier, Loth & Pernot**: of 6 patients with myocardial disease, 2 died suddenly in infancy from obstructive hypertrophic cardiomyopathy. **Miller, Alleyne & Brooks**: a further sudden-death case, necropsy revealing "gross" cardiac involvement as the probable cause.
+
+## Anatomical substrate for arrhythmia
+
+**Wechsler, Austin & Butany 2013**: direct macro/microscopic examination of cardiac tissue from 3 patients who died or underwent transplant found glycogen accumulation specifically in the **atrioventricular node** in all 3 — the most direct anatomical evidence for *why* GSD-III carries arrhythmia risk, plus a novel vascular-wall finding (glycogen-laden smooth muscle in intramyocardial arteries) in one.
+
+## Imaging findings and monitoring recommendations
+
+- **Moon, Mundy & Lee 2003**: an early (2003) demonstration of myocardial fibrosis by late gadolinium enhancement (LGE) on cardiac MRI.
+- **Hu, Ma & Xu 2025**: cardiac MRI's value for detecting **insidious** myocardial progression over 2-year follow-up, identifying two novel AGL mutations in the process.
+- **Amano, Ishige & Amano 2025**: a pictorial MRI review stating LGE-detected myocardial scarring predicts GSD-IIIa prognosis similarly to HCM, recommending annual cardiac MRI in patients with hepatic tumors or myocardial scarring.
+- **Hu, Luo & Zhang 2020**: in 11 Chinese GSD-IIIa children, lactate dehydrogenase/lactate/pyruvate were all significantly higher in the 6 who developed ventricular hypertrophy — a biochemical panel to flag cardiac-hypertrophy risk during monitoring, complementing imaging surveillance.
+- **Wei, Gao & Liu 2015**: 99mTc-MIBI myocardial perfusion imaging found abnormalities in 7 of 9 GSD patients — a nuclear-medicine modality otherwise unused in this corpus.
+
+## See also
+
+- [GSD-III Cardiomyopathy Prevalence And Progression](GSD-III-Cardiomyopathy-Prevalence-And-Progression)
+- [GSD-III](GSD-III)

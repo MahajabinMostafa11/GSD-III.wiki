@@ -1,0 +1,29 @@
+---
+type: entity
+title: "p.R1147G — Isolated Glucosidase-Deficiency AGL Mutation"
+description: "A missense AGL mutation that selectively impairs glucosidase activity while sparing transferase activity, producing an isolated-glucosidase-deficiency phenotype."
+up: "[[AGL-Genotype-Phenotype-Correlation]]"
+concept: "[[GSD-III]]"
+tags: [AGL, mutation, genotype-phenotype, batch/2026-09-11-kg-rebuild]
+lifecycle: stable
+sources: ["raw sources/publications_gsd.json"]
+updated: 2026-09-11
+---
+
+# p.R1147G — Isolated Glucosidase-Deficiency AGL Mutation
+
+**p.R1147G** is a missense AGL mutation that selectively impairs the enzyme's glucosidase activity while sparing its transferase activity — producing an "isolated glucosidase deficiency" phenotype not previously reported.
+
+## Discovery and independent mechanistic confirmation
+
+[Gokcay et al. 2009](https://doi.org/10.1038/jhg.2009.100) (PMID 19834502, *Journal of Human Genetics*) identified R1147G in a Turkish cohort alongside the W1327X founder mutation (see [Mutation W1327X](Mutation-W1327X)). In the same year, [Cheng, Saltiel & Omichi 2009](https://doi.org/10.1093/hmg/ddp128) (PMID 19299494, *Human Molecular Genetics*) independently found the same variant impairs glucosidase function specifically in an in-vitro assay — a clean case of an independent clinical-genetics finding and an independent biochemical-mechanism study converging on the same mutation's specific enzymatic effect, in the same publication year.
+
+## Clinical corroboration
+
+[Fateen et al. 2009](https://doi.org/10.1515/CCLM.2009.281) (PMID 19754354, *Clinical Chemistry and Laboratory Medicine*) found a different missense mutation with the mirror-image effect — p.L620P, which selectively abolishes transferase activity while sparing glucosidase (see [Mutation L620P](Mutation-L620P)) — independent clinical genetics and independent biochemistry converging on tissue/enzyme-specific mutation effects for a second time in this cluster. Together, R1147G and L620P are this corpus's clearest cases of successful fine-grained genotype-to-mechanism prediction for specific, well-characterized mutations, even though broader mutation-class predictions (missense vs. non-missense) fail at larger cohort scale (see [AGL Genotype-Phenotype Correlation](AGL-Genotype-Phenotype-Correlation)).
+
+## See also
+
+- [Mutation L620P](Mutation-L620P)
+- [Mutation W1327X](Mutation-W1327X)
+- [AGL Genotype-Phenotype Correlation](AGL-Genotype-Phenotype-Correlation)

@@ -6,7 +6,7 @@ up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1111/j.1399-3046.2007.00803.x"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
-supports: "[[Hepatic-Adenoma-And-HCC-Risk-In-GSDIII]]"
+supports: "[[GSD-III-Hepatic-Adenoma-And-HCC-Risk]]"
 tags: [liver-transplantation, treatment, GSD-I, GSD-IV]
 evidence: C
 lifecycle: stable
@@ -30,7 +30,7 @@ Only 2 of the 44 reviewed transplant cases were GSD-III at all — the authors' 
 
 ## Where this intersects with the project
 
-This paper is the dissenting/qualifying voice in [Hepatic Adenoma And HCC Risk In GSD-III](Hepatic-Adenoma-And-HCC-Risk-In-GSDIII) ([*supports*](Edge-Types#supports)): it does not deny that HCC risk exists (it explicitly names HCC risk as a valid transplant indication), but it frames liver disease as a comparatively minor overall morbidity source in GSD-IIIa relative to GSD-I/IV — a scope qualifier the synthesis page states explicitly rather than flattening into a uniform "liver risk" claim.
+This paper is the dissenting/qualifying voice in [GSD-III Hepatic Adenoma And HCC Risk](GSD-III-Hepatic-Adenoma-And-HCC-Risk) ([*supports*](Edge-Types#supports)): it does not deny that HCC risk exists (it explicitly names HCC risk as a valid transplant indication), but it frames liver disease as a comparatively minor overall morbidity source in GSD-IIIa relative to GSD-I/IV — a scope qualifier the synthesis page states explicitly rather than flattening into a uniform "liver risk" claim.
 
 ## Quote
 
@@ -44,4 +44,4 @@ DOI: [10.1111/j.1399-3046.2007.00803.x](https://doi.org/10.1111/j.1399-3046.2007
 
 - [Publications GSD Corpus](Publications-GSD-Corpus)
 - [GSD-III](GSD-III)
-- [Hepatic Adenoma And HCC Risk In GSD-III](Hepatic-Adenoma-And-HCC-Risk-In-GSDIII)
+- [GSD-III Hepatic Adenoma And HCC Risk](GSD-III-Hepatic-Adenoma-And-HCC-Risk)

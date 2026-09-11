@@ -6,7 +6,7 @@ up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1111/j.1365-2265.1995.tb02686.x"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
-supports: "[[Systemic-And-Endocrine-Complications-Of-GSDIII]]"
+supports: "[[Reproductive-Endocrinology-In-GSD-III]]"
 tags: [PCOS, hyperinsulinism, endocrine, GSD-I]
 evidence: C
 lifecycle: stable
@@ -16,7 +16,7 @@ updated: 2026-09-09
 
 # Hindmarsh 1995 — Polycystic Ovaries in Hepatic GSD
 
-Hindmarsh & Lee, "The prevalence of polycystic ovaries in the hepatic glycogen storage diseases: its association with hyperinsulinism" (*Clinical Endocrinology*, 1995, [doi:10.1111/j.1365-2265.1995.tb02686.x](https://doi.org/10.1111/j.1365-2265.1995.tb02686.x), PMID 7634500, 46 citations) was originally ingested as a standalone finding with no matching theme. A later batch surfaced enough further endocrine/bone/renal papers to justify [Systemic And Endocrine Complications Of GSD-III](Systemic-And-Endocrine-Complications-Of-GSDIII) ([*supports*](Edge-Types#supports)), so this page's finding is now also consolidated there alongside a corroborating paper (Lee & Leonard 1995) — exactly the "fold into a new synthesis" path [Corpus Curation Pipeline](Corpus-Curation-Pipeline)'s citation-scaling policy anticipated for standalone pages.
+Hindmarsh & Lee, "The prevalence of polycystic ovaries in the hepatic glycogen storage diseases: its association with hyperinsulinism" (*Clinical Endocrinology*, 1995, [doi:10.1111/j.1365-2265.1995.tb02686.x](https://doi.org/10.1111/j.1365-2265.1995.tb02686.x), PMID 7634500, 46 citations) was originally ingested as a standalone finding with no matching theme. A later batch surfaced enough further endocrine/bone/renal papers to justify [Reproductive Endocrinology In GSD-III](Reproductive-Endocrinology-In-GSD-III) ([*supports*](Edge-Types#supports)), so this page's finding is now also consolidated there alongside a corroborating paper (Lee & Leonard 1995) — exactly the "fold into a new synthesis" path [Corpus Curation Pipeline](Corpus-Curation-Pipeline)'s citation-scaling policy anticipated for standalone pages.
 
 ## Contribution
 
@@ -31,7 +31,7 @@ A cross-sectional study of 27 patients (13 GSD-Ia, 14 GSD-III) plus 9 normal adu
 
 ## Where this intersects with the project
 
-See [Systemic And Endocrine Complications Of GSD-III](Systemic-And-Endocrine-Complications-Of-GSDIII) for the fuller picture, including an independent corroboration of this paper's central finding.
+See [Reproductive Endocrinology In GSD-III](Reproductive-Endocrinology-In-GSD-III) for the fuller picture, including an independent corroboration of this paper's central finding.
 
 ## Quote
 
@@ -43,6 +43,6 @@ DOI: [10.1111/j.1365-2265.1995.tb02686.x](https://doi.org/10.1111/j.1365-2265.19
 
 ## See also
 
-- [Systemic And Endocrine Complications Of GSD-III](Systemic-And-Endocrine-Complications-Of-GSDIII)
+- [Reproductive Endocrinology In GSD-III](Reproductive-Endocrinology-In-GSD-III)
 - [GSD-III](GSD-III)
 - [Publications GSD Corpus](Publications-GSD-Corpus)
