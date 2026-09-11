@@ -19,7 +19,7 @@ Three independent cases document GSD-III arising from paternal uniparental isodi
 
 - **Liu, Qiu & Xu 2019** (*Molecular Genetics & Genomic Medicine*): the first reported case.
 - **Novelli et al. 2019** (same journal): a second, independent case; this patient also had profound growth retardation (<3 SD), which the authors hypothesize may relate to overexpression of DIRAS3, an imprinted tumor-suppressor gene on the same chromosome-1 region, since UPD can unmask abnormal expression of imprinted genes beyond the AGL mutation itself.
-- **Sun, Wang & Wang 2021** (same journal): a third, independent case, notable because the same paternal UPD1 event simultaneously produced homozygous pathogenic variants in **two different genes** on chromosome 1 (AGL and USH2A), causing both GSD-III and Usher syndrome type 2A in the same patient.
+- **Sun, Wang & Wang 2021** (same journal): a third, independent case, notable because the same paternal UPD1 event simultaneously produced homozygous pathogenic variants in **two different genes** on chromosome 1 (AGL and USH2A), causing both GSD-III and Usher syndrome type 2A (`MONDO:0010169`, verified via `scripts/kg/lookup-ontology-term.py lookup --prefix mondo --query "Usher syndrome type 2A" --exact`) in the same patient.
 
 ## Why this matters
 

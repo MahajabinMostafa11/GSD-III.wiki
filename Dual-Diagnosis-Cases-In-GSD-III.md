@@ -17,13 +17,15 @@ Several documented cases combine GSD-III with a second, genetically independent 
 
 ## Coincidental comorbidities
 
-- **Boesel, Wright & Tsao 1994** (*Journal of Child Neurology*): a hypotonic infant with **complete deficiency of both acid maltase (the GSD-II enzyme) and debrancher enzyme (the GSD-III enzyme) simultaneously**, dying in early infancy — a dual-*enzyme-deficiency* case, distinct from the dual-*diagnosis* cases below since both enzyme systems are biochemically deficient in one patient rather than two separate diseases merely co-occurring.
-- **Oguro, Kurokawa & Kaji 2002** (*Journal of Medical Genetics*): Costello syndrome co-occurring with GSD-III — this record's abstract is truncated before detailing whether the two conditions are mechanistically related or coincidental.
-- **Vahabi, Nilipour & Hosseini 2024**: a 5-year-old presenting with edema/ascites/jaundice initially suggesting celiac disease on histology, but liver biopsy and genetic testing confirmed co-occurring GSD-III; a gluten-free diet resolved the ascites and improved hepatic function.
+- **Boesel, Wright & Tsao 1994** (*Journal of Child Neurology*): a hypotonic infant with **complete deficiency of both acid maltase (the GSD-II enzyme, `MONDO:0009290`) and debrancher enzyme (the GSD-III enzyme) simultaneously**, dying in early infancy — a dual-*enzyme-deficiency* case, distinct from the dual-*diagnosis* cases below since both enzyme systems are biochemically deficient in one patient rather than two separate diseases merely co-occurring.
+- **Oguro, Kurokawa & Kaji 2002** (*Journal of Medical Genetics*): Costello syndrome (`MONDO:0009026`) co-occurring with GSD-III — this record's abstract is truncated before detailing whether the two conditions are mechanistically related or coincidental.
+- **Vahabi, Nilipour & Hosseini 2024**: a 5-year-old presenting with edema/ascites/jaundice initially suggesting celiac disease (`MONDO:0005130`) on histology, but liver biopsy and genetic testing confirmed co-occurring GSD-III; a gluten-free diet resolved the ascites and improved hepatic function.
 
 ## Genuine double heterozygosity for two GSDs
 
-**Quackenbush, Garibaldi & Buryk 2018** (*Journal of Pediatric Endocrinology & Metabolism*): two children with **double heterozygosity for GSD types Ia and III** (one novel mutation in each patient), presenting atypically late (ages 3.5 and 5) with short stature rather than classic infantile hypoglycemia — both resolved with nocturnal cornstarch. Here both conditions are genuinely glycogen storage diseases rather than an unrelated comorbidity, unlike the Oguro 2002 case above.
+**Quackenbush, Garibaldi & Buryk 2018** (*Journal of Pediatric Endocrinology & Metabolism*): two children with **double heterozygosity for GSD types Ia and III** (`MONDO:0002413`, parent GSD-I term — MONDO has no separate term for the Ia subtype specifically, one novel mutation in each patient), presenting atypically late (ages 3.5 and 5) with short stature rather than classic infantile hypoglycemia — both resolved with nocturnal cornstarch. Here both conditions are genuinely glycogen storage diseases rather than an unrelated comorbidity, unlike the Oguro 2002 case above.
+
+MONDO IDs on this page verified via `scripts/kg/lookup-ontology-term.py lookup --prefix mondo --query "<term>" --exact` (GSD-II bound via a fuzzy fallback since "Pompe disease" itself returns no exact MONDO match — the parent term is the closest verified fit), never hand-typed.
 
 ## See also
 
