@@ -303,3 +303,11 @@ Chronological record of wiki activity.
 - Added a "Comparator Diseases" section to `Home_GSD-III.md` and `index_GSD-III.md` linking all 12 new pages
 - `GSD-III.md`'s own `MONDO:0009291` frontmatter binding is unchanged
 - Verified after: scripted YAML/link check clean (only expected non-issues: historical page names in `log_GSD-III.md`'s own append-only entries, and placeholder example syntax in `SCHEMA_GSD-III.md`); `scripts/wiki-reciprocity.py` 0 violations across 112 content pages; `./scripts/kg/build-graph.sh` rebuilds cleanly, base triples 1888 -> 2117, and `graph.ttl` now carries 13 `ontology_id`/MONDO triples (was 1, `GSD-III.md` alone) — confirming the bindings are now actually machine-consumed, not just documentation
+
+## [2026-09-11] update | Add one-line descriptions to every page in Home's category lists
+- by: MahajabinMostafa11 via claude-code
+- Per user request: every page linked under `Home_GSD-III.md`'s `## Categories` section now carries a one-line description, so navigation doesn't require opening a page to know what's in it
+- Descriptions are pulled from (or lightly trimmed from) each page's own frontmatter `description:` field, so they stay a single source of truth rather than a second hand-written summary that can drift
+- Converted the dense `·`-separated inline lists (Clinical Complications sub-groups, Treatment sub-groups, Comparator Diseases, Research Groups & Cohorts, Individual Papers pilot batch) into one-bullet-per-page lists; kept Named Mutations and Founder Cohorts as compact `·`-separated lines with a short parenthetical tag each, since a full sentence per entry for 17 mutations would be excessive
+- Research Groups & Cohorts section now links all 9 institution pages directly from Home (previously only reachable via the `Research-Groups-And-Cohorts` index page)
+- Verified after: scripted YAML/link check on `Home_GSD-III.md` clean (0 dead links); `scripts/wiki-reciprocity.py` 0 violations across 112 content pages (Home is `type: index`, exempt from reciprocity by convention)
