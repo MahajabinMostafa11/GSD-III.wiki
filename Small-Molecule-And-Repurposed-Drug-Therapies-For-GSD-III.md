@@ -22,7 +22,7 @@ updated: 2026-09-11
 
 ## Repurposing an approved drug
 
-**Bali, Fredrickson & Kraus 2013**: repurposed alglucosidase alfa (an FDA-approved enzyme-replacement therapy for Pompe disease, GSD-II — `MONDO:0009290`, "glycogen storage disease II"; Pompe disease itself returns no exact MONDO match, this is the verified parent term via a fuzzy fallback) in vitro — primary myoblasts from 2 GSD-IIIa patients — reducing glycogen levels by 17% and 48%. The authors are explicit this needs confirmation in an in-vivo model, which this corpus does not yet contain.
+**Bali, Fredrickson & Kraus 2013**: repurposed alglucosidase alfa (an FDA-approved enzyme-replacement therapy for [Pompe disease, GSD-II](GSD-II-Pompe-Disease)) in vitro — primary myoblasts from 2 GSD-IIIa patients — reducing glycogen levels by 17% and 48%. The authors are explicit this needs confirmation in an in-vivo model, which this corpus does not yet contain.
 
 ## An autophagy activator
 
@@ -43,4 +43,5 @@ At least eight genuinely distinct experimental strategies exist across this page
 - [Mouse Models Of GSD-III](Mouse-Models-Of-GSD-III)
 - [Gene Therapy For GSD-III](Gene-Therapy-For-GSD-III)
 - [AGL Protein Turnover And Autophagy](AGL-Protein-Turnover-And-Autophagy)
+- [GSD-II (Pompe Disease)](GSD-II-Pompe-Disease)
 - [GSD-III](GSD-III)

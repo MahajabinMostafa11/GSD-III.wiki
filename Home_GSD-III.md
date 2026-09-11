@@ -80,6 +80,9 @@ An LLM-maintained knowledge base on Glycogen Storage Disease Type III (Cori/Forb
 
 **Experimental / animal models**: [Canine Models](Canine-Models-Of-GSD-III) · [Mouse Models](Mouse-Models-Of-GSD-III) · [Cell And Invertebrate Models](GSD-III-Cell-And-Invertebrate-Models) · [Gene Therapy](Gene-Therapy-For-GSD-III) · [Small-Molecule And Repurposed-Drug Therapies](Small-Molecule-And-Repurposed-Drug-Therapies-For-GSD-III)
 
+### Comparator Diseases
+Other diseases cited across this corpus for differential diagnosis, comorbidity, or phenotype contrast against GSD-III, each with its own verified MONDO frontmatter binding: [GSD-I](GSD-I) · [GSD-II (Pompe Disease)](GSD-II-Pompe-Disease) · [GSD-IV](GSD-IV) · [GSD-V (McArdle Disease)](GSD-V-McArdle-Disease) · [GSD-VI](GSD-VI) · [GSD-IX](GSD-IX) · [Niemann-Pick Disease Type B](Niemann-Pick-Disease-Type-B) · [Fabry Disease](Fabry-Disease) · [Charcot-Marie-Tooth Disease](Charcot-Marie-Tooth-Disease) · [Celiac Disease](Celiac-Disease) · [Costello Syndrome](Costello-Syndrome) · [Usher Syndrome Type 2A](Usher-Syndrome-Type-2A)
+
 ### Research Groups & Cohorts
 - [Research Groups And Cohorts](Research-Groups-And-Cohorts) — index of 9 institutions and 5 founder-mutation cohorts, identified from the corpus's own affiliation data
 

@@ -119,6 +119,21 @@ Catalog of all wiki pages, organized by category. See [Home](Home_GSD-III#where-
 - [Gene Therapy](Gene-Therapy-For-GSD-III)
 - [Small-Molecule And Repurposed-Drug Therapies](Small-Molecule-And-Repurposed-Drug-Therapies-For-GSD-III)
 
+## Comparator Diseases
+Entity pages for other diseases cited in this corpus for differential diagnosis, comorbidity, or phenotype contrast — each carries a verified `ontology_id`/`ontology_label` MONDO binding in frontmatter, so the comparison is a real graph edge, not just body text.
+- [GSD-I](GSD-I)
+- [GSD-II (Pompe Disease)](GSD-II-Pompe-Disease)
+- [GSD-IV](GSD-IV)
+- [GSD-V (McArdle Disease)](GSD-V-McArdle-Disease)
+- [GSD-VI](GSD-VI)
+- [GSD-IX](GSD-IX)
+- [Niemann-Pick Disease Type B](Niemann-Pick-Disease-Type-B)
+- [Fabry Disease](Fabry-Disease)
+- [Charcot-Marie-Tooth Disease](Charcot-Marie-Tooth-Disease)
+- [Celiac Disease](Celiac-Disease)
+- [Costello Syndrome](Costello-Syndrome)
+- [Usher Syndrome Type 2A](Usher-Syndrome-Type-2A)
+
 ## Research Groups & Cohorts
 - [Research Groups And Cohorts](Research-Groups-And-Cohorts) — index page
 - [Duke University](Research-Group-Duke-University)

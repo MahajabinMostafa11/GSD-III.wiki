@@ -20,7 +20,7 @@ Hindmarsh & Lee, "The prevalence of polycystic ovaries in the hepatic glycogen s
 
 ## Contribution
 
-A cross-sectional study of 27 patients (13 GSD-Ia, 14 GSD-III) plus 9 normal adult female controls, assessing ovarian morphology (ultrasound), oral glucose tolerance, and gonadotropin/androgen status.
+A cross-sectional study of 27 patients (13 [GSD-Ia](GSD-I), 14 GSD-III) plus 9 normal adult female controls, assessing ovarian morphology (ultrasound), oral glucose tolerance, and gonadotropin/androgen status.
 
 ## Key findings
 
@@ -45,5 +45,6 @@ DOI: [10.1111/j.1365-2265.1995.tb02686.x](https://doi.org/10.1111/j.1365-2265.19
 
 - [Research Group: UCL London](Research-Group-UCL-London)
 - [Reproductive Endocrinology In GSD-III](Reproductive-Endocrinology-In-GSD-III)
+- [GSD-I](GSD-I)
 - [GSD-III](GSD-III)
 - [Publications GSD Corpus](Publications-GSD-Corpus)

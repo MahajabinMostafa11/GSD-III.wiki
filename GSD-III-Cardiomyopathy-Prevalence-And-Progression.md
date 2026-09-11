@@ -28,7 +28,7 @@ Cardiac involvement in GSD-III consistently tracks with the GSD-IIIa/IIId (both-
 - **Boyette, Austin & Foster 2010**: 33 patients by echo — 12/23 IIIa vs. 1/10 IIIb had elevated LV mass, and 9/10 IIIa patients with repeat echoes showed *increasing* LV mass over time — the clearest confirmation that cardiac risk is not just more common in IIIa but *progressive* with age in that subtype specifically.
 - **[Hubert 2016](Hubert-2016-GSDIII-Natural-History)** (175 patients, the largest cohort): cardiac involvement in 58%, cardiomyopathy specifically in 15%.
 - **Chong-Nguyen, Fayssoil & Laforet 2018**: 37 patients across two French centers — electrical LVH in 43%, structural LVH in 43%, with heart failure with **preserved** ejection fraction the dominant pattern, increasing with age. Nonsense mutations associated with more LVH in univariate but not multivariate analysis.
-- **Seol, Jung & Koh 2023**: the first cross-subtype comparative echocardiographic dataset (62 patients: 7 GSD-III, 43 GSD-I, 12 GSD-IX) confirming GSD-III's cardiac/muscle involvement is quantitatively more severe than GSD-I's or GSD-IX's on the same protocol.
+- **Seol, Jung & Koh 2023**: the first cross-subtype comparative echocardiographic dataset (62 patients: 7 GSD-III, 43 [GSD-I](GSD-I), 12 [GSD-IX](GSD-IX)) confirming GSD-III's cardiac/muscle involvement is quantitatively more severe than GSD-I's or GSD-IX's on the same protocol.
 
 ## Age-progression confirmed by four independent methods
 
@@ -46,4 +46,6 @@ This page is marked `hub: true`: several treatment, comorbidity, and case pages 
 - [Cornstarch Therapy For GSD-III](Cornstarch-Therapy-For-GSD-III)
 - [Hubert 2016](Hubert-2016-GSDIII-Natural-History)
 - [Wolf 1992](Wolf-1992-GSDIII-Biochemical-Myopathy-Cardiomyopathy)
+- [GSD-I](GSD-I)
+- [GSD-IX](GSD-IX)
 - [GSD-III](GSD-III)

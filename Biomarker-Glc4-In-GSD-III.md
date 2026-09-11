@@ -13,7 +13,7 @@ updated: 2026-09-11
 
 # Glc4 (Urinary Tetraglucoside) As A GSD-III Biomarker
 
-Urinary glucose tetrasaccharide (Glc4), an established GSD-II (Pompe disease, `MONDO:0009290` — parent term; "Pompe disease" itself has no exact MONDO match, verified via a fuzzy `scripts/kg/lookup-ontology-term.py` fallback) biomarker, is this corpus's single strongest quantitative GSD-III biomarker finding.
+Urinary glucose tetrasaccharide (Glc4), an established [GSD-II (Pompe disease)](GSD-II-Pompe-Disease) biomarker, is this corpus's single strongest quantitative GSD-III biomarker finding.
 
 ## Origin and methodology
 
@@ -37,4 +37,5 @@ Urinary glucose tetrasaccharide (Glc4), an established GSD-II (Pompe disease, `M
 - [Creatine Kinase As A GSD-III Biomarker](Biomarker-Creatine-Kinase-In-GSD-III)
 - [GSD-III Other Candidate Biomarkers](GSD-III-Other-Candidate-Biomarkers)
 - [Canine Models Of GSD-III](Canine-Models-Of-GSD-III)
+- [GSD-II (Pompe Disease)](GSD-II-Pompe-Disease)
 - [GSD-III](GSD-III)

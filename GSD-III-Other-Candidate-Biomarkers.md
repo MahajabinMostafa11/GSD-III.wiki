@@ -21,7 +21,7 @@ Three further candidate biomarkers, spanning nearly five decades, proposed becau
 
 ## ApoC-III glycosylation
 
-**Zeman et al. 2018** (*Metabolism*): GSD-III (and GSD-IX) patients show a characteristic aberrant glycosylation pattern in serum apolipoprotein C-III.
+**Zeman et al. 2018** (*Metabolism*): GSD-III (and [GSD-IX](GSD-IX)) patients show a characteristic aberrant glycosylation pattern in serum apolipoprotein C-III.
 
 ## Galectin-3
 
@@ -35,4 +35,5 @@ Three further candidate biomarkers, spanning nearly five decades, proposed becau
 - [Biomarker Biotinidase In GSD-III](Biomarker-Biotinidase-In-GSD-III)
 - [Biomarker Glc4 In GSD-III](Biomarker-Glc4-In-GSD-III)
 - [Gene Therapy For GSD-III](Gene-Therapy-For-GSD-III)
+- [GSD-IX](GSD-IX)
 - [GSD-III](GSD-III)

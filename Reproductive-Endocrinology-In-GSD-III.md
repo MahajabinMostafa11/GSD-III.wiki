@@ -17,8 +17,8 @@ Near-universal polycystic ovarian appearance with hyperinsulinism is the best-co
 
 ## The finding
 
-- **[Hindmarsh 1995](Hindmarsh-1995-Polycystic-Ovaries-Hepatic-GSD)**: polycystic ovarian appearance in essentially all GSD-III/GSD-Ia patients past age 4.8, associated with hyperinsulinism in GSD-III and adult GSD-Ia specifically.
-- **Lee & Leonard 1995**: an independent, even broader corroboration — **all females over age 5** with GSD I, III, VI, or IX had morphologically polycystic ovaries in this cohort.
+- **[Hindmarsh 1995](Hindmarsh-1995-Polycystic-Ovaries-Hepatic-GSD)**: polycystic ovarian appearance in essentially all GSD-III/[GSD-Ia](GSD-I) patients past age 4.8, associated with hyperinsulinism in GSD-III and adult GSD-Ia specifically.
+- **Lee & Leonard 1995**: an independent, even broader corroboration — **all females over age 5** with [GSD I](GSD-I), III, [VI](GSD-VI), or [IX](GSD-IX) had morphologically polycystic ovaries in this cohort.
 
 ## A distinct male finding
 
@@ -30,4 +30,7 @@ Near-universal polycystic ovarian appearance with hyperinsulinism is the best-co
 - [Growth And Growth Hormone In GSD-III](Growth-And-Growth-Hormone-In-GSD-III)
 - [Pregnancy And Delivery Management In GSD-III](Pregnancy-And-Delivery-Management-In-GSD-III)
 - [Hindmarsh 1995](Hindmarsh-1995-Polycystic-Ovaries-Hepatic-GSD)
+- [GSD-I](GSD-I)
+- [GSD-VI](GSD-VI)
+- [GSD-IX](GSD-IX)
 - [GSD-III](GSD-III)

@@ -20,13 +20,13 @@ Weinstein & Davis, "Liver transplantation in children with glycogen storage dise
 
 ## Contribution
 
-Reviewing the English-language literature, the authors found 42 children under 19 undergoing liver transplantation for GSD complications (18 GSD-Ia, 6 GSD-Ib, 1 GSD-III, 17 GSD-IV) plus 2 additional cases at their own institution (1 GSD-Ia, 1 GSD-III).
+Reviewing the English-language literature, the authors found 42 children under 19 undergoing liver transplantation for GSD complications (18 [GSD-Ia](GSD-I), 6 GSD-Ib, 1 GSD-III, 17 [GSD-IV](GSD-IV)) plus 2 additional cases at their own institution (1 GSD-Ia, 1 GSD-III).
 
 ## Key finding relevant to GSD-III
 
 > "As liver pathology is not the major source of morbidity in GSD-Ib and GSD-IIIa, liver transplantation should only be performed when there is high risk for HCC or evidence of substantial cirrhosis or liver dysfunction."
 
-Only 2 of the 44 reviewed transplant cases were GSD-III at all — the authors' framing is that liver transplantation is rarely indicated for GSD-IIIa specifically, in contrast to GSD-IV where "liver transplantation remains the best option."
+Only 2 of the 44 reviewed transplant cases were GSD-III at all — the authors' framing is that liver transplantation is rarely indicated for GSD-IIIa specifically, in contrast to [GSD-IV](GSD-IV) where "liver transplantation remains the best option."
 
 ## Where this intersects with the project
 
@@ -44,5 +44,7 @@ DOI: [10.1111/j.1399-3046.2007.00803.x](https://doi.org/10.1111/j.1399-3046.2007
 
 - [Research Group: Duke University](Research-Group-Duke-University)
 - [Publications GSD Corpus](Publications-GSD-Corpus)
+- [GSD-I](GSD-I)
+- [GSD-IV](GSD-IV)
 - [GSD-III](GSD-III)
 - [GSD-III Hepatic Adenoma And HCC Risk](GSD-III-Hepatic-Adenoma-And-HCC-Risk)

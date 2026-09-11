@@ -13,7 +13,7 @@ updated: 2026-09-11
 
 # Biotinidase Activity As A GSD-III Biomarker
 
-Elevated serum biotinidase activity, first reported only in GSD-Ia, was later found across several hepatic GSD types — a weaker biomarker for GSD-III than for GSD-Ia, but with emerging value as a longitudinal monitoring marker.
+Elevated serum biotinidase activity, first reported only in GSD-Ia (see [GSD-I](GSD-I)), was later found across several hepatic GSD types — a weaker biomarker for GSD-III than for GSD-Ia, but with emerging value as a longitudinal monitoring marker.
 
 ## The thread
 
@@ -27,4 +27,5 @@ Elevated serum biotinidase activity, first reported only in GSD-Ia, was later fo
 - [Biomarker Creatine Kinase In GSD-III](Biomarker-Creatine-Kinase-In-GSD-III)
 - [GSD-III Other Candidate Biomarkers](GSD-III-Other-Candidate-Biomarkers)
 - [High-Protein And Ketogenic Diets For GSD-III](High-Protein-And-Ketogenic-Diets-For-GSD-III)
+- [GSD-I](GSD-I)
 - [GSD-III](GSD-III)

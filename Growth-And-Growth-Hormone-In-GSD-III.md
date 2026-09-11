@@ -19,8 +19,8 @@ Growth retardation in GSD-III has at least two distinct mechanisms documented in
 
 - **Inui, Okada & Yabuuchi 1979**: hypoinsulinemia in pediatric patients, proposed as an adaptive response to chronic hypoglycemia contributing to growth failure — in apparent tension with [Reproductive Endocrinology](Reproductive-Endocrinology-In-GSD-III)'s finding of hyperinsulinism in *adults*; this wiki does not resolve whether this reflects an age-dependent shift, since no paper studies the same patients across both ages.
 - **Dunger, Preece & Holder 1982**: in 3 patients (of 13 hepatic-GSD), growth velocity correlated positively with plasma somatomedin (IGF-1) and inversely with the glucose-insulin ratio, cortisol, and growth hormone — framing growth retardation as an adaptive response to impaired glucose homeostasis.
-- **Dunger, Preece & Leonard 1984**: in 13 patients (of 31 hepatic-GSD), most grew at **normal velocity** throughout childhood, with delayed puberty but **normal final height** — more optimistic than the general "short stature" framing elsewhere, distinguishing GSD-III's trajectory (normal rate, delayed catch-up) from GSD-I's (slow growth, no catch-up).
-- **Wu, Yang & Sun 2025**: comparing 24 GSD-I and 14 GSD-III/VI/IX children, hyperlactatemia was the only independent negative predictor of height SDS across the combined cohort — a metabolic, not purely hormonal, growth-impairment mechanism.
+- **Dunger, Preece & Leonard 1984**: in 13 patients (of 31 hepatic-GSD), most grew at **normal velocity** throughout childhood, with delayed puberty but **normal final height** — more optimistic than the general "short stature" framing elsewhere, distinguishing GSD-III's trajectory (normal rate, delayed catch-up) from [GSD-I](GSD-I)'s (slow growth, no catch-up).
+- **Wu, Yang & Sun 2025**: comparing 24 GSD-I and 14 GSD-III/[VI](GSD-VI)/[IX](GSD-IX) children, hyperlactatemia was the only independent negative predictor of height SDS across the combined cohort — a metabolic, not purely hormonal, growth-impairment mechanism.
 
 ## Broader cohort data
 
@@ -41,4 +41,7 @@ Growth retardation in GSD-III has at least two distinct mechanisms documented in
 - [Uniparental Isodisomy In GSD-III](Uniparental-Isodisomy-In-GSD-III)
 - [Reproductive Endocrinology In GSD-III](Reproductive-Endocrinology-In-GSD-III)
 - [Bone Density In GSD-III](Bone-Density-In-GSD-III)
+- [GSD-I](GSD-I)
+- [GSD-VI](GSD-VI)
+- [GSD-IX](GSD-IX)
 - [GSD-III](GSD-III)

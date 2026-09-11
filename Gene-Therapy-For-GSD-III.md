@@ -33,7 +33,7 @@ updated: 2026-09-11
 
 ## Field status
 
-**Sun 2019**, a broader GSD gene-therapy review, frames GSD-III (with GSD-IV and GSD-V) as having only "proof-of-concept" studies, in contrast to GSD-Ia and GSD-II (Pompe disease), which had reached early-phase clinical trials. **Koeberl, Koch & Lim 2025**, six years later, corroborates: GSD-III has not reached that stage as of this review. **Monteillet, Jauze & Mithieux 2019** names two specific translational obstacles — AAV transgene loss over time in liver, and the need for high vector doses to reach muscle/kidney — that the papers above have since worked to address (Sun/Choi/Yi 2025's durability data; Lim 2020's packaging solution and the MyoAAV capsid work), without yet reaching a clinical trial.
+**Sun 2019**, a broader GSD gene-therapy review, frames GSD-III (with [GSD-IV](GSD-IV) and [GSD-V](GSD-V-McArdle-Disease)) as having only "proof-of-concept" studies, in contrast to [GSD-Ia](GSD-I) and [GSD-II (Pompe disease)](GSD-II-Pompe-Disease), which had reached early-phase clinical trials. **Koeberl, Koch & Lim 2025**, six years later, corroborates: GSD-III has not reached that stage as of this review. **Monteillet, Jauze & Mithieux 2019** names two specific translational obstacles — AAV transgene loss over time in liver, and the need for high vector doses to reach muscle/kidney — that the papers above have since worked to address (Sun/Choi/Yi 2025's durability data; Lim 2020's packaging solution and the MyoAAV capsid work), without yet reaching a clinical trial.
 
 ## See also
 
@@ -42,4 +42,8 @@ updated: 2026-09-11
 - [Mouse Models Of GSD-III](Mouse-Models-Of-GSD-III)
 - [GSD-III Cell And Invertebrate Models](GSD-III-Cell-And-Invertebrate-Models)
 - [Research Group: Duke University](Research-Group-Duke-University)
+- [GSD-I](GSD-I)
+- [GSD-II (Pompe Disease)](GSD-II-Pompe-Disease)
+- [GSD-IV](GSD-IV)
+- [GSD-V (McArdle Disease)](GSD-V-McArdle-Disease)
 - [GSD-III](GSD-III)

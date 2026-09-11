@@ -26,7 +26,7 @@ Applying WES as a molecular diagnostic tool across 17 consanguineous families, t
 
 > "a novel nonsense homozygous (c.1034C>G) in PHKG2 causing glycogen storage disease type 9C (GSD9C) in a male with initial diagnosis of GSD3"
 
-This is a documented instance of a patient carrying an initial clinical **GSD-III diagnosis being overturned by genetic testing** in favor of GSD9C (a phosphorylase kinase deficiency, not an AGL/debranching-enzyme defect) — the parent ontology term is `MONDO:0700291` ("glycogen storage disease IX", verified via `scripts/kg/lookup-ontology-term.py lookup --prefix mondo --query "glycogen storage disease IX" --exact`); like GSD-III's own IIIa/IIIb/IIIc/IIId split, MONDO has no separate term for the GSD9C subtype specifically, only the parent GSD-IX term. The paper reports this kind of correction happened in roughly 25% of their solved cases across all disorders studied, not GSD specifically.
+This is a documented instance of a patient carrying an initial clinical **GSD-III diagnosis being overturned by genetic testing** in favor of GSD9C (a phosphorylase kinase deficiency, not an AGL/debranching-enzyme defect) — see [GSD-IX](GSD-IX) for the parent ontology term this subtype binds to. The paper reports this kind of correction happened in roughly 25% of their solved cases across all disorders studied, not GSD specifically.
 
 ## Where this intersects with the project
 
@@ -44,6 +44,7 @@ DOI: [10.1111/cge.12280](https://doi.org/10.1111/cge.12280) · PMID: 24102521.
 
 - [GSD-III Differential Diagnosis Pitfalls](GSD-III-Differential-Diagnosis-Pitfalls)
 - [Publications GSD Corpus](Publications-GSD-Corpus)
+- [GSD-IX](GSD-IX)
 - [GSD-III](GSD-III)
 - [Corpus Curation Pipeline](Corpus-Curation-Pipeline) — where this paper's misdiagnosis example is cited as a rationale for the `needs_review` flag
 - [GSD-III Genetic And Prenatal Testing](GSD-III-Genetic-And-Prenatal-Testing) — cites Djordjevic 2018 as a smaller-scale echo of this paper's point that sequencing, not clinical impression, resolves GSD subtype
