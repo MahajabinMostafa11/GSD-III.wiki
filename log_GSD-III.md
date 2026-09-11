@@ -321,3 +321,9 @@ Chronological record of wiki activity.
 - Found and fixed a real, separate content gap surfaced while fixing `Mogahed-Low-BMD-GSDIII.md`'s wording: its primary BMD finding (52% low BMD, 2 with osteoporosis, pediatric cohort) had never actually been added to `Bone-Density-In-GSD-III.md` despite the old text implying it was covered there — added it as a fifth source with reciprocal links both ways
 - Left untouched: mentions of "synthesis" that refer to the general verb/concept (e.g. "this wiki's own synthesis," glycogen *biosynthesis*, "Synthesis inhibition (RNAi)" section header) or to `SCHEMA_GSD-III.md`'s generic definition of the `type: synthesis` page type as part of the template's type vocabulary — none of these claim or imply the wiki still uses synthesis pages
 - Verified after: scripted YAML/link check clean across all touched files; `scripts/wiki-reciprocity.py` 0 violations across 112 content pages
+
+## [2026-09-11] lint | Full wiki health check, tighten two vague page-count claims
+- by: MahajabinMostafa11 via claude-code
+- Full 10-point checklist: 0 orphans, 0 dead links, 0 stale claims, 0 missing/broken frontmatter, 0 `type: untyped` pages, `scripts/wiki-reciprocity.py` 0 violations across 112 content pages, 0 index gaps, all 5 special files well-formed; naming-convention flags are the same 5 pre-existing HGVS-notation deviations noted in the prior lint pass, not real violations
+- While re-verifying the prior turn's "synthesis page" staleness fix, tightened "roughly 90" to the exact current figure (97: 43 `concept` + 50 `entity` + 4 `treatment`, via a direct script count of frontmatter `type:` fields) in `Publications-GSD-Corpus.md` and `Corpus-Curation-Pipeline.md`
+- Verified after: scripted YAML/link check clean; `scripts/wiki-reciprocity.py` 0 violations
