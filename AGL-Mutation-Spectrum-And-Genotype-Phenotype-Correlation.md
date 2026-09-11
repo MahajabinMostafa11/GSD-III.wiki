@@ -8,7 +8,7 @@ tags: [AGL, genotype-phenotype, synthesis]
 evidence: C
 lifecycle: active
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-09
+updated: 2026-09-11
 ---
 
 # AGL Mutation Spectrum And Genotype-Phenotype Correlation
@@ -171,5 +171,6 @@ Feeds [Cardiac And Muscle Involvement In GSD-III](Cardiac-And-Muscle-Involvement
 - [Systemic And Endocrine Complications Of GSD-III](Systemic-And-Endocrine-Complications-Of-GSDIII)
 - [Hepatic Adenoma And HCC Risk In GSD-III](Hepatic-Adenoma-And-HCC-Risk-In-GSDIII)
 - [Diagnostic Approaches For GSD-III](Diagnostic-Approaches-For-GSDIII)
+- [Research Groups And Cohorts](Research-Groups-And-Cohorts) — the population/founder-mutation cohorts this page's evidence draws on, summarized as a cross-cutting lens
 - [GSD-III](GSD-III)
 - [Publications GSD Corpus](Publications-GSD-Corpus)

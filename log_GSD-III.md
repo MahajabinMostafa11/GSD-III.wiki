@@ -4,7 +4,7 @@ title: "Log — GSD-III"
 description: "Append-only chronological record of wiki operations."
 up: "[[Home_GSD-III]]"
 lifecycle: active
-updated: 2026-09-09
+updated: 2026-09-11
 ---
 
 # Log — GSD-III
@@ -252,3 +252,13 @@ Chronological record of wiki activity.
 - Two pages — [Publications GSD Corpus](Publications-GSD-Corpus) and [Corpus Curation Pipeline](Corpus-Curation-Pipeline) — intentionally omit `evidence:` with an explanatory body note, since they describe the corpus/methodology rather than a literature-derived clinical or mechanistic claim and the A-R scale doesn't apply.
 - Found and fixed a broken `up: "[[WIKI-INDEX]]"` reference on `Home_GSD-III.md` (no such page exists anywhere in the wiki, a leftover template artifact) by dropping the field entirely, since Home_GSD-III is the genuine root of the hierarchy that every other page already points `up:` to.
 - Verified after: `scripts/wiki-reciprocity.py` reports 0 violations; no new dead links (the only hits are SCHEMA_GSD-III.md's already-documented placeholder examples plus one intentional relative path to a project skill file outside the wiki repo); every frontmatter block parses as valid YAML.
+
+## [2026-09-11] restructure | Category-based navigation; revert per-paper page pass
+- by: MahajabinMostafa11 via claude-code
+- Reverted the earlier 2026-09-11 "individual page per paper" commit (`git reset --hard` to the prior commit, local/unpushed, fully recoverable from reflog if ever needed) — per explicit user feedback, one page per paper was "a pile up of information," not useful navigation
+- Restructured `Home_GSD-III.md` into a proper category-based navigation hub: Overview / Mechanism / Diagnosis / Clinical Complications / Treatment & Experimental Therapy / Research Groups & Cohorts / Corpus & Methodology / Reference, plus a "where do I go for what" quick-reference table
+- Restructured `index_GSD-III.md`'s catalog to mirror the same category taxonomy (previously "Entities/Source summaries/Syntheses/Concepts/Reference")
+- Created [Research Groups And Cohorts](Research-Groups-And-Cohorts) (`type: entity`), a new cross-cutting page identifying which institutions and author groups actually produced this literature — mined from real Web of Science affiliation data in `raw sources/publications_gsd.json` (312/811 records carry it), not guessed from author-name frequency alone: Duke (Chen/Kishnani, 41 papers, 1980-2022), APHP Paris (Laforêt/Labrune, 27), Groningen-Naples (Derks/Smit/Rossi/Parenti, 17), Toranomon Japan (Murase/Okubo, 14), UCL London (Lee/Leonard, 12), Florida (Weinstein/Zori, 8), Ben-Gurion/Soroka Israel (Moses/Hershkovitz, 7), Cairo (El-Karaksy/Mogahed, 6), Tunis (Abdelhak/Ben Dridi, 5 WoS-indexed) — cross-referenced against the population/founder-mutation cohorts (Faroese, North African Jewish, Inuit/Nunavik, Turkish, Tunisian, Chinese) already documented on [AGL Mutation Spectrum And Genotype Phenotype Correlation](AGL-Mutation-Spectrum-And-Genotype-Phenotype-Correlation)
+- Added reciprocal back-references: [GSD-III](GSD-III), [Publications GSD Corpus](Publications-GSD-Corpus), and [AGL Mutation Spectrum And Genotype Phenotype Correlation](AGL-Mutation-Spectrum-And-Genotype-Phenotype-Correlation) all now link to the new Research Groups page
+- `MONDO:0009291` remains bound on [GSD-III](GSD-III) (unaffected by the revert) and is now also surfaced in `Home_GSD-III.md`'s opening line for visibility ahead of future KG work
+- Verified after: all 32 pages pass a scripted YAML-frontmatter and internal-link-resolution check (0 failures)

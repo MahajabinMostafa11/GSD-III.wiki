@@ -9,7 +9,7 @@ tags: [disease, metabolic-disorder, glycogen-storage-disease]
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-09
+updated: 2026-09-11
 ---
 
 # GSD-III
@@ -40,6 +40,7 @@ The corpus has been read and synthesized into recurring-finding pages, each draw
 - [Diagnostic Approaches For GSD-III](Diagnostic-Approaches-For-GSDIII) — the shift from tissue biopsy toward blood-sample and genetic testing
 - [Animal Models And Experimental Therapies For GSD-III](Animal-Models-And-Experimental-Therapies-For-GSDIII) — mouse and canine models and the experimental (non-dietary) therapies tested in them
 - [Systemic And Endocrine Complications Of GSD-III](Systemic-And-Endocrine-Complications-Of-GSDIII) — reproductive endocrinology, bone density, renal function, and diabetes
+- [Research Groups And Cohorts](Research-Groups-And-Cohorts) — which institutions and patient populations this literature actually comes from
 
 [Fahiminiya 2014](Fahiminiya-2014-WES-Qatar-GSD9C-Misdiagnosis) (a documented GSD3-to-GSD9C misdiagnosis) remains a standalone finding, relevant to corpus quality rather than clinical synthesis.
 
@@ -61,4 +62,5 @@ A seventh reference, **Schreuder, Rossi & Grünert (GeneReviews)**, is different
 - [Diagnostic Approaches For GSD-III](Diagnostic-Approaches-For-GSDIII)
 - [Animal Models And Experimental Therapies For GSD-III](Animal-Models-And-Experimental-Therapies-For-GSDIII)
 - [Systemic And Endocrine Complications Of GSD-III](Systemic-And-Endocrine-Complications-Of-GSDIII)
+- [Research Groups And Cohorts](Research-Groups-And-Cohorts)
 - [Fahiminiya 2014](Fahiminiya-2014-WES-Qatar-GSD9C-Misdiagnosis)

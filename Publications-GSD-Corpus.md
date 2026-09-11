@@ -10,7 +10,7 @@ dependsOn: "[[Corpus-Curation-Pipeline]]"
 tags: [corpus, bibliography, literature-review]
 lifecycle: active
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-09
+updated: 2026-09-11
 ---
 
 # Publications GSD Corpus
@@ -56,7 +56,7 @@ The mechanics of how the triangulation, overlap categorization, and enrichment a
 
 ## Where this intersects with the project
 
-This corpus is the raw material for the `scripts/kg/lookup-ontology-term.py` ontology-binding workflow (project repo's `ontology-binding` skill) and for any future per-record or per-theme wiki pages (e.g. subtype-specific literature synthesis, if the `keywords` field is later mined).
+This corpus is the raw material for the `scripts/kg/lookup-ontology-term.py` ontology-binding workflow (project repo's `ontology-binding` skill) and for any future per-record or per-theme wiki pages (e.g. subtype-specific literature synthesis, if the `keywords` field is later mined). It is also the source for [Research Groups And Cohorts](Research-Groups-And-Cohorts), which mines this corpus's affiliation/authorship fields to identify the recurring institutions and population cohorts behind the literature.
 
 ## Individual paper pages and synthesis coverage
 
