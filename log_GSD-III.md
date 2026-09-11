@@ -283,3 +283,14 @@ Chronological record of wiki activity.
 - Closed a pre-existing gap (not introduced this session): added `tags:`/`sources:` to `Edge-Types.md` and the 4 nav files (`Home_GSD-III.md`, `SCHEMA_GSD-III.md`, `index_GSD-III.md`, `log_GSD-III.md`), and added `log_GSD-III` to the Index's Overview section
 - Two candidate missing-concept-pages noted but not created (borderline, each is currently a brief aside on 4 pages rather than a substantial independent topic): "glycophagy," "vacuolar myopathy"
 - `Corpus-Curation-Pipeline.md` and `Publications-GSD-Corpus.md` show as missing `evidence:` but this is intentional and already explained in each page's own body text (corpus/methodology pages, not clinical claims), not a real gap
+
+## [2026-09-11] update | Bind MONDO IDs on comparator/misdiagnosis diseases
+- by: MahajabinMostafa11 via claude-code
+- Per user request (working with MONDO only, for now), added `MONDO:` IDs inline wherever a *distinct, verified other disease* is the substantive subject of a finding — not just a passing background word. All looked up via `scripts/kg/lookup-ontology-term.py`, never hand-typed; parent-term/no-exact-match cases (GSD-Ia, GSD9C, Pompe disease, generic "motor neuron disease") are noted honestly rather than forced to a specific-sounding ID, mirroring `GSD-III.md`'s own subtype-caution precedent
+- `Fahiminiya-2014-WES-Qatar-GSD9C-Misdiagnosis.md`: `MONDO:0700291` (glycogen storage disease IX, parent term for GSD9C)
+- `GSD-III-Differential-Diagnosis-Pitfalls.md`: Charcot-Marie-Tooth disease `MONDO:0015626`, Niemann-Pick disease type B `MONDO:0011871`, GSD-IX `MONDO:0700291`, Fabry disease `MONDO:0010526`, GSD-VI `MONDO:0009294`, GSD-I (parent) `MONDO:0002413`, celiac disease `MONDO:0005130`; "motor neuron disease" left unbound — the source paper's label is generic and MONDO has no exact term for it, only named subtypes
+- `Dual-Diagnosis-Cases-In-GSD-III.md`: GSD-II/Pompe `MONDO:0009290` (fuzzy-fallback parent term), Costello syndrome `MONDO:0009026`, celiac disease `MONDO:0005130`, GSD-I (parent) `MONDO:0002413`
+- `Uniparental-Isodisomy-In-GSD-III.md`: Usher syndrome type 2A `MONDO:0010169`
+- `Small-Molecule-And-Repurposed-Drug-Therapies-For-GSD-III.md` and `Biomarker-Glc4-In-GSD-III.md`: GSD-II/Pompe `MONDO:0009290`
+- `GSD-III.md`'s own `MONDO:0009291` binding (frontmatter `ontology_id`/`ontology_label`) is unchanged — still the only page with a *frontmatter* ontology binding, since it's the only page whose entire subject is one ontology-indexed disease; all IDs added in this pass are inline body citations on pages that only *mention* another disease as a comparator/reclassification/comorbidity
+- Verified after: scripted YAML/link check and `scripts/wiki-reciprocity.py` both clean (0 failures) across all 106 pages
