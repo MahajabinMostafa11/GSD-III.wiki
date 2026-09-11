@@ -28,6 +28,8 @@ Exon 3 mutation testing can distinguish IIIb from IIIa from a blood sample, avoi
 
 ## See also
 
+- [W680X, R864X, and R1228X — AGL Second Alleles Not Specific to GSD-IIIb](Mutation-W680X-R864X-R1228X)
+- [Pulmonary Vascular Disease In GSD-III](Pulmonary-Vascular-Disease-In-GSD-III)
 - [AGL Genotype-Phenotype Correlation](AGL-Genotype-Phenotype-Correlation)
 - [Mutation IVS32 Splice Variant](Mutation-IVS32-Splice-Variant)
 - [GSD-III Genetic And Prenatal Testing](GSD-III-Genetic-And-Prenatal-Testing)

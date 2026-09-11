@@ -5,7 +5,8 @@ description: "The typed-edge predicate vocabulary used in this wiki's frontmatte
 up: "[[SCHEMA_GSD-III]]"
 tags: [conventions, vocabulary, kg]
 lifecycle: active
-updated: 2026-09-09
+sources: ["SCHEMA_GSD-III.md"]
+updated: 2026-09-11
 ---
 
 # Edge Types

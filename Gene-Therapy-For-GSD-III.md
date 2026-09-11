@@ -37,6 +37,7 @@ updated: 2026-09-11
 
 ## See also
 
+- [Other Candidate GSD-III Biomarkers](GSD-III-Other-Candidate-Biomarkers)
 - [Small Molecule And Repurposed Drug Therapies For GSD-III](Small-Molecule-And-Repurposed-Drug-Therapies-For-GSD-III)
 - [Mouse Models Of GSD-III](Mouse-Models-Of-GSD-III)
 - [GSD-III Cell And Invertebrate Models](GSD-III-Cell-And-Invertebrate-Models)

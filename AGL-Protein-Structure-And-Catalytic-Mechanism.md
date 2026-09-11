@@ -44,6 +44,7 @@ The catalytic-site mapping here is the mechanistic basis for [Mutation R1147G](M
 
 ## See also
 
+- [AGL Protein Turnover And Autophagy](AGL-Protein-Turnover-And-Autophagy)
 - [AGL Gene Structure And Cloning](AGL-Gene-Structure-And-Cloning)
 - [Mutation R1147G](Mutation-R1147G)
 - [Mutation L620P](Mutation-L620P)

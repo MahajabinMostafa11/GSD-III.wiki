@@ -48,6 +48,7 @@ This is the molecular-mechanism substrate for [Cardiac And Muscle Involvement In
 
 ## See also
 
+- [Cheng 2007 — AGL Ubiquitination Links Cori Disease and Lafora Disease](Cheng-2007-AGL-Ubiquitination-Cori-Lafora)
 - [Enghild 1992](Enghild-1992-AGL-cDNA-Cloning)
 - [Dawson 1996](Dawson-1996-AGL-Gene-Structure)
 - [Bao 1996](Bao-1996-AGL-Exon3-Mutations-GSDIIIb)

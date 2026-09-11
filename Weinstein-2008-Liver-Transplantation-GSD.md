@@ -42,6 +42,7 @@ DOI: [10.1111/j.1399-3046.2007.00803.x](https://doi.org/10.1111/j.1399-3046.2007
 
 ## See also
 
+- [Research Group: Duke University](Research-Group-Duke-University)
 - [Publications GSD Corpus](Publications-GSD-Corpus)
 - [GSD-III](GSD-III)
 - [GSD-III Hepatic Adenoma And HCC Risk](GSD-III-Hepatic-Adenoma-And-HCC-Risk)

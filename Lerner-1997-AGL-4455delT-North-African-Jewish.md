@@ -40,6 +40,9 @@ PMID: [9412782](https://pubmed.ncbi.nlm.nih.gov/9412782/). No DOI is recorded fo
 
 ## See also
 
+- [Founder Mutation Cohort: North African Jewish](Founder-Mutation-Cohort-North-African-Jewish)
+- [4455delT — North African Jewish Founder AGL Mutation](Mutation-4455delT)
+- [c.4456delT — Inuit (Nunavik) Founder AGL Mutation](Mutation-c4456delT)
 - [Publications GSD Corpus](Publications-GSD-Corpus)
 - [GSD-III](GSD-III)
 - [AGL Genotype-Phenotype Correlation](AGL-Genotype-Phenotype-Correlation)

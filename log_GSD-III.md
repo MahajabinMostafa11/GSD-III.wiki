@@ -3,7 +3,9 @@ type: index
 title: "Log — GSD-III"
 description: "Append-only chronological record of wiki operations."
 up: "[[Home_GSD-III]]"
+tags: [navigation, changelog]
 lifecycle: active
+sources: []
 updated: 2026-09-11
 ---
 

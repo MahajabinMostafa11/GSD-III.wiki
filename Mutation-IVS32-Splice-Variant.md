@@ -26,6 +26,9 @@ updated: 2026-09-11
 
 ## See also
 
+- [AGL Recurrent Mutations](AGL-Recurrent-Mutations)
+- [3964delT — Severe Early-Onset AGL Frameshift Mutation](Mutation-3964delT)
+- [R285X — AGL Mutation Recurrent Across Italy, Japan, and Korea](Mutation-R285X)
 - [Mutation Exon3 17delAG Q6X](Mutation-Exon3-17delAG-Q6X)
 - [Founder Mutation Cohort: Tunisia](Founder-Mutation-Cohort-Tunisia)
 - [AGL Genotype-Phenotype Correlation](AGL-Genotype-Phenotype-Correlation)

@@ -7,6 +7,7 @@ concept: "[[GSD-III]]"
 supports: ["[[GSD-III-Cardiomyopathy-Prevalence-And-Progression]]", "[[AGL-Gene-Structure-And-Cloning]]"]
 tags: [AGL, genotype-phenotype, mutation-spectrum]
 evidence: C
+hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
 updated: 2026-09-11
@@ -43,6 +44,8 @@ Whether a GSD-III patient's specific AGL genotype predicts their clinical course
 ## Conclusion (honestly scoped)
 
 Subtype remains the most reliable predictor. Exon-3 mutations are the *most common* cause of GSD-IIIb in the largest samples, but not the *only* cause. Fine-grained genotype beyond the subtype split is still not shown to predict complication severity in the largest cohort studied. The clearest cases of successful fine-grained prediction are R1147G and L620P — each independently confirmed both clinically and biochemically — showing such prediction is possible for specific mutations, just not yet generalizable to broad classes. Several specific mutations (the intron-32 splice variant, R408X, W1327X, R285X, c.1735+1G>T) have each recurred independently across two or more unrelated populations — recurrence, not single-founder spread, appears to be the norm for this gene's more common alleles (see [AGL Recurrent Mutations](AGL-Recurrent-Mutations)). Glaser 2009's W1327X family is a genuine complication even to the "same mutation, similar outcome across populations" pattern otherwise documented for recurrent alleles.
+
+This page is marked `hub: true`: all 17 named-mutation entity pages carry `up:` pointing here, and this page is not expected to individually enumerate each one back — see [Index](index_GSD-III#named-mutations-entity-pages) for the full list.
 
 ## See also
 

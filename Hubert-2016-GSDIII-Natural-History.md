@@ -45,6 +45,7 @@ DOI: [10.1007/s10545-016-9932-2](https://doi.org/10.1007/s10545-016-9932-2) · P
 
 ## See also
 
+- [p.L620P — Isolated Transferase-Deficiency AGL Mutation](Mutation-L620P)
 - [Publications GSD Corpus](Publications-GSD-Corpus) — the corpus this paper is part of
 - [GSD-III](GSD-III) — the disease entity
 - [AGL Genotype-Phenotype Correlation](AGL-Genotype-Phenotype-Correlation)

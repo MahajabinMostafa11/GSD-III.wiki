@@ -58,6 +58,11 @@ Across case reports, small series, two randomized trials, a national guideline, 
 
 ## See also
 
+- [Biotinidase Activity As A GSD-III Biomarker](Biomarker-Biotinidase-In-GSD-III)
+- [Creatine Kinase As A GSD-III Biomarker](Biomarker-Creatine-Kinase-In-GSD-III)
+- [GSD-III Dietary Guidelines, Consensus, And Decompensation Triggers](GSD-III-Dietary-Guidelines-And-Consensus)
+- [Mouse Models Of GSD-III](Mouse-Models-Of-GSD-III)
+- [c.1735+1G>T — Recurrent Chinese AGL Splice Variant](Mutation-c1735plus1GT)
 - [Cornstarch Therapy For GSD-III](Cornstarch-Therapy-For-GSD-III)
 - [Clinical Trials In GSD-III](Clinical-Trials-In-GSD-III)
 - [GSD-III Cardiomyopathy Prevalence And Progression](GSD-III-Cardiomyopathy-Prevalence-And-Progression)

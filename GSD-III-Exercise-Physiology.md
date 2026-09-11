@@ -42,6 +42,8 @@ Exercise intolerance in GSD-IIIa has a *dynamic*, exercise-triggered energy-supp
 
 ## See also
 
+- [Clinical Trials In GSD-III](Clinical-Trials-In-GSD-III)
+- [GSD-III Patient-Reported Burden And Quality Of Life](GSD-III-Patient-Reported-Burden-And-QoL)
 - [GSD-III Cardiomyopathy Prevalence And Progression](GSD-III-Cardiomyopathy-Prevalence-And-Progression)
 - [High-Protein And Ketogenic Diets For GSD-III](High-Protein-And-Ketogenic-Diets-For-GSD-III)
 - [GSD-III](GSD-III)

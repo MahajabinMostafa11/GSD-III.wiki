@@ -42,6 +42,7 @@ DOI: [10.7326/0003-4819-116-11-896](https://doi.org/10.7326/0003-4819-116-11-896
 
 ## See also
 
+- [Research Group: Duke University](Research-Group-Duke-University)
 - [Publications GSD Corpus](Publications-GSD-Corpus)
 - [GSD-III](GSD-III)
 - [GSD-III Cardiomyopathy Prevalence And Progression](GSD-III-Cardiomyopathy-Prevalence-And-Progression)

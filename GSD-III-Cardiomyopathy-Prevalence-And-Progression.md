@@ -7,6 +7,7 @@ concept: "[[GSD-III]]"
 supports: ["[[AGL-Genotype-Phenotype-Correlation]]"]
 tags: [cardiac, cardiomyopathy]
 evidence: C
+hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
 updated: 2026-09-11
@@ -36,6 +37,8 @@ Echocardiography (Boyette 2010, Matthews 1993), EMG/motor testing (see [GSD-III 
 ## Where this intersects with the project
 
 Draws directly on the subtype mechanism explained in [AGL Gene Structure And Cloning](AGL-Gene-Structure-And-Cloning) and [AGL Genotype-Phenotype Correlation](AGL-Genotype-Phenotype-Correlation).
+
+This page is marked `hub: true`: several treatment, comorbidity, and case pages (dietary interventions, perioperative management, patient-reported burden, atypical presentations) carry a `supports:` or body link here as the central cardiac-outcome page, and this page is not expected to individually enumerate each one back.
 
 ## See also
 

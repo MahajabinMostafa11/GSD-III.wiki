@@ -45,6 +45,8 @@ DOI: [10.1172/JCI118799](https://doi.org/10.1172/JCI118799) · PMID: 8755644.
 
 ## See also
 
+- [Exon 3 Mutations (17delAG / Q6X) — Distinguish GSD-IIIb From GSD-IIIa](Mutation-Exon3-17delAG-Q6X)
+- [W680X, R864X, and R1228X — AGL Second Alleles Not Specific to GSD-IIIb](Mutation-W680X-R864X-R1228X)
 - [Publications GSD Corpus](Publications-GSD-Corpus)
 - [GSD-III](GSD-III)
 - [AGL Gene Structure And Cloning](AGL-Gene-Structure-And-Cloning)

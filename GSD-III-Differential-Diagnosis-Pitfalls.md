@@ -31,6 +31,10 @@ Several documented cases show GSD-III confused with other conditions in both dir
 
 ## See also
 
+- [The GSD-III Facial-Phenotype Dispute](GSD-III-Facial-Phenotype-Dispute)
+- [GSD-III Functional And Enzymatic Testing](GSD-III-Functional-And-Enzymatic-Testing)
+- [GSD-III Imaging And Spectroscopy](GSD-III-Imaging-And-Spectroscopy)
+- [Renal Function In GSD-III](Renal-Function-In-GSD-III)
 - [GSD-III Genetic And Prenatal Testing](GSD-III-Genetic-And-Prenatal-Testing)
 - [Fahiminiya 2014](Fahiminiya-2014-WES-Qatar-GSD9C-Misdiagnosis)
 - [Dual-Diagnosis Cases In GSD-III](Dual-Diagnosis-Cases-In-GSD-III)

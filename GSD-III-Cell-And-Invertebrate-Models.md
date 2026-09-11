@@ -30,6 +30,7 @@ Beyond mouse and dog, this corpus documents rat, human stem-cell, and nematode G
 
 ## See also
 
+- [Proposed Mechanisms For GSD-III Cirrhosis-To-HCC Progression](GSD-III-Hepatic-Adenoma-And-HCC-Mechanisms)
 - [Mouse Models Of GSD-III](Mouse-Models-Of-GSD-III)
 - [Canine Models Of GSD-III](Canine-Models-Of-GSD-III)
 - [Gene Therapy For GSD-III](Gene-Therapy-For-GSD-III)

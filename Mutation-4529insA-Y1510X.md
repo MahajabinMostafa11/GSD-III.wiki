@@ -24,5 +24,6 @@ updated: 2026-09-11
 
 ## See also
 
+- [3964delT — Severe Early-Onset AGL Frameshift Mutation](Mutation-3964delT)
 - [AGL Genotype-Phenotype Correlation](AGL-Genotype-Phenotype-Correlation)
 - [Mutation W680X-R864X-R1228X](Mutation-W680X-R864X-R1228X)

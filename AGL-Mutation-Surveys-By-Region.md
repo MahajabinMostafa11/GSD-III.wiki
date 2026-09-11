@@ -47,6 +47,8 @@ Korea: **Choi, Kim & Eun 2008** (first adult-diagnosed Korean case).
 
 ## See also
 
+- [c.1735+1G>T — Recurrent Chinese AGL Splice Variant](Mutation-c1735plus1GT)
+- [c.2681+1G>A — Most Frequent Italian AGL Mutation](Mutation-c2681plus1GA)
 - [AGL Genotype-Phenotype Correlation](AGL-Genotype-Phenotype-Correlation)
 - [AGL Recurrent Mutations](AGL-Recurrent-Mutations)
 - [Research Groups And Cohorts](Research-Groups-And-Cohorts)

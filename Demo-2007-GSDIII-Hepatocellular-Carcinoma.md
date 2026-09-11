@@ -43,6 +43,7 @@ DOI: [10.1016/j.jhep.2006.09.022](https://doi.org/10.1016/j.jhep.2006.09.022) ·
 
 ## See also
 
+- [Proposed Mechanisms For GSD-III Cirrhosis-To-HCC Progression](GSD-III-Hepatic-Adenoma-And-HCC-Mechanisms)
 - [Publications GSD Corpus](Publications-GSD-Corpus)
 - [GSD-III](GSD-III)
 - [GSD-III Hepatic Adenoma And HCC Risk](GSD-III-Hepatic-Adenoma-And-HCC-Risk)

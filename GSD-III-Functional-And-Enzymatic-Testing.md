@@ -37,6 +37,8 @@ Before genetic testing existed, GSD-III diagnosis and carrier detection relied o
 
 ## See also
 
+- [The GSD-III Atherosclerosis-Risk Dispute](Atherosclerosis-Risk-Dispute-In-GSD-III)
+- [GSD-III Imaging And Spectroscopy](GSD-III-Imaging-And-Spectroscopy)
 - [GSD-III Genetic And Prenatal Testing](GSD-III-Genetic-And-Prenatal-Testing)
 - [AGL Genotype-Phenotype Correlation](AGL-Genotype-Phenotype-Correlation)
 - [GSD-III Differential Diagnosis Pitfalls](GSD-III-Differential-Diagnosis-Pitfalls)

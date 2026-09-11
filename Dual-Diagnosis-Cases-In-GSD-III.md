@@ -27,6 +27,7 @@ Several documented cases combine GSD-III with a second, genetically independent 
 
 ## See also
 
+- [GSD-III Differential Diagnosis Pitfalls](GSD-III-Differential-Diagnosis-Pitfalls)
 - [Uniparental Isodisomy In GSD-III](Uniparental-Isodisomy-In-GSD-III)
 - [AGL Genotype-Phenotype Correlation](AGL-Genotype-Phenotype-Correlation)
 - [GSD-III](GSD-III)

@@ -8,6 +8,7 @@ ingestion_depth: abstract
 concept: "[[GSD-III]]"
 dependsOn: "[[Corpus-Curation-Pipeline]]"
 tags: [corpus, bibliography, literature-review]
+hub: true
 lifecycle: active
 sources: ["raw sources/publications_gsd.json"]
 updated: 2026-09-11
@@ -81,6 +82,8 @@ Representative `claude_enrichment.notes` value (record: mouse-model GSDIII study
 ## Link to the source
 
 `raw sources/publications_gsd.json` (393,215 lines, committed 2026-09-09 in `26ee8fd`). Treated as immutable raw data per [SCHEMA_GSD-III](SCHEMA_GSD-III) — read but never edited by the wiki.
+
+This page is marked `hub: true`: nearly every content page in the wiki carries `up:` pointing here (directly or via `GSD-III`), and this page is not expected to individually enumerate each one back — see [Index](index_GSD-III) for the full catalog.
 
 ## See also
 

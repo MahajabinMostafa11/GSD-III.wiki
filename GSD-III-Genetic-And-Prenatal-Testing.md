@@ -37,6 +37,7 @@ Draws on the same subtype-genotype link documented in [AGL Genotype-Phenotype Co
 
 ## See also
 
+- [Fahiminiya 2014 — WES in Consanguineous Qatari Families Reclassifies a GSD-III Diagnosis](Fahiminiya-2014-WES-Qatar-GSD9C-Misdiagnosis)
 - [GSD-III Functional And Enzymatic Testing](GSD-III-Functional-And-Enzymatic-Testing)
 - [AGL Genotype-Phenotype Correlation](AGL-Genotype-Phenotype-Correlation)
 - [Mutation Exon3 17delAG Q6X](Mutation-Exon3-17delAG-Q6X)

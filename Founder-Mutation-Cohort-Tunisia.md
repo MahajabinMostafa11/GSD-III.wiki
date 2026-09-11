@@ -26,6 +26,7 @@ This population is studied primarily by the [Tunis (Institut Pasteur / Tunis-El-
 
 ## See also
 
+- [IVS32-12A>G — Intron-32 Splice Variant AGL Mutation](Mutation-IVS32-Splice-Variant)
 - [Mutation W1327X](Mutation-W1327X)
 - [Mutation c3216-3217delGA](Mutation-c3216-3217delGA)
 - [Research Group: Tunis](Research-Group-Tunis)

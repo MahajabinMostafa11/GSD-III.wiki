@@ -3,7 +3,9 @@ type: index
 title: "Index — GSD-III"
 description: "Catalog of every wiki page, organized by category."
 up: "[[Home_GSD-III]]"
+tags: [navigation, catalog]
 lifecycle: active
+sources: []
 updated: 2026-09-11
 ---
 
@@ -13,6 +15,7 @@ Catalog of all wiki pages, organized by category. See [Home](Home_GSD-III#where-
 
 ## Overview
 - [Home](Home_GSD-III) — project summary and category navigation
+- [Log](log_GSD-III) — chronological record of wiki updates
 - [GSD-III](GSD-III) — Glycogen Storage Disease Type III (Cori/Forbes disease), AGL deficiency, `MONDO:0009291`
 
 ## Mechanism

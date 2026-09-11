@@ -39,6 +39,8 @@ At least eight genuinely distinct experimental strategies exist across this page
 
 ## See also
 
+- [Canine Models Of GSD-III](Canine-Models-Of-GSD-III)
+- [Mouse Models Of GSD-III](Mouse-Models-Of-GSD-III)
 - [Gene Therapy For GSD-III](Gene-Therapy-For-GSD-III)
 - [AGL Protein Turnover And Autophagy](AGL-Protein-Turnover-And-Autophagy)
 - [GSD-III](GSD-III)

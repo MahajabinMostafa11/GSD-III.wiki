@@ -2,7 +2,9 @@
 type: index
 title: "GSD-III Wiki Home"
 description: "Human-facing entry point and navigation for the GSD-III project wiki."
+tags: [navigation, overview]
 lifecycle: active
+sources: ["index_GSD-III.md"]
 updated: 2026-09-11
 ---
 

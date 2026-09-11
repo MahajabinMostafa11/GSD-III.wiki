@@ -20,5 +20,6 @@ updated: 2026-09-11
 
 ## See also
 
+- [c.4456delT — Inuit (Nunavik) Founder AGL Mutation](Mutation-c4456delT)
 - [Founder Mutation Cohort: North African Jewish](Founder-Mutation-Cohort-North-African-Jewish)
 - [Lerner 1997](Lerner-1997-AGL-4455delT-North-African-Jewish)

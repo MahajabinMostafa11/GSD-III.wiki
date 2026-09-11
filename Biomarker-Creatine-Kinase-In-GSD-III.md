@@ -26,6 +26,7 @@ CK is also used as a treatment-response marker throughout [Dietary And Nutrition
 
 ## See also
 
+- [Biotinidase Activity As A GSD-III Biomarker](Biomarker-Biotinidase-In-GSD-III)
 - [GSD-III Other Candidate Biomarkers](GSD-III-Other-Candidate-Biomarkers)
 - [Biomarker Glc4 In GSD-III](Biomarker-Glc4-In-GSD-III)
 - [GSD-III](GSD-III)

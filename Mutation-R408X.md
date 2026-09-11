@@ -28,6 +28,7 @@ Simonsen 2001 estimated Faroese GSD-IIIa prevalence at 1:3100–3600 based on th
 
 ## See also
 
+- [R285X — AGL Mutation Recurrent Across Italy, Japan, and Korea](Mutation-R285X)
 - [Founder Mutation Cohort: Faroe Islands](Founder-Mutation-Cohort-Faroe-Islands)
 - [AGL Recurrent Mutations](AGL-Recurrent-Mutations)
 - [AGL Genotype-Phenotype Correlation](AGL-Genotype-Phenotype-Correlation)

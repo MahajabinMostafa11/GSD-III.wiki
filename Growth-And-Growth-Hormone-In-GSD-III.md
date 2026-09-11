@@ -37,6 +37,7 @@ Growth retardation in GSD-III has at least two distinct mechanisms documented in
 
 ## See also
 
+- [Diabetes And Pancreatic Findings In GSD-III](Diabetes-And-Pancreatic-Findings-In-GSD-III)
 - [Uniparental Isodisomy In GSD-III](Uniparental-Isodisomy-In-GSD-III)
 - [Reproductive Endocrinology In GSD-III](Reproductive-Endocrinology-In-GSD-III)
 - [Bone Density In GSD-III](Bone-Density-In-GSD-III)

@@ -43,6 +43,7 @@ DOI: [10.1111/j.1365-2265.1995.tb02686.x](https://doi.org/10.1111/j.1365-2265.19
 
 ## See also
 
+- [Research Group: UCL London](Research-Group-UCL-London)
 - [Reproductive Endocrinology In GSD-III](Reproductive-Endocrinology-In-GSD-III)
 - [GSD-III](GSD-III)
 - [Publications GSD Corpus](Publications-GSD-Corpus)

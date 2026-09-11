@@ -34,5 +34,7 @@ Whether peripheral neuropathy is a real feature of GSD-III is actively disputed 
 
 ## See also
 
+- [GSD-III Atypical Presentations](GSD-III-Atypical-Presentations)
+- [GSD-III Dietary Guidelines, Consensus, And Decompensation Triggers](GSD-III-Dietary-Guidelines-And-Consensus)
 - [GSD-III Cardiomyopathy Prevalence And Progression](GSD-III-Cardiomyopathy-Prevalence-And-Progression)
 - [GSD-III](GSD-III)

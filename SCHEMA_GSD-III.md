@@ -3,8 +3,10 @@ type: reference
 title: "Wiki Schema — GSD-III"
 description: "The authoritative wiki conventions reference: page format, frontmatter, evidence grading, and operations."
 up: "[[Home_GSD-III]]"
+tags: [conventions, schema]
 lifecycle: active
-updated: 2026-09-09
+sources: ["https://github.com/la3d/llm-wiki-colab"]
+updated: 2026-09-11
 ---
 
 # Wiki Schema — GSD-III

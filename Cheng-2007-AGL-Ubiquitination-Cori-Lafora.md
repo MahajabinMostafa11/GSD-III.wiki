@@ -42,6 +42,8 @@ DOI: [10.1101/gad.1553207](https://doi.org/10.1101/gad.1553207) · PMID: 1790892
 
 ## See also
 
+- [AGL Protein Turnover And Autophagy](AGL-Protein-Turnover-And-Autophagy)
+- [G1448R — First AGL Missense Mutation Identified](Mutation-G1448R)
 - [Publications GSD Corpus](Publications-GSD-Corpus)
 - [GSD-III](GSD-III)
 - [AGL Gene Structure And Cloning](AGL-Gene-Structure-And-Cloning) — related but distinct: gene/cDNA structure rather than protein turnover

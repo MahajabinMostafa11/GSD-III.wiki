@@ -20,5 +20,6 @@ R864X and R1228X also occurred in GSD-IIIa patients in Bao 1996's sample — 10.
 
 ## See also
 
+- [4529insA (Y1510X) — Severe Fatal Pediatric AGL Mutation](Mutation-4529insA-Y1510X)
 - [Mutation Exon3 17delAG Q6X](Mutation-Exon3-17delAG-Q6X)
 - [AGL Genotype-Phenotype Correlation](AGL-Genotype-Phenotype-Correlation)

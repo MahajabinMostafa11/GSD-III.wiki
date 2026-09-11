@@ -28,5 +28,7 @@ Lu 2016 additionally found missense and small in-frame-deletion mutations (as di
 
 ## See also
 
+- [p.D627Y and p.A1400fs — Irish AGL Mutations, Divergent Severity](Mutation-D627Y-And-A1400fs)
+- [Research Groups & Cohorts — GSD-III Literature](Research-Groups-And-Cohorts)
 - [AGL Mutation Surveys By Region](AGL-Mutation-Surveys-By-Region)
 - [AGL Recurrent Mutations](AGL-Recurrent-Mutations)

@@ -24,6 +24,8 @@ updated: 2026-09-11
 
 ## See also
 
+- [AGL Protein Structure And Catalytic Mechanism](AGL-Protein-Structure-And-Catalytic-Mechanism)
+- [Founder Mutation Cohort: Turkey](Founder-Mutation-Cohort-Turkey)
 - [Mutation L620P](Mutation-L620P)
 - [Mutation W1327X](Mutation-W1327X)
 - [AGL Genotype-Phenotype Correlation](AGL-Genotype-Phenotype-Correlation)

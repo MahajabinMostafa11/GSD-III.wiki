@@ -26,6 +26,8 @@ Near-universal polycystic ovarian appearance with hyperinsulinism is the best-co
 
 ## See also
 
+- [Diabetes And Pancreatic Findings In GSD-III](Diabetes-And-Pancreatic-Findings-In-GSD-III)
+- [Growth And Growth Hormone In GSD-III](Growth-And-Growth-Hormone-In-GSD-III)
 - [Pregnancy And Delivery Management In GSD-III](Pregnancy-And-Delivery-Management-In-GSD-III)
 - [Hindmarsh 1995](Hindmarsh-1995-Polycystic-Ovaries-Hepatic-GSD)
 - [GSD-III](GSD-III)
