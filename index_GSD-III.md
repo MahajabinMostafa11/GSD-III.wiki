@@ -11,7 +11,7 @@ updated: 2026-09-11
 
 # Index — GSD-III
 
-Catalog of all wiki pages, organized by category. See [Home](Home_GSD-III#where-do-i-go-for-what) for a "what do I read for X" guide.
+Catalog of all wiki pages, organized by category. See [Home](Home_GSD-III) for the project summary and category navigation.
 
 ## Overview
 - [Home](Home_GSD-III) — project summary and category navigation

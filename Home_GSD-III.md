@@ -18,20 +18,6 @@ An LLM-maintained knowledge base on Glycogen Storage Disease Type III (Cori/Forb
 - **[Log](log_GSD-III)** — chronological record of wiki updates
 - **[SCHEMA](SCHEMA_GSD-III)** — page conventions, if you're editing rather than reading
 
-## Where do I go for what?
-
-| I want to know... | Go to |
-|---|---|
-| What GSD-III *is* — subtypes, ontology ID | [GSD-III](GSD-III) |
-| A specific gene mutation (R408X, W1327X, ...) | Molecular Mechanism → Named Mutations, below |
-| A specific patient population/founder cohort | Molecular Mechanism → Founder Cohorts, or [Research Groups And Cohorts](Research-Groups-And-Cohorts) |
-| Who did this research | [Research Groups And Cohorts](Research-Groups-And-Cohorts) |
-| How it's diagnosed | Diagnosis, below |
-| A specific complication (cardiac, hepatic, bone, renal...) | Clinical Complications, below |
-| How it's treated / what's experimental | Treatment, below |
-| Where a claim/number comes from | Every page cites its papers inline (author, year, DOI/PMID); the 14 pilot papers with the richest individual contributions also have their own `source-summary` page |
-| The underlying literature corpus | Corpus & Methodology, below |
-
 ## Categories
 
 ### Overview
