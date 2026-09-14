@@ -215,6 +215,56 @@ Entity pages for other diseases cited in this corpus for differential diagnosis,
 - [Baccetti 1994](Baccetti-1994-Dental-Craniofacial-Findings-Child-Affected) — First description of craniofacial and dental abnormalities in a GSD-III child
 - [Boesel 1994](Boesel-1994-Hypotonic-Infant-Complete-Deficiencies-Acid) — Case report of combined acid maltase and debrancher enzyme deficiency in one infant
 
+### Batch 2 (1995–2005, 48 pages)
+- [Baig 1997](Baig-1997-Comparison-Functional-Significance-Left-Ventricular) — GSD-III left ventricular hypertrophy behaves functionally differently from hypertrophic cardiomyopathy
+- [Ballarin 2000](Ballarin-2000-Hepatocellular-Carcinoma-Complicating-Liver-Cirrhosis) — A GSD-IIIa case progresses from fibrosis to cirrhosis to hepatocellular carcinoma
+- [Bao 1997a](Bao-1997-Nonsense-Mutation-Due-Single-Base) — First AGL disease mutation identified: 4529insA/Y1510X in a fatal pediatric case
+- [Bao 1997b](Bao-1997-Polymorphic-Markers-Debranching-Enzyme-Gene) — Three AGL polymorphic markers enable family linkage analysis for GSD-III
+- [Chan 2004](Chan-2004-DNA-based-Subtyping-Mutation-Haplotype-AGL) — Chinese and Faroese R408X carry different haplotypes, confirming it is a recurrent mutation
+- [Chen 2002](Chen-2002-Molecular-Characterization) — Review of 31 AGL mutations establishes the exon-3 IIIb rule and a noninvasive diagnostic scheme
+- [Chihara 1998](Chihara-1998-Fatal-Liver-Cirrhosis-Esophageal-Variceal) — Fatal variceal hemorrhage from cirrhosis in a 45-year-old GSD-IIIa patient
+- [Crabtree 2004](Crabtree-2004-Bone-Mineral-Density-Markers-Bone) — Low bone mineral density in some GSD-I/III patients without clear bone-marker correlation
+- [Hashimoto 1998a](Hashimoto-1998-Point-Mutation-Acceptor-Splice-Site) — Novel IVS32 splice mutation causes GSD-IIIb without any exon 3 involvement
+- [Hashimoto 1998b](Hashimoto-1998-Rupture-Gastric-Varix-Liver-Cirrhosis) — Gastric varix rupture at age 31 in a GSD-III patient diagnosed at age 3
+- [Hashimoto 2004](Hashimoto-2004-Liver-Transplantation-associated-Hypercalcemia-Followed-Acute) — Post-transplant hypercalcemia triggers acute renal dysfunction
+- [Hayasaka 2000](Hayasaka-2000-Heterogeneous-Mutations-Glycogen-debranching-Enzyme-Gene) — Eight Japanese GSD-IIIa patients reveal six novel AGL mutations on distinct haplotypes
+- [Hayasaka 2001](Hayasaka-2001-Severe-Hypoglycaemia-Induced-Infectious-Mononucleosis) — Infectious mononucleosis triggers severe hypoglycemia in a GSD-III infant
+- [Hershkovitz 1995](Hershkovitz-1995-RFLPs-Linkage-Families) — First attempt to characterize AGL mutations in the North African Jewish Israeli population
+- [Hershkovitz 1999](Hershkovitz-1999-Blood-Lipids-Endothelial-Function) — GSD-III patients show normal lipids and better flow-mediated dilation than controls
+- [Hindmarsh 1995](Hindmarsh-1995-Glomerular-Tubular-Function) — Renal tubular proteinuria is a GSD-I-specific finding, absent in GSD-III
+- [Huang 2005](Huang-2005-Mutation-Debrancher-Enzyme-Gene-Five) — Eight novel AGL mutations found in five Chinese GSD-III families
+- [Ito 2000](Ito-2000-Mutations-Japanese-Cases-Review-Literature) — First report of exon 6 skipping, removing a putative AGL active site
+- [Kotb 2004](Kotb-2004-Liver-Glycogenoses-Are-They-Possible) — First report of subclinical polyneuropathy detectable by EMG in liver glycogenoses
+- [Labrune 2003](Labrune-2003-Absence-Specific-Facial-Dysmorphy) — A 26-patient cohort disputes the existence of a GSD-III facial phenotype
+- [Liu 2000](Liu-2000-Genotype-phenotype-Correlation-Frequent-Mutations-Mutation) — Two frequent AGL mutations together explain over 12% of GSD-III molecular defects
+- [Lucchiari 2002a](Lucchiari-2002-Genetic-Variability-Seven-AGL-Gene) — Seven novel mutations among 18 Mediterranean AGL alleles
+- [Lucchiari 2002b](Lucchiari-2002-Molecular-Characterisation-Subjects-Identification-Six) — IVS21+1G>A confirmed as the most frequent Italian AGL mutation (28%)
+- [Matern 1999](Matern-1999-Liver-Transplantation-Types-I-IV) — Multi-center series finds liver transplant corrects metabolic control in GSD-III but not always growth
+- [Medina Benitez 1998](Medina-Benitez-1998-Corn-Starch-Treatment-Glycogenosis-I) — Raw cornstarch improves growth and shrinks hepatomegaly and adenomas in GSD-I and GSD-III
+- [Meerman 1997](Meerman-1997-Associated-End-stage-Cirrhosis-Hepatocellular-Carcinoma) — First reported liver transplant for GSD-IIIb end-stage cirrhosis and HCC
+- [Moulick 2004](Moulick-2004-Hepatocellular-Failure) — Fatal GI hemorrhage from undiagnosed GSD-III hepatocellular failure, found at autopsy
+- [Murase 1999](Murase-1999-First-Causative-Missense-Mutation-G1448R) — G1448R is the first missense mutation ever reported in GSD-III
+- [Murase 2000](Murase-2000-Compound-Heterozygous-Identification-AGL-Mutations) — First AGL mutation reported in a Chinese-descent patient, compound with a Japanese allele
+- [Nakanishi 2000](Nakanishi-2000-Diabetes-Mellitus-Secondary) — Alpha-glucosidase inhibitor voglibose effectively treats diabetes secondary to GSD-III
+- [Oguro 2002](Oguro-2002-Costello-Syndrome) — A Costello syndrome case also diagnosed with GSD-III
+- [Okubo 1996](Okubo-1996-Donor-Splice-Site-Mutation-Debranching) — First donor splice-site mutation identified in the AGL gene
+- [Ozand 2003](Ozand-2003-Simple-Rapid-Test-Differential-Diagnosis) — CK proposed as a pathognomonic marker to rapidly screen hepatosplenomegaly for GSD-III
+- [Rodd 2005](Rodd-2005-Inuit-Children) — First description of GSD-III in the Inuit population, suggesting elevated prevalence
+- [Sampieri 1997](Sampieri-1997-Obstructive-Hypertrophic-Cardiomyopathy-Glycogen-storage) — Endomyocardial biopsy required to diagnose GSD-III-related obstructive cardiomyopathy
+- [Shin 2005](Shin-2005-Molecular-Characterization-Egyptian) — First AGL mutation report in Egypt finds three distinct alleles on three different haplotypes
+- [Simonsen 2001](Simonsen-2001-Molecular-Genetic-Basis-Prevalence-Faroe) — R408X founder mutation confirms the Faroe Islands has the world's highest GSD-IIIa prevalence
+- [Tanaka 1995](Tanaka-1995-Debranching-Enzyme-Deficiency-Liver-Cirrhosis) — A GSD-III case with cirrhosis and hypertrophic cardiomyopathy motivates a structural-glycogen hypothesis
+- [Tang 2002](Tang-2002-Mutational-Haplotype-AGL) — Intensive haplotyping establishes IVS32-12A>G as the first confirmed recurrent AGL mutation
+- [Thaler 1999](Thaler-1999-Different-Aspects-Debrancher-Deficiency-Myopathy) — Four distinct myopathy phenotypes defined in an Austrian debrancher-deficiency cohort
+- [Tobias 2002](Tobias-2002-Perioperative-Management-Child-Undergoing-Cardiopulmonary) — Anesthesia case report for a GSD-III toddler undergoing cardiopulmonary bypass
+- [Vincentiis 2004](Vincentiis-2004-Polymicrogyria-Glycogenosis-Incidental-Finding) — First report of polymicrogyria in GSD-III raises a prenatal-injury hypothesis
+- [Walter 2000](Walter-2000-Inborn-Errors-Metabolism-Pregnancy) — Review frames GSD-III cardiomyopathy as a pregnancy-specific maternal risk
+- [Willeit 1999](Willeit-1999-Reversible-Severe-Myopathy-Respiratory-Muscles) — First report of fasting-triggered respiratory failure in adult-onset GSD-III, reversed by high-protein diet
+- [Wolfsdorf 1999](Wolfsdorf-1999-Diseases-Phenotypic-Genetic-Biochemical-Characteristics) — Review contrasts GSD-III's age-related hepatic improvement against persistent myopathy risk
+- [Wraith 2002](Wraith-2002-Facial-Appearance) — Seven patients share a consistent facial phenotype, founding the GSD-III dysmorphism claim
+- [Wu 1996](Wu-1996-Expression-Catalytically-Active-Human-Multifunctional) — Insect-cell-produced recombinant debrancher enzyme is catalytically active but GAA uptake fails
+- [Yetman 2002](Yetman-2002-Circadian-Pattern-Blood-Pressure-Heart) — Most liver glycogenosis patients show hidden hypertension on 24-hour monitoring
+
 ## Corpus & Methodology
 - [Publications GSD Corpus](Publications-GSD-Corpus) — 811-record bibliographic corpus of GSD-III literature (Google Scholar/PubMed/Web of Science, 1959–2026)
 - [Corpus Curation Pipeline](Corpus-Curation-Pipeline) — three-source triangulation, needs_review/corpus_excluded quality flags, LLM-based enrichment methodology
