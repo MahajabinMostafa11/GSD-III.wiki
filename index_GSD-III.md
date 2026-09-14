@@ -163,7 +163,7 @@ Entity pages for other diseases cited in this corpus for differential diagnosis,
 - [Fahiminiya 2014](Fahiminiya-2014-WES-Qatar-GSD9C-Misdiagnosis) — WES reclassifies a GSD3 diagnosis as GSD9C
 
 ### Backfilled source-summaries (already cited inline elsewhere; corpus-completeness pass)
-276 corpus papers were cited inline (author/year) on other pages but lacked their own dedicated `source-summary` page; these were backfilled in five batches, sorted by year, each carrying a `supports:` edge back to the page(s) that already cite it. **268 of 276 backfilled — the planned five-batch backfill project is now complete** (batch 5, the final batch, added 69 pages spanning 2014–2026). A small honest gap remains between 268 and the original ~276 estimate — e.g. PMID 32939375, a 2020 ketogenic-diet paper flagged as a deferred straggler after batch 4, was not present in batch 5's candidate list and still lacks a page; see the batch-5 log entry. Batch 1 (1962–1994, 50 pages):
+276 corpus papers were cited inline (author/year) on other pages but lacked their own dedicated `source-summary` page; these were backfilled in five batches plus one manual closeout page, sorted by year, each carrying a `supports:` edge back to the page(s) that already cite it. **269 of 276 backfilled — the backfill project is now complete**, including the one straggler (PMID 32939375, Campa 2020) that batch 5's candidate list missed — see the closeout log entry. The remaining gap to 276 reflects the original estimate's own approximation margin rather than a further known-and-deferred paper. Batch 1 (1962–1994, 50 pages):
 - [Perkoff 1962](Perkoff-1962-Effects-Glucagon-Forms) — The effects of glucagon in three forms of glycogen storage disease
 - [Brombacher 1964](Brombacher-1964-Adult) — A Report of Two Adult Patients with Glycogen Storage Disease
 - [Chayoth 1967](Chayoth-1967-Debrancher-Enzyme-Activity-Blood-Cells) — Debrancher enzyme activity in blood cells of families with type III glycogen storage disease
@@ -440,6 +440,9 @@ Entity pages for other diseases cited in this corpus for differential diagnosis,
 - [Van Wittenberghe 2026](Van-Wittenberghe-2026-Lysosomal-Glycogen-Liver-Tumorigenesis) — Enhanced lysosomal glycogen breakdown drives liver tumorigenesis
 - [Zardo 2026](Zardo-2026-Cardiopulmonary-Exhaustive-Exercise) — Respiratory and skeletal muscle inefficiency underlie reduced exercise tolerance
 - [De Araujo 2026](De-Araujo-2026-Brazil-Multicenter-Hepatic-GSD-Study) — Brazilian multicenter study: growth impairment persists in GSD-III unlike GSD-IX
+
+### Closeout straggler (found after batch 5)
+- [Campa 2020](Campa-2020-Longest-Ketogenic-Diet-Follow-Up) — 4-year continuous-ketosis case, the longest ketogenic-diet follow-up reported to date, normalized cardiac and hepatic parameters
 
 ## Corpus & Methodology
 - [Publications GSD Corpus](Publications-GSD-Corpus) — 811-record bibliographic corpus of GSD-III literature (Google Scholar/PubMed/Web of Science, 1959–2026)
