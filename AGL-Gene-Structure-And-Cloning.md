@@ -10,7 +10,7 @@ evidence: C
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-11
+updated: 2026-09-14
 ---
 
 # AGL Gene Structure And Cloning
@@ -39,6 +39,11 @@ Taken together: this is the most plausible molecular explanation for why some AG
 - **He, Brown & Ding 1987** (*American Journal of Human Genetics*, PMID 2961257): purified debranching enzyme from porcine muscle and raised an antiserum that detected no cross-reactive material in GSD-III patients — establishing, before cDNA cloning existed, that GSD-III is caused by absence of the debrancher protein itself, not merely reduced activity of a present protein.
 - **Dawson, Bao & Yang 1997** (*Gene*, [doi:10.1016/s0378-1119(97)00291-6](https://doi.org/10.1016/s0378-1119(97)00291-6), PMID 9332391): the liver-cDNA companion to Dawson 1996 — confirmed liver/kidney/lymphoblastoid cells express isoform 1 only, while muscle and heart additionally express muscle-specific isoforms 2–4, direct molecular confirmation of the tissue-specific-isoform structure Dawson 1996 proposed from genomic organization alone.
 
+## First disease mutation and polymorphic markers within the gene (1997)
+
+- **Bao, Shen & Chen 1997** (*Human Mutation*, [doi:10.1002/(SICI)1098-1004(1997)9:1<37::AID-HUMU6>3.0.CO;2-M](https://doi.org/10.1002/(SICI)1098-1004(1997)9:1<37::AID-HUMU6>3.0.CO;2-M), PMID 8990006): identified **4529insA (Y1510X)**, the first disease-causing mutation ever found in the AGL gene — a single-base insertion in the gene's 3′-coding region creating a premature stop codon at residue 1510, homozygous in a fatal pediatric GSD-IIIa case and absent from 20 unrelated controls and 18 other GSD-III patients tested. See [4529insA (Y1510X)](Mutation-4529insA-Y1510X) for the clinical detail.
+- **Bao, Liu, Shen & Chen 1997** (*Journal of Medical Genetics*, [doi:10.1136/jmg.34.1.34](https://doi.org/10.1136/jmg.34.1.34), PMID 9032647), published the same year, instead mapped three polymorphic markers within the gene's own exon/intron structure: −10G/A in the exon-3 5′ UTR (heterozygosity 0.50), 2001+8C/T in intron 16 (heterozygosity 0.46), and 3199C/T/P1067S in exon 25 (heterozygosity 0.26) — concrete genomic coordinates within the 35-exon structure Dawson 1996 mapped, usable for linkage-based family diagnosis independent of knowing the specific disease mutation.
+
 ## Cross-species conservation
 
 **Chowdhary, Mata & Giulotto 2007** (*Gene*, [doi:10.1016/j.gene.2007.07.034](https://doi.org/10.1016/j.gene.2007.07.034), PMID 17905541) characterized the equine (horse) AGL gene — 69 kb, 35 exons, matching the human gene's exon count, with 5 tissue-dependent splicing variants encoding 2 protein isoforms. Explicitly framed around understanding Cori-Forbes disease, this shows the tissue-specific alternative-splicing mechanism is evolutionarily conserved, not a human-specific quirk.
@@ -61,3 +66,5 @@ This is the molecular-mechanism substrate for [Cardiac And Muscle Involvement In
 - [Chibisov 1976](Chibisov-1976-Some-Cases)
 - [Popova 1976](Popova-1976-Liver-Metabolism-Glycogenosis)
 - [He 1987](He-1987-Debranching-Enzyme-Purification-Antibody-Characterization)
+- [Bao 1997 — 4529insA/Y1510X](Bao-1997-Nonsense-Mutation-Due-Single-Base)
+- [Bao 1997 — Polymorphic Markers](Bao-1997-Polymorphic-Markers-Debranching-Enzyme-Gene)
