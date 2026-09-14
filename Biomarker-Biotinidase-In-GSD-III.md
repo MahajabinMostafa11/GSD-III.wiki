@@ -9,7 +9,7 @@ evidence: C
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-11
+updated: 2026-09-13
 ---
 
 # Biotinidase Activity As A GSD-III Biomarker
@@ -18,9 +18,9 @@ Elevated serum biotinidase activity, first reported only in GSD-Ia (see [GSD-I](
 
 ## The thread
 
-- **Baumgartner et al. 2007** (*Journal of Inherited Metabolic Disease*): biotinidase sensitivity for GSD-III specifically was only 62% (vs. 100% for GSD-Ia) in 13 patients — a noticeably weaker marker for GSD-III.
+- **Baumgartner et al. 2007** (*Journal of Inherited Metabolic Disease*): biotinidase sensitivity for GSD-III specifically was only 62% (vs. 100% for GSD-Ia) in 13 patients — a noticeably weaker marker for GSD-III. In absolute terms GSD-III's mean activity (12.5 ± 3.6 mU/mL) was elevated over controls (8.7 ± 1.0) and not far below GSD-IX's mean (14.0 ± 3.8, yet 77% sensitive) or GSD-VI's (15.4 ± 2.0, 100% sensitive despite n=3) — sensitivity in this small-n study didn't track simple mean elevation cleanly.
 - **Angaroni et al. 2010**, a direct follow-up: found substantial inter- and intra-patient variability in biotinidase activity on repeated long-term testing, cautioning it should be a presumptive diagnostic element only, not relied on alone — the mechanism behind the elevation remains unexplained.
-- **Austin, El-Gharbawy & Kishnani 2022**: in 20 GSD-III patients, biotinidase activity correlated positively with hypertriglyceridemia and negatively with age, and was reduced (though still normal-range) in patients with fibrosis/cirrhosis — proposing biotinidase as a longitudinal *monitoring* marker rather than only a diagnostic one.
+- **Austin, El-Gharbawy & Kishnani 2022**: in 20 GSD-III patients, biotinidase activity correlated positively with hypertriglyceridemia (r=0.58, p=0.014, vs. r=0.47, p=0.036 in GSD-I) and negatively with age, and was significantly reduced (p=0.002), though still normal-range, in patients with fibrosis/cirrhosis versus hepatomegaly-only — proposing biotinidase as a longitudinal *monitoring* marker rather than only a diagnostic one.
 - **Canda, Çoker & Yazıcı 2024**, cited in more depth on [High-Protein And Ketogenic Diets For GSD-III](High-Protein-And-Ketogenic-Diets-For-GSD-III): biotinidase activity decreased over a 24-month high-protein/high-fat dietary intervention in 10 GSD-IIIa children, consistent with Austin 2022's finding that biotinidase runs lower in patients with more fibrosis.
 
 ## See also

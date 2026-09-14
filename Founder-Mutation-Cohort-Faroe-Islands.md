@@ -8,7 +8,7 @@ tags: [population-genetics, founder-mutation, batch/2026-09-11-kg-rebuild]
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-11
+updated: 2026-09-13
 ---
 
 # Founder Mutation Cohort: Faroe Islands
@@ -21,7 +21,7 @@ The Faroe Islands host a GSD-IIIa founder population carrying [R408X](Mutation-R
 
 ## Recurrence elsewhere
 
-R408X was later found independently in Hong Kong Chinese patients on a different haplotype ([Chan 2004](https://doi.org/10.1016/j.ymgme.2004.07.017)) — proof the mutation arose more than once, not that it spread from the Faroes.
+R408X was later found independently in Hong Kong Chinese patients on a different haplotype ([Chan 2004](https://doi.org/10.1016/j.ymgme.2004.07.017)) — proof the mutation arose more than once, not that it spread from the Faroes. Outside the Faroes, R408X is otherwise rare: Simonsen 2001 found it on only 2 of the chromosomes screened in 50 unselected European/North American GSD-IIIa patients, underscoring how disproportionately concentrated the allele is in the Faroese founder population by comparison.
 
 ## See also
 
