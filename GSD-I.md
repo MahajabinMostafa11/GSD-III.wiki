@@ -9,7 +9,7 @@ ontology_label: "glycogen storage disease I"
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-11
+updated: 2026-09-13
 ---
 
 # GSD-I
@@ -21,10 +21,10 @@ Glycogen storage disease I (von Gierke disease, glucose-6-phosphatase deficiency
 ## Mentioned alongside GSD-III in this corpus
 
 - [Biomarker Biotinidase In GSD-III](Biomarker-Biotinidase-In-GSD-III): elevated serum biotinidase was first reported in GSD-Ia before being found (more weakly) in GSD-III.
-- [Dual-Diagnosis Cases In GSD-III](Dual-Diagnosis-Cases-In-GSD-III): Quackenbush 2018 reports two children with double heterozygosity for GSD-Ia and GSD-III.
+- [Dual-Diagnosis Cases In GSD-III](Dual-Diagnosis-Cases-In-GSD-III): Quackenbush 2018 reports two children (ages 5 and 3.5) with genuine double heterozygosity for GSD-Ia and GSD-III, presenting atypically late as short stature and mild hepatomegaly rather than classic infantile hypoglycemia — both resolved on nightly cornstarch.
 - [GSD-III Cardiomyopathy Prevalence And Progression](GSD-III-Cardiomyopathy-Prevalence-And-Progression): Seol 2023's cross-subtype echocardiographic dataset places GSD-III's cardiac/muscle involvement against GSD-I and GSD-IX on the same protocol.
 - [GSD-III Differential Diagnosis Pitfalls](GSD-III-Differential-Diagnosis-Pitfalls): Djordjevic 2018's GSD-I genetics cohort had 5 of 38 clinically-suspected GSD-I patients reclassified by NGS, including into GSD-III.
-- [Growth And Growth Hormone In GSD-III](Growth-And-Growth-Hormone-In-GSD-III): Dunger 1984 contrasts GSD-III's normal-velocity/delayed-catch-up growth trajectory with GSD-I's slow growth and no catch-up; Wu 2025 compares height-SDS predictors across GSD-I and GSD-III/VI/IX.
+- [Growth And Growth Hormone In GSD-III](Growth-And-Growth-Hormone-In-GSD-III): Dunger 1984 (31 patients) contrasts GSD-III's normal-velocity/delayed-catch-up growth trajectory with GSD-I's slow growth and no catch-up — despite GSD-III having the *lowest* presenting height SD score of the four hepatic-glycogenosis types studied (−2.4, vs. −2.13 for type I and −2.0 for type Ib), it normalized growth velocity and reached normal final adult height without the intensive glucose-control treatment type I/Ib required; Wu 2025 compares height-SDS predictors across GSD-I and GSD-III/VI/IX.
 - [Hindmarsh 1995](Hindmarsh-1995-Polycystic-Ovaries-Hepatic-GSD): the source cohort (27 patients) includes 13 GSD-Ia alongside 14 GSD-III.
 - [Renal Function In GSD-III](Renal-Function-In-GSD-III): Hindmarsh, Lee & Shah 1995 found renal hyperfiltration and tubular proteinuria pronounced in GSD-I but absent in GSD-III.
 - [Reproductive Endocrinology In GSD-III](Reproductive-Endocrinology-In-GSD-III): both Hindmarsh 1995 and Lee & Leonard 1995 find polycystic ovarian appearance in GSD-Ia alongside GSD-III.

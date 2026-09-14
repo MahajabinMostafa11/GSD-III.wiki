@@ -8,7 +8,7 @@ tags: [AGL, mutation, genotype-phenotype, batch/2026-09-11-kg-rebuild]
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-11
+updated: 2026-09-13
 ---
 
 # Exon 3 Mutations (17delAG / Q6X) — Distinguish GSD-IIIb From GSD-IIIa
@@ -25,7 +25,9 @@ Two distinct exon-3 AGL mutations — a **17delAG** frameshift (truncated protei
 
 ## Clinical application
 
-Exon 3 mutation testing can distinguish IIIb from IIIa from a blood sample, avoiding a muscle biopsy — see [GSD-III Genetic And Prenatal Testing](GSD-III-Genetic-And-Prenatal-Testing). [Chan, Lee & Lam 2004](https://doi.org/10.1016/j.ymgme.2004.07.017) (PMID 15542399) used the *absence* of exon 3 mutations to diagnose GSD-IIIa (rather than IIIb) in 2 Hong Kong Chinese patients — a direct clinical application of this rule.
+Exon 3 mutation testing can distinguish IIIb from IIIa from a blood sample, avoiding a muscle biopsy — see [GSD-III Genetic And Prenatal Testing](GSD-III-Genetic-And-Prenatal-Testing). [Chan, Lee & Lam 2004](https://doi.org/10.1016/j.ymgme.2004.07.017) (PMID 15542399) used the *absence* of exon 3 mutations to diagnose GSD-IIIa (rather than IIIb) in 2 Hong Kong Chinese patients — one carrying a novel 5bp deletion (2715_2719delTCAGA), the other carrying R408X (the first report of that mutation outside the Faroe Islands) — a direct clinical application of this rule.
+
+A GSD-IIIb patient's genotype has a second, non-genetic implication worth flagging: neither of this page's two mutations, nor the IVS32 alternative below, has been shown to predict long-term hepatic outcome. [Hashimoto, Dohi & Matsuda 1998](Hashimoto-1998-Rupture-Gastric-Varix-Liver-Cirrhosis) (a separate 1998 case report from an overlapping author group, not a genotype paper) documents a patient diagnosed with GSD-III at age 3 who progressed to cirrhosis and a ruptured gastric varix by age 31 — its own genotype is not reported, so it cannot be tied to either exon-3 mutation or IVS32 specifically, but it is a reminder that this page's diagnostic rule (which mutation → which subtype) is silent on which patients within either subtype go on to severe hepatic decompensation.
 
 ## See also
 

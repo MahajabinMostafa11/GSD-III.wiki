@@ -9,7 +9,7 @@ evidence: D
 hub: true
 lifecycle: contested
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-11
+updated: 2026-09-13
 ---
 
 # The GSD-III Facial-Phenotype Dispute
@@ -18,9 +18,9 @@ Whether GSD-III has a recognizable facial dysmorphism is genuinely disputed in t
 
 ## The dispute
 
-**Wraith, Kerr & Walter 2002** (*Clinical Dysmorphology*) identified a consistent facial phenotype in 7 GSD-III patients (midface hypoplasia, depressed nasal bridge, broad upturned nasal tip, bow-shaped lips) — GSD-III had not previously been considered a dysmorphic condition, so this was a genuinely new diagnostic clue.
+**Wraith, Kerr, Walter & Cleary 2002** (*Clinical Dysmorphology*) identified a consistent facial phenotype in 7 GSD-III patients: midface hypoplasia with a depressed nasal bridge and broad upturned nasal tip, indistinct philtral pillars, and bow-shaped lips with a thin vermillion border; younger patients additionally showed deep-set eyes, and several children had associated otitis media or recurrent sinusitis. The underlying etiology was unknown, but the authors argued the consistency across all seven patients pointed to a real facial phenotype — GSD-III had not previously been considered a dysmorphic condition, so this was a genuinely new diagnostic clue.
 
-**Labrune 2003** (*Clinical Dysmorphology*), a letter responding directly to Wraith 2002: reports that among 26 patients regularly followed at the author's own center, **no consistent facial phenotype was observed**, and explicitly disagrees with Wraith's conclusion.
+**Labrune 2003** (*Clinical Dysmorphology*), a letter directly disputing the same claim (cited by Labrune as "Cleary et al." — Wraith's co-author — for the identical *Clinical Dysmorphology* 2002 paper): reports that among 26 patients followed for over 15 years at the author's own unit, **no consistent facial phenotype was observed**, and explicitly disagrees with the conclusion. The corpus record of this letter is itself truncated mid-sentence, so its methodology detail (exact ages, which specific features were assessed) is not fully recoverable — the core disagreement is nonetheless unambiguous from what survives.
 
 ## Why this stays unresolved
 

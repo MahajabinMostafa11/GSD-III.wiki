@@ -9,7 +9,7 @@ evidence: D
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-11
+updated: 2026-09-13
 ---
 
 # Other Candidate GSD-III Biomarkers
@@ -22,7 +22,7 @@ Three further candidate biomarkers, spanning nearly five decades, proposed becau
 
 ## ApoC-III glycosylation
 
-**Zeman et al. 2018** (*Metabolism*): GSD-III (and [GSD-IX](GSD-IX)) patients show a characteristic aberrant glycosylation pattern in serum apolipoprotein C-III.
+**Zeman et al. 2018** (*Metabolism*): in a 24-patient cohort spanning GSD types 0, Ia, non-Ia, III, and IX (assayed by isoelectric focusing, SDS-PAGE, and MALDI-TOF mass spectrometry), GSD-III and [GSD-IX](GSD-IX) specifically show a characteristic, significantly aberrant serum apolipoprotein C-III glycosylation pattern — a relative increase in its *aglycosylated* form — that is distinct from GSD-Ia/non-Ia, which showed only variable, mild ApoC-III hyposialylation. No correlation was found between ApoC-III sialylation and triglyceride levels. The authors hypothesize the hypoglycosylation reflects reduced cellular availability of nucleotide-monosaccharides (specifically UDP-GalNAc) needed for the glycosylation reaction, and propose the marker as clinically useful for targeting genetic analysis given the lack of a routine enzymatic assay for GSD-III (and the unreliable assay for GSD-IX).
 
 ## Galectin-3
 

@@ -9,7 +9,7 @@ evidence: C
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-11
+updated: 2026-09-13
 ---
 
 # GSD-III Dietary Guidelines, Consensus, And Decompensation Triggers
@@ -18,9 +18,9 @@ updated: 2026-09-11
 
 **Cano, Petit & Laforet 2023**: the French National Protocol for Diagnosis and Healthcare (PNDS) for GSD-III — the only formal national clinical practice guideline in this corpus, existing precisely because the evidence base is scattered across case reports and small series rather than trials. **Grunert, Rossi & Derks 2025**: a companion international survey (67 respondents, 28 countries, ~2650 liver-GSD patients) found significant center-to-center variation in monitoring and treatment approaches **despite** Cano 2023's guideline existing — direct evidence a published national guideline does not by itself standardize international practice, and a call for standardized outcome measures. **Gokcay, San & Gökçay 2024**: a general ketogenic-diet review across inborn errors of metabolism, noting favorable but only case-report/small-series-level evidence for myopathic GSDs — a broader-scope echo of this wiki's own conclusion.
 
-## Acute illness as a decompensation trigger
+## Acute illness and fasting as decompensation triggers
 
-**Hayasaka, Kimura & Ikeda 2001**: a 10-month-old girl developed severe hypoglycemia triggered by intercurrent infectious mononucleosis, attributed to accelerated hepatocyte breakdown during viral infection — a documented case of intercurrent illness as a metabolic-decompensation trigger, complementing [Willeit 1999](GSD-III-Neuropathy-Dispute)'s fasting-precipitated crisis. Sick-day and stress management is a distinct concern from routine, non-illness feeding.
+**Hayasaka, Kimura & Ikeda 2001**: a 10-month-old girl developed severe hypoglycemia triggered by intercurrent infectious mononucleosis, attributed to accelerated hepatocyte breakdown during viral infection — a documented case of intercurrent illness as a metabolic-decompensation trigger. **Willeit, Poewe & Vogel 1999**: a distinct, fasting- (not illness-) triggered decompensation route, and the most severe outcome recorded on this page — a 47-year-old woman with previously undiagnosed adult-onset GSD-III developed subacute respiratory-muscle failure requiring mechanical ventilation after 3 weeks of strict fasting; she was successfully weaned and fully recovered once a high-protein diet was instituted. The authors describe this as the first reported case of fasting-triggered respiratory failure in adult-onset debrancher deficiency reversed by diet — direct evidence that dietary consensus/guideline gaps (see above) carry a life-threatening ceiling, not just a growth/metabolic-control one, and this case discusses the same patient's neuropathic findings from a different angle on [GSD-III Neuropathy Dispute](GSD-III-Neuropathy-Dispute). Sick-day/fasting and stress management is a distinct concern from routine, non-illness feeding.
 
 ## Historical non-dietary alternatives
 

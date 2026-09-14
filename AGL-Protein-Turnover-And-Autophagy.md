@@ -9,7 +9,7 @@ evidence: C
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-11
+updated: 2026-09-13
 ---
 
 # AGL Protein Turnover And Autophagy
@@ -32,7 +32,7 @@ Read together across 1978–2024, this evidence suggests glycogen clearance in A
 
 ## Where this intersects with the project
 
-Connects to [Sweetat 2024](Small-Molecule-And-Repurposed-Drug-Therapies-For-GSD-III)'s autophagy-activator small molecule, which directly targets the dysregulation documented here.
+Connects to [Sweetat 2024](Small-Molecule-And-Repurposed-Drug-Therapies-For-GSD-III)'s autophagy-activator small molecule, GHF-201, which directly targets the dysregulation documented here rather than glycogen accumulation itself: in Agl-/- mice it improved all measured locomotion parameters (open field, grip strength, rotarod), partially reversed hypoglycemia, hyperlipidemia, and liver/muscle dysfunction, and improved aberrant ultrastructural muscle features by electron microscopy; in GSD-III patient fibroblasts it restored mitochondrial membrane polarization and corrected lysosomal swelling — the clearest example in this corpus of a therapeutic candidate designed around the autophagy mechanism documented above rather than glycogen clearance alone, and validated directly in human patient-derived cells, not only the mouse model.
 
 ## See also
 
