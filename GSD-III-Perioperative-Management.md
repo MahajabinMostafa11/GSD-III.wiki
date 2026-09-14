@@ -9,7 +9,7 @@ evidence: D
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-11
+updated: 2026-09-14
 ---
 
 # GSD-III Perioperative Management
@@ -18,9 +18,9 @@ GSD-III's combination of hypoglycemia risk, delayed anesthetic recovery, and ble
 
 ## Case reports
 
-- **Tobias & Mohart 2002**: perioperative management of a 28-month-old undergoing cardiopulmonary bypass for atrial septal defect repair.
+- **Tobias & Mohart 2002**: perioperative management of a 28-month-old undergoing cardiopulmonary bypass for atrial septal defect repair, framed around GSD-III's core perioperative risk triad — fasting/stress-induced hypoglycemia, hepatic dysfunction (with cirrhosis a risk by the third or fourth decade), and cardiomyopathy when muscle enzyme is also deficient — all three simultaneously in play during bypass.
 - **Valencia, Ochoa & Gómez 2015**: the largest perioperative case series in this corpus — GSD-III was the single most common inborn error of metabolism (7 of 19 pediatric patients, 37%) undergoing non-cardiac surgery at one Colombian center; anesthetic complications occurred only in the unrelated nonketotic-hyperglycinemia patients.
-- **Cekmen, Aykenar & Cekmen 2022** and **Çekmen, Haka & Cekmen 2025**: dental sedation and living-donor liver transplant cases respectively, reinforcing that even routine procedures require the same multidisciplinary glucose/airway/bleeding precautions as major surgery.
+- **Cekmen, Aykenar & Cekmen 2022** and **Çekmen, Haka & Cekmen 2025**: dental sedation and living-donor liver transplant cases respectively, reinforcing that even routine procedures require the same multidisciplinary glucose/airway/bleeding precautions as major surgery. The 2022 dental case adds a specific pharmacological point beyond glucose/airway vigilance — drug dosing in GSD-III must also account for an increased volume of distribution and decreased hepatic metabolic activity — and was further complicated by the patient's own unrelated egg/milk allergy, underscoring that perioperative planning has to absorb comorbidities incidental to the GSD-III diagnosis itself.
 
 ## A comorbidity case
 

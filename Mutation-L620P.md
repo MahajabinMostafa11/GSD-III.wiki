@@ -8,7 +8,7 @@ tags: [AGL, mutation, genotype-phenotype, batch/2026-09-11-kg-rebuild]
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-11
+updated: 2026-09-14
 ---
 
 # p.L620P — Isolated Transferase-Deficiency AGL Mutation
@@ -17,7 +17,7 @@ updated: 2026-09-11
 
 ## Discovery
 
-[Fateen et al. 2009](https://doi.org/10.1515/CCLM.2009.281) (PMID 19754354, *Clinical Chemistry and Laboratory Medicine*) found L620P among six novel Egyptian AGL mutations, in a patient with the IIId subtype. This is the clinical counterpart to [Cheng, Saltiel & Omichi 2009](https://doi.org/10.1093/hmg/ddp128) (PMID 19299494)'s biochemical finding that L620P specifically abolishes transferase activity while sparing glucosidase activity.
+[Fateen et al. 2009](https://doi.org/10.1515/CCLM.2009.281) (PMID 19754354, *Clinical Chemistry and Laboratory Medicine*) found L620P among six novel Egyptian AGL mutations identified across five Egyptian GSD-III patients (each mutation on a distinct haplotype), in a patient with the IIId subtype — only the **second** mutation ever described in this rare subtype. This is the clinical counterpart to [Cheng, Saltiel & Omichi 2009](https://doi.org/10.1093/hmg/ddp128) (PMID 19299494)'s biochemical finding that L620P specifically abolishes transferase activity while sparing glucosidase activity, from a four-mutation functional survey that also found carbohydrate-binding-domain mutations (G1448R, Y1445ins) to be far more severe — knocking out both enzymatic activities, abolishing carbohydrate binding, and triggering proteasomal degradation. Cheng 2009's broader conclusion: inactivating either enzymatic activity alone (as L620P does) is sufficient to cause GSD-III.
 
 ## Why this matters
 

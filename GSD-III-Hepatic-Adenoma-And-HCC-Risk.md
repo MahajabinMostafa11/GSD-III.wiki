@@ -9,7 +9,7 @@ evidence: C
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-11
+updated: 2026-09-14
 ---
 
 # GSD-III Hepatic Adenoma And HCC Risk
@@ -36,7 +36,7 @@ Trioche and Demo — the same research lineage a decade apart — show HCC risk 
 
 ## Fatal portal-hypertension outcomes
 
-**Chihara, Sugio & Matsushita 1998** and **Hashimoto, Dohi & Matsuda 1998** each document fatal or severe esophageal/gastric variceal hemorrhage from cirrhosis-driven portal hypertension — mortality risk from cirrhosis independent of malignant transformation. **Moulick, Ingle & Ranadive 2004**: a further fatal upper-GI bleed, diagnosed only at autopsy.
+**Chihara, Sugio & Matsushita 1998** (a 45-year-old GSD-IIIa woman, postmortem-confirmed glycogen excess in liver, heart, *and* skeletal muscle) and **Hashimoto, Dohi & Matsuda 1998** each document fatal or severe esophageal/gastric variceal hemorrhage from cirrhosis-driven portal hypertension — mortality risk from cirrhosis independent of malignant transformation. Hashimoto's case is one of the longest single-patient trajectories in this corpus: diagnosed with GSD-III at age 3, the patient didn't rupture a gastric varix until age 31 — a documented 28-year interval with liver enzyme profiles recorded at both timepoints, illustrating how slowly (and how late) cirrhotic decompensation can arrive even from a childhood diagnosis. **Moulick, Ingle & Ranadive 2004**: a further fatal upper-GI bleed — a 21-year-old man died of hypovolemic shock from massive hemorrhage due to hepatocellular failure, with GSD-III diagnosed only at autopsy; the disease had gone entirely unrecognized during his life, underscoring that this risk isn't confined to previously-diagnosed patients under surveillance.
 
 ## Conclusion (the tension, stated rather than flattened)
 
