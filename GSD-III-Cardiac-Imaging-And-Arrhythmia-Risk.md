@@ -9,7 +9,7 @@ evidence: C
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-11
+updated: 2026-09-13
 ---
 
 # GSD-III Cardiac Imaging And Arrhythmia Risk
@@ -18,7 +18,7 @@ GSD-III's cardiac phenotype looks similar to hypertrophic cardiomyopathy (HCM) o
 
 ## Mimicking, and distinguishing from, HCM
 
-**Baig, Lee & McKenna 1997** compared 5 GSD-III patients with LVH against 10 matched HCM patients — blood pressure response to exercise, thallium scintigraphy, and 24-hour ECG were all **normal** in the GSD-III group, unlike true HCM. Risk stratification must account for etiology before assuming HCM-level risk. **Sampieri et al. 1997** and **Tanaka, Kobayashi & Imadachi 1995** each report a single-case obstructive hypertrophic cardiomyopathy in GSD-III, the first requiring endomyocardial biopsy for correct diagnosis — reinforcing how closely the phenotype can mimic primary HCM at presentation.
+**Baig, Lee & McKenna 1997** compared 5 GSD-III patients with LVH against 10 matched HCM patients — blood pressure response to exercise, thallium scintigraphy, and 24-hour ECG were all **normal** in the GSD-III group, unlike true HCM. Risk stratification must account for etiology before assuming HCM-level risk. **Sampieri et al. 1997** reports a single case of obstructive hypertrophic cardiomyopathy in GSD-III that required endomyocardial biopsy for correct diagnosis, since noninvasive workup alone couldn't attribute the hypertrophy to the underlying metabolic disease — reinforcing how closely the phenotype can mimic primary HCM at presentation. **Tanaka, Kobayashi & Imadachi 1995** reports a distinct case — non-obstructive hypertrophic cardiomyopathy co-occurring with liver cirrhosis in a 26-year-old woman — and uses it to propose a mechanistic hypothesis connecting the two organ findings: reasoning from debrancher enzyme's two catalytic activities (glucanotransferase and glucosidase), the authors hypothesize some GSD-III subtypes cause cirrhosis via accumulation of *abnormally structured* glycogen, the same structural (not merely quantitative) mechanism established for GSD-IV — a candidate explanation for why only some GSD-III patients, not most, progress to cirrhosis (see [Cirrhosis And Portal Hypertension In GSD-III](Cirrhosis-And-Portal-Hypertension-In-GSD-III)).
 
 ## Sudden death and mortality
 
@@ -39,4 +39,5 @@ GSD-III's cardiac phenotype looks similar to hypertrophic cardiomyopathy (HCM) o
 ## See also
 
 - [GSD-III Cardiomyopathy Prevalence And Progression](GSD-III-Cardiomyopathy-Prevalence-And-Progression)
+- [Cirrhosis And Portal Hypertension In GSD-III](Cirrhosis-And-Portal-Hypertension-In-GSD-III)
 - [GSD-III](GSD-III)

@@ -10,7 +10,7 @@ evidence: D
 hub: true
 lifecycle: candidate
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-11
+updated: 2026-09-13
 ---
 
 # Small-Molecule And Repurposed-Drug Therapies For GSD-III
@@ -19,7 +19,7 @@ updated: 2026-09-11
 
 ## Synthesis inhibition (RNAi)
 
-**Brown & Zhou 2018**: an RNAi approach silencing hepatic glycogen synthase (Gys2) — preventing glycogen *synthesis* rather than restoring its breakdown — prevented hepatomegaly, fibrosis, and nodule development in a mouse model. Mechanistically distinct from the enzyme-replacement approaches on [Gene Therapy For GSD-III](Gene-Therapy-For-GSD-III), intervening at the opposite end of glycogen metabolism; not shown combined or compared head-to-head with them in any paper in this corpus.
+**Brown & Zhou 2018**: an RNAi approach silencing hepatic glycogen synthase (Gys2) — preventing glycogen *synthesis* rather than restoring its breakdown — prevented hepatomegaly, fibrosis, and nodule development in a mouse model, mechanistically by blocking downstream hepatocyte proliferation, myofibroblast activation, and mononuclear cell infiltration. The same silencing strategy also reduced hepatic steatosis in a GSD-Ia mouse model (hypothesized via reduced glucose-6-phosphate diversion to lipid synthesis), suggesting Gys2 silencing could generalize as a glycogen/lipid-accumulation countermeasure across hepatic GSDs, not just GSD-III specifically. Mechanistically distinct from the enzyme-replacement approaches on [Gene Therapy For GSD-III](Gene-Therapy-For-GSD-III), intervening at the opposite end of glycogen metabolism; not shown combined or compared head-to-head with them in any paper in this corpus.
 
 ## Repurposing an approved drug
 
@@ -27,11 +27,11 @@ updated: 2026-09-11
 
 ## An autophagy activator
 
-**Sweetat et al. 2024**: tested a novel autophagy activator, GHF-201, in Agl-knockout mice and patient fibroblasts. In mice, it improved all measured locomotion parameters and partially reversed hypoglycemia, hyperlipidemia, and liver/muscle dysfunction; in patient fibroblasts, it restored mitochondrial membrane polarization and corrected lysosomal swelling — mechanistically connecting to the autophagy-dysregulation finding on [AGL Protein Turnover And Autophagy](AGL-Protein-Turnover-And-Autophagy) rather than only glycogen accumulation directly, and the only strategy here also validated directly in patient fibroblasts.
+**Sweetat et al. 2024**: tested a novel autophagy activator, GHF-201, in Agl-knockout mice and patient fibroblasts. In mice, it improved all measured locomotion parameters (open field, grip strength, rotarod) and partially reversed hypoglycemia, hyperlipidemia, and liver/muscle dysfunction, with treated mice also burning carbohydrates more efficiently on indirect calorimetry and showing improved muscle ultrastructure by electron microscopy; in patient fibroblasts, it restored mitochondrial membrane polarization and corrected lysosomal swelling — mechanistically connecting to the autophagy-dysregulation finding on [AGL Protein Turnover And Autophagy](AGL-Protein-Turnover-And-Autophagy) rather than only glycogen accumulation directly, and the only strategy here also validated directly in patient fibroblasts.
 
 ## Supporting technology
 
-- **Wu, Wu & Huang 1996**: expressed both GDE and acid alpha-glucosidase (the Pompe enzyme) in insect cells via baculovirus — background recombinant-production technology relevant to Bali 2013's repurposed-enzyme strategy above.
+- **Wu, Wu & Huang 1996**: expressed both GDE and acid alpha-glucosidase (the Pompe enzyme) in insect cells via baculovirus — both were catalytically and antigenically active, and 70% of recombinant GDE was secreted into the culture medium, a practically useful production/purification property. But a real caution for any future enzyme-replacement approach: the insect-cell-produced GAA could **not** be taken up by GSD-II patient fibroblasts via mannose-6-phosphate receptor-mediated endocytosis, the normal cellular route lysosomal enzyme-replacement therapies rely on — traced to posttranslational-modification differences between insect and mammalian expression systems. This uptake failure concerns GAA specifically, not GDE, but stands as an early cautionary data point for any GSD-III enzyme-replacement strategy that would use non-mammalian recombinant production.
 - **Machado et al. 2024**: developed glycoNOE MRI to noninvasively quantify liver glycogen in Agl-knockout mice, correlating linearly with biochemically-measured glycogen — a monitoring tool that could let future experimental-therapy studies track glycogen reduction without sacrificing animals.
 
 ## Where this stands

@@ -9,7 +9,7 @@ evidence: C
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-11
+updated: 2026-09-13
 ---
 
 # Glc4 (Urinary Tetraglucoside) As A GSD-III Biomarker
@@ -18,8 +18,8 @@ Urinary glucose tetrasaccharide (Glc4), an established [GSD-II (Pompe disease)](
 
 ## Origin and methodology
 
-- **Lundblad, Lundsten & Svensson 1978** (*European Journal of Biochemistry*): the original structural characterization of the urinary tetrasaccharide in GSD-II and GSD-III patients — the chemical discovery this thread's later clinical papers build on.
-- **Goudriaan, Van Der Ploeg & Van Gelder 2012** (*Clinical Chemistry*): developed and validated the UPLC-MS/MS assay and age-dependent reference ranges (116 controls). An important scope caveat: Glc4 is markedly elevated in GSD-II/Pompe disease too — it is a general glycogen-turnover marker, not GSD-III-specific, so elevated Glc4 alone does not distinguish GSD-III from other glycogen storage diseases.
+- **Lundblad, Lundsten & Svensson 1978** (*European Journal of Biochemistry*): the original structural characterization of the urinary tetrasaccharide in GSD-II and GSD-III patients — the chemical discovery this thread's later clinical papers build on. A follow-up structural study by the same group isolated further, larger glucose-only oligosaccharides beyond Glc4 itself (3 species from GSD-II urine, 4 from GSD-III urine, including a partially-characterized branched heptasaccharide), all built from α1→4 and α1→6 linked glucose consistent with a glycogen origin — but with a genuine anomaly: the observed density of α1→6 branch-point linkages was *higher* than expected from glycogen's generally assumed branching frequency, an unresolved structural puzzle. Glc4 is therefore one member of a family of branched glycogen-derived oligosaccharides shed in urine, not an isolated compound.
+- **Goudriaan, Van Der Ploeg & Van Gelder 2012** (*Clinical Chemistry*): developed and validated the UPLC-MS/MS assay (linear to 1500 μmol/L, limit of quantification 2.8 μmol/L, interference-free from the M4 isomer) and age-dependent reference ranges in 116 controls, where mean Glc4 fell from 8.9 to 1.0 mmol/mol creatinine with age. An important scope caveat: Glc4 is markedly elevated in GSD-II/Pompe disease too (39.4–10.3 mmol/mol creatinine across age groups in 66 untreated patients, far above the control range) — it is a general glycogen-turnover marker, not GSD-III-specific, so elevated Glc4 alone does not distinguish GSD-III from other glycogen storage diseases.
 
 ## Clinical evidence
 
@@ -31,7 +31,7 @@ Urinary glucose tetrasaccharide (Glc4), an established [GSD-II (Pompe disease)](
 
 ## Cross-species validation
 
-**Sun, Young & Thurberg 2016**, cited in more depth on [Canine Models Of GSD-III](Canine-Models-Of-GSD-III): Glc4 rose then declined with age in the canine GSD-IIIa model over an 11–12-year natural history, paralleling AST/ALT trends — cross-species validation of the same biomarker.
+**Sun, Young & Thurberg 2016**, cited in more depth on [Canine Models Of GSD-III](Canine-Models-Of-GSD-III): Glc4 rose then declined with age in the canine GSD-IIIa model over an 11–12-year natural history, paralleling AST/ALT trends — cross-species validation of the same biomarker. A caution the same paper makes explicit: the parallel enzyme decline over time reflects progressive hepatic cirrhosis and muscle fibrosis, **not** disease resolution — a declining Glc4/AST/ALT trend in an aging animal (or, by extension, patient) should not be read as improvement without also checking for advancing fibrotic disease underneath it.
 
 ## See also
 
