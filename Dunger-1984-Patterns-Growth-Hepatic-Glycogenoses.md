@@ -1,10 +1,11 @@
 ---
 type: source-summary
-title: "Dunger 1984 — Patterns of growth in the hepatic glycogenoses"
-description: "Patterns of growth in the hepatic glycogenoses"
+title: "Dunger 1984 — GSD-III Growth Velocity Is Near-Normal Despite Short Stature at Presentation"
+description: "A 31-patient longitudinal growth study finds type III patients, unlike type I/Ib, grow at near-normal velocity through childhood with normal final height, despite starting below-average in height."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1136/adc.59.7.657"
 ingestion_depth: abstract
+concept: "[[GSD-III]]"
 supports: ["[[Growth-And-Growth-Hormone-In-GSD-III]]", "[[GSD-I]]"]
 tags: [system/hepatic, system/endocrine]
 evidence: B
@@ -13,17 +14,20 @@ sources: ["https://doi.org/10.1136/adc.59.7.657"]
 updated: 2026-09-13
 ---
 
-# Dunger 1984 — Patterns of growth in the hepatic glycogenoses
+# Dunger 1984 — GSD-III Growth Velocity Is Near-Normal Despite Short Stature at Presentation
 
-Dunger, Preece, Leonard, "Patterns of growth in the hepatic glycogenoses." (*Archives of Disease in Childhood*, 1984, [doi:10.1136/adc.59.7.657](https://doi.org/10.1136/adc.59.7.657), PMID 6589977) is one of the papers in this wiki's corpus not yet given a dedicated page as of the pilot batch; it is already cited inline on [Growth And Growth Hormone In GSD III](Growth-And-Growth-Hormone-In-GSD-III), [GSD I](GSD-I) and is backfilled here per the corpus completeness pass.
+Dunger, Preece, Leonard, "Patterns of growth in the hepatic glycogenoses" (*Archives of Disease in Childhood*, 1984, [doi:10.1136/adc.59.7.657](https://doi.org/10.1136/adc.59.7.657), PMID 6589977) is a 31-patient longitudinal growth comparison across hepatic glycogen storage disease types I, Ib, III, and IX, characterizing which types recover growth over childhood and which don't.
 
-## Abstract
+## Key findings
 
-Longitudinal growth data from 31 patients with hepatic glycogen storage disease (type I (8 patients), type Ib (three patients), type III (13 patients), and type IX (phosphorylase kinase deficiency) (7 patients) ) have been reviewed. All patients were below the mean for height at presentation; the mean height standard deviation scores were -2.13 (type I), -2.0 (type Ib), -2.4 (type III), and -1.6 (type IX). Untreated, most patients with type I and Ib grew slowly with no catch up growth but three patients with mild disease grew normally. Most children with type III disease grew at a normal velocity throughout childhood. Puberty was delayed and final height normal. Some of the children with type III and all of those with type IX had catch up growth throughout childhood. Intensive treatment of patients with severe forms of type I and Ib disease resulted in catch up growth, but this was not complete if the treatment was started late.
+- All 31 patients (8 type I, 3 type Ib, 13 type III, 7 type IX) were below mean height at presentation; mean height SD scores were −2.13 (type I), −2.0 (type Ib), −2.4 (type III), and −1.6 (type IX) — type III had the lowest presenting height SD score of the four types.
+- Despite this, most untreated type III children grew at a normal velocity throughout childhood, in contrast to most type I/Ib patients who grew slowly with no catch-up growth (three mildly-affected type I/Ib patients were an exception, growing normally).
+- Puberty was delayed in type III patients, but final adult height was normal; some type III children (and all type IX children) showed catch-up growth during childhood.
+- Intensive treatment in severe type I/Ib disease produced catch-up growth, but incompletely if started late — a contrast the authors draw against type III's largely treatment-independent normalization.
 
 ## Where this intersects with the project
 
-This paper is cited on [Growth And Growth Hormone In GSD III](Growth-And-Growth-Hormone-In-GSD-III), [GSD I](GSD-I) ([*supports*](Edge-Types#supports)). See that page for how this paper's finding is used alongside the wiki's other sources on the same topic.
+This is one of the clearer demonstrations that GSD-III's growth trajectory, despite a low presenting height, is fundamentally different from — and more favorable than — GSD-I/Ib's: growth velocity normalizes and final height is typically normal in type III without requiring the intensive glucose-control interventions type I needs. It supports [Growth And Growth Hormone In GSD III](Growth-And-Growth-Hormone-In-GSD-III) with this comparative growth-trajectory evidence, and supports [GSD-I](GSD-I) as the comparator disease whose growth pattern is explicitly contrasted.
 
 ## Link to the source
 

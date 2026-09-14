@@ -1,10 +1,11 @@
 ---
 type: source-summary
-title: "Mathieu 1986 — Possible prenatal diagnosis of type III glycogenosis"
-description: "Possible prenatal diagnosis of type III glycogenosis"
+title: "Mathieu 1986 — First Reported Successful Prenatal Diagnosis of Type III Glycogenosis"
+description: "The first prenatal diagnosis of GSD-III using an amniotic-fluid-cell debrancher assay, shown to be more reliable than limit-dextrin hydrolysis or leukocyte glucose-incorporation methods alone."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1007/BF01813908"
 ingestion_depth: abstract
+concept: "[[GSD-III]]"
 supports: "[[GSD-III-Genetic-And-Prenatal-Testing]]"
 tags: [evidence/diagnostic]
 evidence: C
@@ -13,17 +14,18 @@ sources: ["https://doi.org/10.1007/BF01813908"]
 updated: 2026-09-13
 ---
 
-# Mathieu 1986 — Possible prenatal diagnosis of type III glycogenosis
+# Mathieu 1986 — First Reported Successful Prenatal Diagnosis of Type III Glycogenosis
 
-Mathieu, Maire, "Possible prenatal diagnosis of type III glycogenosis." (*Journal of Inherited Metabolic Disease*, 1986, [doi:10.1007/BF01813908](https://doi.org/10.1007/BF01813908), PMID 2941619) is one of the papers in this wiki's corpus not yet given a dedicated page as of the pilot batch; it is already cited inline on [GSD III Genetic And Prenatal Testing](GSD-III-Genetic-And-Prenatal-Testing) and is backfilled here per the corpus completeness pass.
+Mathieu, Maire, "Possible prenatal diagnosis of type III glycogenosis" (*Journal of Inherited Metabolic Disease*, 1986, [doi:10.1007/BF01813908](https://doi.org/10.1007/BF01813908), PMID 2941619) reports the first prenatal diagnosis achieved in an at-risk GSD-III pregnancy, using a refined amylo-1,6-glucosidase assay in cultured amniotic fluid cells.
 
-## Abstract
+## Key findings
 
-This paper reports the first prenatal diagnosis in a pregnancy at risk for type III glycogenosis using a reliable test for amylo-1,6-glucosidase in cultured amniotic fluid cells. This test, based upon the different rates of glycogen and phosphorylase limit dextrin hydrolysis, was found to be more reliable in detecting a deficiency of amylo-1,6-glucosidase activity than either phosphorylase limit dextrin hydrolysis alone or [14C]glucose incorporation using leukocytes and cultured cells.
+- This is reported as the first prenatal diagnosis achieved in a pregnancy at risk for type III glycogenosis.
+- The assay used, based on differential rates of glycogen versus phosphorylase-limit-dextrin hydrolysis, was found more reliable at detecting amylo-1,6-glucosidase deficiency than either phosphorylase-limit-dextrin hydrolysis alone or ¹⁴C-glucose incorporation in leukocytes and cultured cells.
 
 ## Where this intersects with the project
 
-This paper is cited on [GSD III Genetic And Prenatal Testing](GSD-III-Genetic-And-Prenatal-Testing) ([*supports*](Edge-Types#supports)). See that page for how this paper's finding is used alongside the wiki's other sources on the same topic.
+As the earliest reported clinical success at prenatal GSD-III diagnosis, this paper is a direct historical milestone for [GSD III Genetic And Prenatal Testing](GSD-III-Genetic-And-Prenatal-Testing), and its assay-comparison finding (glycogen/limit-dextrin differential hydrolysis outperforming earlier methods) is part of the methodological lineage that page traces toward modern DNA-based prenatal testing.
 
 ## Link to the source
 

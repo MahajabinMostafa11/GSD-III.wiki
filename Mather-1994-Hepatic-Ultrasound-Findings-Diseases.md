@@ -1,10 +1,11 @@
 ---
 type: source-summary
-title: "Mather 1994 — Hepatic ultrasound findings in the glycogen storage diseases"
-description: "Hepatic ultrasound findings in the glycogen storage diseases"
+title: "Mather 1994 — Liver Ultrasound Marks Tumor Risk More Strongly in GSD-I Than GSD-III"
+description: "A 70-patient hepatic ultrasound survey finds marked parenchymal changes in 25% of GSD-III patients versus 41% of GSD-I patients, with hepatic tumors found in 6 GSD-I patients but only 1 GSD-III patient among 7 adults studied."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1259/0007-1285-67-803-1062"
 ingestion_depth: abstract
+concept: "[[GSD-III]]"
 supports: "[[Cirrhosis-And-Portal-Hypertension-In-GSD-III]]"
 tags: [system/hepatic]
 evidence: B
@@ -13,17 +14,21 @@ sources: ["https://doi.org/10.1259/0007-1285-67-803-1062"]
 updated: 2026-09-13
 ---
 
-# Mather 1994 — Hepatic ultrasound findings in the glycogen storage diseases
+# Mather 1994 — Liver Ultrasound Marks Tumor Risk More Strongly in GSD-I Than GSD-III
 
-Mather, Owens, Dicks-Mireaux, Dicksmireaux, Lee, Leonard, "Hepatic ultrasound findings in the glycogen storage diseases." (*British Journal of Radiology*, 1994, [doi:10.1259/0007-1285-67-803-1062](https://doi.org/10.1259/0007-1285-67-803-1062), PMID 7820397) is one of the papers in this wiki's corpus not yet given a dedicated page as of the pilot batch; it is already cited inline on [Cirrhosis And Portal Hypertension In GSD III](Cirrhosis-And-Portal-Hypertension-In-GSD-III) and is backfilled here per the corpus completeness pass.
+Mather, Owens, Dicks-Mireaux, Lee, Leonard, "Hepatic ultrasound findings in the glycogen storage diseases" (*British Journal of Radiology*, 1994, [doi:10.1259/0007-1285-67-803-1062](https://doi.org/10.1259/0007-1285-67-803-1062), PMID 7820397) is a 70-patient hepatic ultrasound survey (27 GSD-I, 24 GSD-III, 19 GSD-VI/IX) assessing parenchymal echogenicity and its relationship to hepatic tumor formation.
 
-## Abstract
+## Key findings
 
-Hepatic ultrasonography was performed on 70 patients with the hepatic glycogen storage diseases (GSDs) to assess parenchymal echogenicity. 27 patients had GSD-I, 24 had GSD-III and 19 had GSDs-VI/IX; ages varied from 0.6 to 35.7 years (median 11.7). 31 (44%) had normal or mild parenchymal changes, and 41% (11/27) of those with GSD-I, 25% (6/24) with GSD-III and 11% (2/19) with GSDs-VI/IX had marked changes. No relationships were found between the ultrasonographic appearances and other indices of metabolic control, including plasma triglycerides, total cholesterol or height standard deviation score. Seven adult patients (21-29 years) were found to have hepatic tumours: six with GSD-I and one with GSD-III. Those with GSD-I and tumours tended to have the more severe hepatic parenchymal changes. We conclude that ultrasonography may be useful in identifying patients with GSD-I at risk of hepatic tumour formation.
+- 31 of 70 patients (44%) had normal or mild parenchymal changes overall; marked changes were seen in 41% (11/27) of GSD-I, 25% (6/24) of GSD-III, and 11% (2/19) of GSD-VI/IX patients — a clear gradient with GSD-I worst-affected and GSD-III intermediate.
+- No relationship was found between ultrasound appearance and other metabolic-control markers (plasma triglycerides, total cholesterol, height SD score) in any subtype.
+- Among 7 adult patients (ages 21–29) with hepatic tumors, 6 had GSD-I and only 1 had GSD-III.
+- GSD-I patients with tumors tended to have more severe hepatic parenchymal changes on ultrasound than those without — a relationship the study did not establish for GSD-III's one tumor case.
+- The authors conclude ultrasonography is useful for identifying GSD-I patients at risk of hepatic tumor formation.
 
 ## Where this intersects with the project
 
-This paper is cited on [Cirrhosis And Portal Hypertension In GSD III](Cirrhosis-And-Portal-Hypertension-In-GSD-III) ([*supports*](Edge-Types#supports)). See that page for how this paper's finding is used alongside the wiki's other sources on the same topic.
+This paper provides direct comparative evidence that hepatic parenchymal damage and tumor risk on ultrasound are substantially lower in GSD-III than GSD-I, supporting [Cirrhosis And Portal Hypertension In GSD III](Cirrhosis-And-Portal-Hypertension-In-GSD-III) with quantified cross-subtype context for how much (and how little, relative to GSD-I) ultrasound-detectable liver damage accompanies GSD-III.
 
 ## Link to the source
 

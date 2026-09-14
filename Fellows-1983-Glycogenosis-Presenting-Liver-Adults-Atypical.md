@@ -1,10 +1,11 @@
 ---
 type: source-summary
-title: "Fellows 1983 — Type III glycogenosis presenting as liver disease in adults with atypical histological features"
-description: "Type III glycogenosis presenting as liver disease in adults with atypical histological features"
+title: "Fellows 1983 — Adult GSD-III Cases Show Cirrhosis and a Novel Hepatocyte-Vacuolation Pattern"
+description: "Two adult GSD-III case reports document cirrhosis as a possible chronic-liver-disease outcome, an unusually old surviving patient, and a previously unrecorded hepatocyte vacuolation pattern on histology."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1136/jcp.36.4.431"
 ingestion_depth: abstract
+concept: "[[GSD-III]]"
 supports: "[[Cirrhosis-And-Portal-Hypertension-In-GSD-III]]"
 tags: [system/hepatic, evidence/diagnostic]
 evidence: C
@@ -13,17 +14,20 @@ sources: ["https://doi.org/10.1136/jcp.36.4.431"]
 updated: 2026-09-13
 ---
 
-# Fellows 1983 — Type III glycogenosis presenting as liver disease in adults with atypical histological features
+# Fellows 1983 — Adult GSD-III Cases Show Cirrhosis and a Novel Hepatocyte-Vacuolation Pattern
 
-Fellows, Atkinson, Toghill, Stevens, Lowe, Ogilvie, "Type III glycogenosis presenting as liver disease in adults with atypical histological features." (*Journal of Clinical Pathology*, 1983, [doi:10.1136/jcp.36.4.431](https://doi.org/10.1136/jcp.36.4.431), PMID 6572629) is one of the papers in this wiki's corpus not yet given a dedicated page as of the pilot batch; it is already cited inline on [Cirrhosis And Portal Hypertension In GSD III](Cirrhosis-And-Portal-Hypertension-In-GSD-III) and is backfilled here per the corpus completeness pass.
+Fellows, Atkinson, Toghill, Stevens, Lowe, Ogilvie, "Type III glycogenosis presenting as liver disease in adults with atypical histological features" (*Journal of Clinical Pathology*, 1983, [doi:10.1136/jcp.36.4.431](https://doi.org/10.1136/jcp.36.4.431), PMID 6572629) is a two-case report of adult-presenting GSD-III with atypical liver histology, one of the earliest to document cirrhosis as a possible outcome of the disease.
 
-## Abstract
+## Key findings
 
-Two cases of type III glycogen storage disease are reported in adults; the occurrence of cirrhosis in one case illustrates the potential development of chronic liver disease in this condition. The other was the oldest patient with this condition found in a review of published reports. Electron microscopy of peripheral blood leucocytes to demonstrate excess glycogen was found to be a quick and useful aid to diagnosis. Histology of these adult cases showed a distribution of hepatocyte vacuolation which has not been previously recorded.
+- One of the two adult cases developed cirrhosis, illustrating that chronic liver disease is a potential long-term outcome of GSD-III, not a feature confined to other glycogenoses.
+- The second case was, at the time, the oldest reported patient with GSD-III found in a review of the published literature.
+- Electron microscopy of peripheral blood leukocytes to demonstrate excess glycogen was identified as a quick, useful diagnostic aid in these adult cases.
+- Liver histology in both adults showed a distribution of hepatocyte vacuolation that the authors state had not been previously recorded in the GSD-III literature.
 
 ## Where this intersects with the project
 
-This paper is cited on [Cirrhosis And Portal Hypertension In GSD III](Cirrhosis-And-Portal-Hypertension-In-GSD-III) ([*supports*](Edge-Types#supports)). See that page for how this paper's finding is used alongside the wiki's other sources on the same topic.
+As one of the earliest reports establishing cirrhosis as a genuine long-term hepatic outcome of GSD-III (rather than an incidental or unrelated finding), this paper directly supports [Cirrhosis And Portal Hypertension In GSD III](Cirrhosis-And-Portal-Hypertension-In-GSD-III), and its leukocyte-electron-microscopy observation offers an early, low-invasiveness diagnostic aid relevant to the wiki's broader diagnostic-testing pages.
 
 ## Link to the source
 

@@ -1,10 +1,11 @@
 ---
 type: source-summary
-title: "Ding 1990 — Definitive prenatal diagnosis for type III glycogen storage disease"
-description: "Definitive prenatal diagnosis for type III glycogen storage disease"
+title: "Ding 1990 — Two Independent Amniotic-Cell Assays Both Achieve Accurate Prenatal GSD-III Diagnosis"
+description: "Immunoblot analysis and a qualitative debranching-activity assay of cultured amniotic fluid cells, applied across 12 at-risk pregnancies, both correctly predicted fetal GSD-III status, confirmed postnatally in all but one spontaneously aborted case."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://pubmed.ncbi.nlm.nih.gov/2220811/"
 ingestion_depth: abstract
+concept: "[[GSD-III]]"
 supports: "[[GSD-III-Genetic-And-Prenatal-Testing]]"
 tags: [system/muscular, intervention/dietary, evidence/diagnostic]
 evidence: C
@@ -13,17 +14,20 @@ sources: ["https://pubmed.ncbi.nlm.nih.gov/2220811/"]
 updated: 2026-09-13
 ---
 
-# Ding 1990 — Definitive prenatal diagnosis for type III glycogen storage disease
+# Ding 1990 — Two Independent Amniotic-Cell Assays Both Achieve Accurate Prenatal GSD-III Diagnosis
 
-Ding, Brown, Yang, Chen, "Definitive prenatal diagnosis for type III glycogen storage disease." (*American Journal of Human Genetics*, 1990, PMID 2220811) is one of the papers in this wiki's corpus not yet given a dedicated page as of the pilot batch; it is already cited inline on [GSD III Genetic And Prenatal Testing](GSD-III-Genetic-And-Prenatal-Testing) and is backfilled here per the corpus completeness pass.
+Ding, Brown, Yang, Chen, "Definitive prenatal diagnosis for type III glycogen storage disease" (*American Journal of Human Genetics*, 1990, PMID 2220811) validates two independent prenatal-diagnosis methods for GSD-III — protein immunoblotting and a functional debranching-activity assay — against 12 at-risk pregnancies with confirmed postnatal outcomes.
 
-## Abstract
+## Key findings
 
-Prenatal diagnosis for type III glycogen storage disease was performed by using (1) immunoblot analysis with a polyclonal antibody prepared against purified porcine-muscle debranching enzyme and (2) a qualitative assay for debranching-enzyme activity. Cultured amniotic fluid cells from three pregnancies (three families in which the proband had absence of debrancher protein) were subjected to immunoblot analysis. Two unaffected and one affected fetus were predicted. In addition, cultured amniotic fluid cells from nine pregnancies (eight families) were screened with a qualitative assay based on the persistence of a polysaccharide that has a structure approaching that of a phosphorylase limit dextrin when the cells were exposed to a glucose-free medium. This qualitative assay predicted six unaffected and three affected fetuses. All predictions by either method were confirmed postnatally except for one spontaneously aborted fetus. Our data indicate that a definitive diagnosis of type III glycogen storage disease can be made prenatally by these methods.
+- Immunoblot analysis (using a polyclonal antibody against purified porcine debrancher) of cultured amniotic fluid cells from 3 at-risk pregnancies predicted 2 unaffected and 1 affected fetus.
+- A separate qualitative assay, based on persistence of a phosphorylase-limit-dextrin-like polysaccharide in glucose-free medium, was applied to 9 pregnancies (8 families) and predicted 6 unaffected and 3 affected fetuses.
+- Every prediction from either method was confirmed postnatally, with the single exception of one fetus that spontaneously aborted before outcome could be assessed.
+- The authors conclude both immunoblot and qualitative activity-based methods enable definitive prenatal diagnosis of GSD-III.
 
 ## Where this intersects with the project
 
-This paper is cited on [GSD III Genetic And Prenatal Testing](GSD-III-Genetic-And-Prenatal-Testing) ([*supports*](Edge-Types#supports)). See that page for how this paper's finding is used alongside the wiki's other sources on the same topic.
+This paper provides direct validation, across 12 real pregnancies, of two independent protein/enzyme-based prenatal diagnostic methods for GSD-III, supporting [GSD III Genetic And Prenatal Testing](GSD-III-Genetic-And-Prenatal-Testing) as accuracy evidence for pre-DNA-sequencing-era prenatal diagnosis, immediately preceding the molecular (mutation-based) prenatal testing methods that page also documents.
 
 ## Link to the source
 

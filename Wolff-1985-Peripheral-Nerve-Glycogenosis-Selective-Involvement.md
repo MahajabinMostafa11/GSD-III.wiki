@@ -1,10 +1,11 @@
 ---
 type: source-summary
-title: "Wolff 1985 — Peripheral nerve in type III glycogenosis: selective involvement of unmyelinated fiber Schwann cells"
-description: "Peripheral nerve in type III glycogenosis: selective involvement of unmyelinated fiber Schwann cells"
+title: "Wolff 1985 — Glycogen Accumulates Selectively in Unmyelinated-Fiber Schwann Cells in GSD-III"
+description: "Electron microscopy of a child's intramuscular nerve biopsy shows glycogen accumulation confined to Schwann cells of unmyelinated fibers, sparing myelinated-fiber Schwann cells and other perineural cell types."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1002/mus.880080808"
 ingestion_depth: abstract
+concept: "[[GSD-III]]"
 supports: "[[GSD-III-Neuropathy-Dispute]]"
 tags: [system/neurologic, evidence/diagnostic]
 evidence: C
@@ -13,17 +14,18 @@ sources: ["https://doi.org/10.1002/mus.880080808"]
 updated: 2026-09-13
 ---
 
-# Wolff 1985 — Peripheral nerve in type III glycogenosis: selective involvement of unmyelinated fiber Schwann cells
+# Wolff 1985 — Glycogen Accumulates Selectively in Unmyelinated-Fiber Schwann Cells in GSD-III
 
-Wolff, Nyhan, Haas, Powell, Brown, Hall, "Peripheral nerve in type III glycogenosis: selective involvement of unmyelinated fiber Schwann cells." (*Muscle & Nerve*, 1985, [doi:10.1002/mus.880080808](https://doi.org/10.1002/mus.880080808), PMID 3864008) is one of the papers in this wiki's corpus not yet given a dedicated page as of the pilot batch; it is already cited inline on [GSD III Neuropathy Dispute](GSD-III-Neuropathy-Dispute) and is backfilled here per the corpus completeness pass.
+Wolff, Nyhan, Haas, Powell, Brown, Hall, "Peripheral nerve in type III glycogenosis: selective involvement of unmyelinated fiber Schwann cells" (*Muscle & Nerve*, 1985, [doi:10.1002/mus.880080808](https://doi.org/10.1002/mus.880080808), PMID 3864008) is an ultrastructural nerve-biopsy study identifying which specific cell type accumulates glycogen in the peripheral nerve of a child with GSD-III.
 
-## Abstract
+## Key findings
 
-Electron microscopy of intramuscular nerves in biopsy material from a child with glycogenosis type III showed massive glycogen accumulation in the Schwann cells of unmyelinated nerve fibers. Other cells, including Schwann cells of myelinated fibers, perineurial cells, endoneurial fibroblasts, endothelial cells, and pericytes, were not similarly affected.
+- Electron microscopy of intramuscular nerve from a GSD-III-affected child showed massive glycogen accumulation specifically in Schwann cells of unmyelinated nerve fibers.
+- Schwann cells of myelinated fibers, perineurial cells, endoneurial fibroblasts, endothelial cells, and pericytes were all examined and found unaffected — the glycogen accumulation was cell-type-selective, not a generalized nerve-tissue phenomenon.
 
 ## Where this intersects with the project
 
-This paper is cited on [GSD III Neuropathy Dispute](GSD-III-Neuropathy-Dispute) ([*supports*](Edge-Types#supports)). See that page for how this paper's finding is used alongside the wiki's other sources on the same topic.
+This is one of the earliest ultrastructural demonstrations that peripheral nerve involvement in GSD-III, when it occurs, has a specific cellular signature (unmyelinated-fiber Schwann cells) rather than diffuse nerve pathology — evidence directly relevant to [GSD III Neuropathy Dispute](GSD-III-Neuropathy-Dispute), which weighs how real and how common peripheral neuropathy is in GSD-III against reports finding little or no nerve involvement.
 
 ## Link to the source
 

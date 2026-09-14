@@ -1,10 +1,11 @@
 ---
 type: source-summary
-title: "Van Teeffelen-Heithoff 1988 — Glycogen-Storage Disease Type-I and Type-III and Pyruvate-Carboxylase Deficiency - Results..."
-description: "Glycogen-Storage Disease Type-I and Type-III and Pyruvate-Carboxylase Deficiency - Results of Long-Term Treatment with Uncooked Cornstarch"
+title: "Van Teeffelen-Heithoff 1988 — Uncooked Cornstarch Matches Gastric Drip Feeding in GSD-I and GSD-III"
+description: "Seven patients across GSD-I, GSD-III, and pyruvate carboxylase deficiency successfully switch from continuous nocturnal gastric drip feeding to uncooked cornstarch, maintaining equivalent clinical and laboratory status over up to 30 months."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1111/j.1651-2227.1988.tb10695.x"
 ingestion_depth: abstract
+concept: "[[GSD-III]]"
 supports: "[[Cornstarch-Therapy-For-GSD-III]]"
 tags: [intervention/dietary]
 evidence: C
@@ -13,17 +14,20 @@ sources: ["https://doi.org/10.1111/j.1651-2227.1988.tb10695.x"]
 updated: 2026-09-13
 ---
 
-# Van Teeffelen-Heithoff 1988 — Glycogen-Storage Disease Type-I and Type-III and Pyruvate-Carboxylase Deficiency - Results...
+# Van Teeffelen-Heithoff 1988 — Uncooked Cornstarch Matches Gastric Drip Feeding in GSD-I and GSD-III
 
-Van Teeffelen-Heithoff, Schmidt, Ullrich, Vanteeffelenheithoff, "Glycogen-Storage Disease Type-I and Type-III and Pyruvate-Carboxylase Deficiency - Results of Long-Term Treatment with Uncooked Cornstarch" (*Acta Paediatrica Scandinavica*, 1988, [doi:10.1111/j.1651-2227.1988.tb10695.x](https://doi.org/10.1111/j.1651-2227.1988.tb10695.x), PMID 3134793) is one of the papers in this wiki's corpus not yet given a dedicated page as of the pilot batch; it is already cited inline on [Cornstarch Therapy For GSD III](Cornstarch-Therapy-For-GSD-III) and is backfilled here per the corpus completeness pass.
+Van Teeffelen-Heithoff, Schmidt, Ullrich, "Glycogen-storage disease type-I and type-III and pyruvate-carboxylase deficiency: results of long-term treatment with uncooked cornstarch" (*Acta Paediatrica Scandinavica*, 1988, [doi:10.1111/j.1651-2227.1988.tb10695.x](https://doi.org/10.1111/j.1651-2227.1988.tb10695.x), PMID 3134793) reports switching seven patients (ages 4–20, across GSD-I, GSD-III, and pyruvate carboxylase deficiency) from continuous nocturnal gastric drip feeding to nocturnal uncooked cornstarch in yoghurt or quark.
 
-## Abstract
+## Key findings
 
-Three patients with glycogen storage disease type I (GSD-I), three with glycogen storage disease type III (GSD-III) and one with pyruvate carboxylase deficiency (PCD) could be successfully switched over from continuous nocturnal gastric drip feeding (GDF) to nocturnal feeding with uncooked cornstarch in yoghurt or "quark" (CSF) at the age of 4-20 years. The new kind of therapy is much more convenient for the patients. When followed up to 30 months, patients on CSF showed the same clinical and laboratory findings as during the last two years with GDF. CSF was not introduced to three patients with GSD-I. Two of them refused the permanent starch-yoghurt meals. In the third patient the morning blood glucose concentrations were too variable.
+- Three GSD-I, three GSD-III, and one pyruvate-carboxylase-deficiency patient were successfully switched from continuous nocturnal gastric drip feeding to uncooked cornstarch feeding.
+- Cornstarch feeding was substantially more convenient for patients than gastric drip feeding.
+- Followed for up to 30 months, cornstarch-fed patients showed the same clinical and laboratory findings as during their prior two years on gastric drip feeding — equivalence, not just tolerability.
+- Three additional GSD-I patients were not switched to cornstarch: two refused the permanent starch-yoghurt regimen, and one had too-variable morning blood glucose to safely attempt the switch.
 
 ## Where this intersects with the project
 
-This paper is cited on [Cornstarch Therapy For GSD III](Cornstarch-Therapy-For-GSD-III) ([*supports*](Edge-Types#supports)). See that page for how this paper's finding is used alongside the wiki's other sources on the same topic.
+This is an early demonstration that uncooked cornstarch can substitute for continuous nocturnal gastric-drip feeding without loss of metabolic control in GSD-III (as well as GSD-I), directly supporting [Cornstarch Therapy For GSD III](Cornstarch-Therapy-For-GSD-III) as clinical evidence for cornstarch's efficacy and practical advantage as a less invasive nocturnal glucose-support strategy.
 
 ## Link to the source
 

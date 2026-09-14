@@ -1,10 +1,11 @@
 ---
 type: source-summary
-title: "Ayub 1991 — Diet therapy in severe clinical expression of debrancher deficiency"
-description: "Diet therapy in severe clinical expression of debrancher deficiency"
+title: "Ayub 1991 — High-Carbohydrate Diet Worsens an Otherwise-Benign Debrancher Deficiency Case"
+description: "An 11-year-old with severe hypoglycemic seizures, hepatomegaly, and liver fibrosis shows that a high-carbohydrate diet can drive an atypically severe presentation of debrancher deficiency, motivating a low-carbohydrate, high-protein regimen instead."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://pubmed.ncbi.nlm.nih.gov/1844114/"
 ingestion_depth: abstract
+concept: "[[GSD-III]]"
 supports: "[[Cornstarch-Therapy-For-GSD-III]]"
 tags: [mechanism/genetic, system/hepatic, system/endocrine, intervention/dietary, evidence/diagnostic]
 evidence: C
@@ -13,17 +14,21 @@ sources: ["https://pubmed.ncbi.nlm.nih.gov/1844114/"]
 updated: 2026-09-13
 ---
 
-# Ayub 1991 — Diet therapy in severe clinical expression of debrancher deficiency
+# Ayub 1991 — High-Carbohydrate Diet Worsens an Otherwise-Benign Debrancher Deficiency Case
 
-Ayub, Cantu, Meza, Azael Meza, Flores, "Diet therapy in severe clinical expression of debrancher deficiency." (*Archivos De Investigacion Medica*, 1991, PMID 1844114) is one of the papers in this wiki's corpus not yet given a dedicated page as of the pilot batch; it is already cited inline on [Cornstarch Therapy For GSD III](Cornstarch-Therapy-For-GSD-III) and is backfilled here per the corpus completeness pass.
+Ayub, Cantu, Meza, Flores, "Diet therapy in severe clinical expression of debrancher deficiency" (*Archivos de Investigación Médica*, 1991, PMID 1844114) is a single-case report of an 11-year-old boy whose severe presentation of debrancher deficiency the authors trace, in part, to a high-carbohydrate diet.
 
-## Abstract
+## Key findings
 
-An eleven year old boy was referred because of sudden loss of consciousness, muscular weakness, poor general health, severe hypoglycemia with seizures and hepatomegaly. Response to oral glucose and galactose increased blood lactic acid and glucose at different times. Fasting values of blood lactic was normal, but glucose was found at 33 mg/dl. Similar test made up two hours after feeding revealed hyperlactatemia (35-50 mg/dL) and hyperglycemia (129 mg/dL). Glucagon did not result in a rise of glucose at fasting or feeding. Hepatic glycogen content was found 15 gm/100 mg of tissue. The enzyme activities revealed a deficiency of the liver debranching enzyme while leukocytes had normal enzyme activity. Hepatic biopsy showed liver fibrosis. The present case had the clinical characteristics of severe form of glycogen storage disease. A low carbohydrate and high protein diet was indicated in order to increase the gluconeogenic precursors. Although debranching enzyme deficiency is almost always benign a high carbohydrate diet induced a more severe expression of the disease.
+- The patient presented with sudden loss of consciousness, muscular weakness, poor general health, severe hypoglycemic seizures, and hepatomegaly.
+- Glucose/galactose challenge produced abnormal lactate and glucose responses; fasting glucose was severely low (33 mg/dL) while post-feeding testing showed hyperlactatemia (35–50 mg/dL) and hyperglycemia (129 mg/dL).
+- Glucagon produced no glucose rise fasting or fed; hepatic glycogen content was markedly elevated (15 g/100 mg tissue); liver debrancher enzyme was deficient while leukocyte activity was normal (a liver-predominant, type IIIB-consistent pattern).
+- Liver biopsy showed fibrosis, consistent with a severe clinical picture.
+- A low-carbohydrate, high-protein diet was instituted to increase gluconeogenic precursor availability; the authors explicitly note that although debrancher deficiency is almost always a benign disease, a high-carbohydrate diet in this patient appeared to induce a more severe disease expression.
 
 ## Where this intersects with the project
 
-This paper is cited on [Cornstarch Therapy For GSD III](Cornstarch-Therapy-For-GSD-III) ([*supports*](Edge-Types#supports)). See that page for how this paper's finding is used alongside the wiki's other sources on the same topic.
+This case is an early cautionary example that dietary macronutrient composition — not just meal timing/frequency — can meaningfully shape GSD-III severity, supporting [Cornstarch Therapy For GSD III](Cornstarch-Therapy-For-GSD-III) with evidence for why carbohydrate-heavy regimens can backfire and why the field's dietary strategy in GSD-III leans toward protein-supplemented, not purely glucose-centric, management.
 
 ## Link to the source
 

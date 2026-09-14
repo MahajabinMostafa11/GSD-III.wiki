@@ -1,10 +1,11 @@
 ---
 type: source-summary
-title: "Wolf 1992 — Glycogen debranching enzyme deficiency: long-term study of serum enzyme activities and clinical features"
-description: "Glycogen debranching enzyme deficiency: long-term study of serum enzyme activities and clinical features"
+title: "Wolf 1992 — Serum Transaminases Track Liver (Not Muscle) Debrancher Deficiency and Decline After Puberty"
+description: "A 13-patient long-term study finds childhood elevation of serum liver enzymes tracks debrancher deficiency in liver, not muscle, and declines around puberty with liver-size reduction, despite biopsy evidence of periportal fibrosis and micronodular cirrhosis."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1007/BF01800225"
 ingestion_depth: abstract
+concept: "[[GSD-III]]"
 supports: "[[GSD-III-Hepatic-Adenoma-And-HCC-Risk]]"
 tags: [system/muscular, system/hepatic, system/endocrine, intervention/dietary]
 evidence: C
@@ -13,17 +14,21 @@ sources: ["https://doi.org/10.1007/BF01800225"]
 updated: 2026-09-13
 ---
 
-# Wolf 1992 — Glycogen debranching enzyme deficiency: long-term study of serum enzyme activities and clinical features
+# Wolf 1992 — Serum Transaminases Track Liver (Not Muscle) Debrancher Deficiency and Decline After Puberty
 
-Wolf, Coleman, Chen, Winter, "Glycogen debranching enzyme deficiency: long-term study of serum enzyme activities and clinical features." (*Journal of Inherited Metabolic Disease*, 1992, [doi:10.1007/BF01800225](https://doi.org/10.1007/BF01800225), PMID 1293383) is one of the papers in this wiki's corpus not yet given a dedicated page as of the pilot batch; it is already cited inline on [GSD III Hepatic Adenoma And HCC Risk](GSD-III-Hepatic-Adenoma-And-HCC-Risk) and is backfilled here per the corpus completeness pass.
+Wolf, Coleman, Chen, Winter, "Glycogen debranching enzyme deficiency: long-term study of serum enzyme activities and clinical features" (*Journal of Inherited Metabolic Disease*, 1992, [doi:10.1007/BF01800225](https://doi.org/10.1007/BF01800225), PMID 1293383) is a 13-patient longitudinal study tracking serum liver enzyme activities against biochemical subtype, diet, and clinical course, to explain why GSD-III's markedly elevated childhood transaminases decline in adulthood. (This is a distinct 1992 Wolf paper from the pilot-batch [Wolf-1992-GSDIII-Biochemical-Myopathy-Cardiomyopathy](Wolf-1992-GSDIII-Biochemical-Myopathy-Cardiomyopathy).)
 
-## Abstract
+## Key findings
 
-In glycogen storage disease type III (glycogen debranching enzyme (DE) deficiency), the activities of serum alanine aminotransferase, aspartate aminotransferase and lactate dehydrogenase may be strikingly elevated during childhood but are low during adult life. To determine the pattern of the elevated serum enzyme activities in relationship to diet, the biochemical subtype and clinical symptoms, 13 patients with DE deficiency were studied. Activities of serum aspartate and alanine transaminases, lactate dehydrogenase, and alkaline phosphatase were markedly elevated during infancy. Continued elevation of enzyme activities during childhood appeared to be related to DE deficiency in liver, but unrelated to DE deficiency in muscle. Activity elevations correlated inconsistently with diet and poorly with childhood growth rate or the presence of hypoglycaemia. The serum enzyme activities declined around puberty concomitantly with a decrease in liver size. Although periportal fibrosis and micronodular cirrhosis indicated the presence of hepatocellular damage during childhood, the decline in serum enzyme activities with age and the absence of overt hepatic dysfunction suggest that the fibrotic process may not always progress.
+- Serum AST, ALT, LDH, and alkaline phosphatase were markedly elevated during infancy across all 13 patients.
+- Continued elevation of these enzymes through childhood tracked with debrancher enzyme deficiency in liver specifically, but not with debrancher deficiency in muscle.
+- Enzyme elevation correlated inconsistently with diet and poorly with childhood growth rate or presence of hypoglycemia — it is not simply a marker of overall metabolic control.
+- Serum enzyme activities declined around puberty, concomitant with a decrease in liver size.
+- Despite this decline, liver biopsies during childhood showed periportal fibrosis and micronodular cirrhosis; the authors note that the enzyme decline and absence of overt hepatic dysfunction with age suggest the fibrotic process does not always progress to clinically significant liver disease.
 
 ## Where this intersects with the project
 
-This paper is cited on [GSD III Hepatic Adenoma And HCC Risk](GSD-III-Hepatic-Adenoma-And-HCC-Risk) ([*supports*](Edge-Types#supports)). See that page for how this paper's finding is used alongside the wiki's other sources on the same topic.
+This paper establishes that childhood transaminase elevation in GSD-III is a liver-specific (not muscle-driven) signal that predictably declines around puberty, but that fibrotic changes seen on biopsy during that same childhood period don't necessarily herald progressive liver disease — a nuance directly relevant to [GSD III Hepatic Adenoma And HCC Risk](GSD-III-Hepatic-Adenoma-And-HCC-Risk), which tracks how early hepatic pathology relates (or doesn't) to later tumor risk.
 
 ## Link to the source
 

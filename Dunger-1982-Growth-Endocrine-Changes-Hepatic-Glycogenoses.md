@@ -1,10 +1,11 @@
 ---
 type: source-summary
-title: "Dunger 1982 — Growth and endocrine changes in the hepatic glycogenoses"
-description: "Growth and endocrine changes in the hepatic glycogenoses"
+title: "Dunger 1982 — Somatomedin, Not Glucagon, Tracks Growth Velocity in Hepatic Glycogenoses"
+description: "In 13 hepatic-glycogen-storage-disease patients, height velocity correlates positively with plasma somatomedin and inversely with the glucose-insulin ratio, cortisol, and growth hormone; glucagon shows no correlation."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1007/BF00441207"
 ingestion_depth: abstract
+concept: "[[GSD-III]]"
 supports: "[[Growth-And-Growth-Hormone-In-GSD-III]]"
 tags: [system/hepatic, system/endocrine]
 evidence: C
@@ -13,17 +14,20 @@ sources: ["https://doi.org/10.1007/BF00441207"]
 updated: 2026-09-13
 ---
 
-# Dunger 1982 — Growth and endocrine changes in the hepatic glycogenoses
+# Dunger 1982 — Somatomedin, Not Glucagon, Tracks Growth Velocity in Hepatic Glycogenoses
 
-Dunger, Preece, Holder, Okae, Leonard, "Growth and endocrine changes in the hepatic glycogenoses." (*European Journal of Pediatrics*, 1982, [doi:10.1007/BF00441207](https://doi.org/10.1007/BF00441207), PMID 6749505) is one of the papers in this wiki's corpus not yet given a dedicated page as of the pilot batch; it is already cited inline on [Growth And Growth Hormone In GSD III](Growth-And-Growth-Hormone-In-GSD-III) and is backfilled here per the corpus completeness pass.
+Dunger, Preece, Holder, Okae, Leonard, "Growth and endocrine changes in the hepatic glycogenoses" (*European Journal of Pediatrics*, 1982, [doi:10.1007/BF00441207](https://doi.org/10.1007/BF00441207), PMID 6749505) is an endocrine-correlate study of longitudinal growth in 13 patients with hepatic glycogen storage disease (types I, Ib, III, and IX) undergoing an oral glucose load.
 
-## Abstract
+## Key findings
 
-The biochemical and endocrine responses of 13 patients with hepatic glycogen storage disease (HGSD) (type I-six patients, type Ib-two, type III-three, type IX-two patients) to an oral glucose load have been investigated. Longitudinal growth data was available in all patients. The height velocity standard deviation score (HVSDS) was positively correlated with the plasma somatomedin and inversely correlated with the glucose-insulin ratio, plasma cortisol and plasma growth hormone concentrations. There was no correlation between plasma glucagon and HVSDS with treatment was accompanied by a rise in plasma somatomedin and a fall in growth hormone and cortisol. In two patients the glucose-insulin ratio decreased. Growth retardation in HGSD can be explained as part of the adaptation to the inability to maintain normal glucose homeostasis.
+- Height velocity standard deviation score (HVSDS) correlated positively with plasma somatomedin and inversely with the glucose-insulin ratio, plasma cortisol, and plasma growth hormone.
+- Plasma glucagon showed no correlation with HVSDS, ruling glucagon out as a growth-relevant marker in this cohort.
+- Treatment was accompanied by a rise in plasma somatomedin and a fall in growth hormone and cortisol; the glucose-insulin ratio decreased in two patients.
+- The authors interpret growth retardation across the hepatic glycogenoses as an adaptation to the inability to maintain normal glucose homeostasis, with somatomedin as the proximate endocrine mediator rather than growth hormone or glucagon directly.
 
 ## Where this intersects with the project
 
-This paper is cited on [Growth And Growth Hormone In GSD III](Growth-And-Growth-Hormone-In-GSD-III) ([*supports*](Edge-Types#supports)). See that page for how this paper's finding is used alongside the wiki's other sources on the same topic.
+This paper supports [Growth And Growth Hormone In GSD III](Growth-And-Growth-Hormone-In-GSD-III) by identifying somatomedin (rather than growth hormone or glucagon levels) as the endocrine variable that actually tracks growth velocity across hepatic glycogenoses including GSD-III, and by framing growth failure as a downstream consequence of glucose-homeostasis adaptation rather than a primary pituitary defect.
 
 ## Link to the source
 

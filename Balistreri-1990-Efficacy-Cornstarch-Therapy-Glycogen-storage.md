@@ -1,10 +1,11 @@
 ---
 type: source-summary
-title: "Balistreri 1990 — Efficacy of cornstarch therapy in type III glycogen-storage disease"
-description: "Efficacy of cornstarch therapy in type III glycogen-storage disease"
+title: "Balistreri 1990 — Cornstarch as Initial Therapy Improves Growth and Transaminases in Three GSD-III Patients"
+description: "Three GSD-III patients with growth failure and asymptomatic hypoglycemia showed normoglycemia, increased growth velocity, and decreased serum aminotransferases on cornstarch therapy used as an initial (not just rescue) treatment."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1093/ajcn/52.4.671"
 ingestion_depth: abstract
+concept: "[[GSD-III]]"
 supports: "[[Cornstarch-Therapy-For-GSD-III]]"
 tags: [system/muscular, system/hepatic, system/endocrine, intervention/dietary]
 evidence: C
@@ -13,17 +14,20 @@ sources: ["https://doi.org/10.1093/ajcn/52.4.671"]
 updated: 2026-09-13
 ---
 
-# Balistreri 1990 — Efficacy of cornstarch therapy in type III glycogen-storage disease
+# Balistreri 1990 — Cornstarch as Initial Therapy Improves Growth and Transaminases in Three GSD-III Patients
 
-Balistreri, Bucuvalas, Gremse, "Efficacy of cornstarch therapy in type III glycogen-storage disease." (*American Journal of Clinical Nutrition*, 1990, [doi:10.1093/ajcn/52.4.671](https://doi.org/10.1093/ajcn/52.4.671), PMID 2403059) is one of the papers in this wiki's corpus not yet given a dedicated page as of the pilot batch; it is already cited inline on [Cornstarch Therapy For GSD III](Cornstarch-Therapy-For-GSD-III) and is backfilled here per the corpus completeness pass.
+Balistreri, Bucuvalas, Gremse, "Efficacy of cornstarch therapy in type III glycogen-storage disease" (*American Journal of Clinical Nutrition*, 1990, [doi:10.1093/ajcn/52.4.671](https://doi.org/10.1093/ajcn/52.4.671), PMID 2403059) tests oral cornstarch as a first-line (rather than rescue-after-gastric-infusion) therapy in three GSD-III patients with growth failure, elevated transaminases, and asymptomatic hypoglycemia.
 
-## Abstract
+## Key findings
 
-Type III glycogen-storage disease (GSD-III), due to decreased activity of the glycogen debranching enzyme amylo-1,6 glucosidase, may cause hepatic dysfunction, growth failure, and myopathy. The prevention of hypoglycemia by nocturnal intragastric formula infusion has been shown to enhance growth and improve the metabolic abnormalities associated with GSD-III. Cornstarch therapy was effective in preventing hypoglycemia in a few patients with GSD-III who were previously treated with nocturnal enteral formula infusion, but oral cornstarch had not been evaluated as an initial treatment. We studied three patients with GSD-III who exhibited growth failure, elevated serum aminotransferase concentrations, and asymptomatic hypoglycemia. Cornstarch therapy was associated with maintenance of normoglycemia, increased growth velocity, and decreased serum aminotransferase concentrations in all patients. Our experience suggests that cornstarch therapy can be effective as an initial treatment for patients with GSD-III.
+- Cornstarch therapy had previously only been shown effective in patients already stabilized on nocturnal enteral formula infusion; this study is the first to evaluate it as an initial treatment.
+- All three patients maintained normoglycemia on cornstarch therapy.
+- All three showed increased growth velocity and decreased serum aminotransferase concentrations while on the regimen.
+- The authors conclude cornstarch therapy can be effective as an initial (not just adjunct) treatment for GSD-III.
 
 ## Where this intersects with the project
 
-This paper is cited on [Cornstarch Therapy For GSD III](Cornstarch-Therapy-For-GSD-III) ([*supports*](Edge-Types#supports)). See that page for how this paper's finding is used alongside the wiki's other sources on the same topic.
+This paper broadens the evidence base for [Cornstarch Therapy For GSD III](Cornstarch-Therapy-For-GSD-III) beyond cornstarch as a maintenance/rescue option, showing it can be used as a standalone first-line therapy that improves growth and liver enzymes without requiring prior stabilization via invasive nocturnal infusion.
 
 ## Link to the source
 

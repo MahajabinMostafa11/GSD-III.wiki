@@ -1,10 +1,11 @@
 ---
 type: source-summary
-title: "Baccetti 1994 — Dental and craniofacial findings in a child affected by glycogen storage disease type III"
-description: "Dental and craniofacial findings in a child affected by glycogen storage disease type III"
+title: "Baccetti 1994 — First Description of Craniofacial and Dental Abnormalities in a GSD-III Child"
+description: "A previously-undescribed dentofacial phenotype — deficient craniofacial development, narrowed upper jaw with posterior cross-bite, and taurodontism — is documented in a GSD-III child, motivating pediatrician-dentist collaboration for early detection."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://pubmed.ncbi.nlm.nih.gov/7865425/"
 ingestion_depth: abstract
+concept: "[[GSD-III]]"
 supports: "[[Dental-And-Craniofacial-Findings-In-GSD-III]]"
 tags: [mechanism/genetic, evidence/diagnostic]
 evidence: C
@@ -13,17 +14,20 @@ sources: ["https://pubmed.ncbi.nlm.nih.gov/7865425/"]
 updated: 2026-09-13
 ---
 
-# Baccetti 1994 — Dental and craniofacial findings in a child affected by glycogen storage disease type III
+# Baccetti 1994 — First Description of Craniofacial and Dental Abnormalities in a GSD-III Child
 
-Baccetti, Pierleoni, Tollaro, Zammarchi, Filippi, Donati, Others, "Dental and craniofacial findings in a child affected by glycogen storage disease type III." (*The Journal of Clinical Pediatric Dentistry*, 1994, PMID 7865425) is one of the papers in this wiki's corpus not yet given a dedicated page as of the pilot batch; it is already cited inline on [Dental And Craniofacial Findings In GSD III](Dental-And-Craniofacial-Findings-In-GSD-III) and is backfilled here per the corpus completeness pass.
+Baccetti, Pierleoni, Tollaro, Zammarchi, Filippi, Donati, "Dental and craniofacial findings in a child affected by glycogen storage disease type III" (*Journal of Clinical Pediatric Dentistry*, 1994, PMID 7865425) is a single-case report describing previously undocumented dentofacial abnormalities in a child with GSD-III (hepatomegaly, hypertransaminasemia, muscular involvement).
 
-## Abstract
+## Key findings
 
-This paper reports on previously undescribed dentofacial features a child suffering from Glycogen-Storage Disease type III with hepatomegaly and hypertransaminasemia with muscular involvement. Deficient craniofacial development, reduced width of the upper jaw resulting in posterior cross-bite, and taurodontism of the primary dentition were found. Pathogenetic basis for craniofacial abnormalities is discussed. Cooperation between pediatricians and pediatric dentists is strongly recommended for an early diagnosis and treatment of the dentofacial defects of the syndrome.
+- Deficient craniofacial development was observed alongside the child's known hepatic and muscular GSD-III manifestations.
+- Reduced width of the upper jaw resulted in posterior cross-bite.
+- Taurodontism (enlarged pulp chambers with apical displacement of the root furcation) of the primary dentition was found.
+- The authors discuss a pathogenetic basis for these craniofacial abnormalities and recommend routine cooperation between pediatricians and pediatric dentists for early diagnosis and treatment of the dentofacial defects associated with the syndrome.
 
 ## Where this intersects with the project
 
-This paper is cited on [Dental And Craniofacial Findings In GSD III](Dental-And-Craniofacial-Findings-In-GSD-III) ([*supports*](Edge-Types#supports)). See that page for how this paper's finding is used alongside the wiki's other sources on the same topic.
+As the first paper to document a specific dentofacial phenotype (jaw narrowing, cross-bite, taurodontism) in GSD-III, this case report is foundational to [Dental And Craniofacial Findings In GSD III](Dental-And-Craniofacial-Findings-In-GSD-III), supporting that page's case for including dental/craniofacial screening as part of routine GSD-III care.
 
 ## Link to the source
 

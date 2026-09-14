@@ -1,10 +1,11 @@
 ---
 type: source-summary
-title: "Jehenson 1987 — Phosphorus NMR spectroscopy study of muscular enzyme deficiencies involving glycogenolysis..."
-description: "Phosphorus NMR spectroscopy study of muscular enzyme deficiencies involving glycogenolysis and glycolysis"
+title: "Jehenson 1987 — Phosphorus NMR Spectroscopy Distinguishes Glycogenolytic and Glycolytic Myopathies"
+description: "Phosphomonoester kinetics on ³¹P NMR spectroscopy during exercise distinguish debrancher/phosphorylase deficiency (undetectable Pm peak) from PFK/PGK deficiency (elevated Pm peak with distinct recovery kinetics)."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1212/wnl.37.4.663"
 ingestion_depth: abstract
+concept: "[[GSD-III]]"
 supports: "[[GSD-III-Imaging-And-Spectroscopy]]"
 tags: [evidence/case-series]
 evidence: C
@@ -13,17 +14,20 @@ sources: ["https://doi.org/10.1212/wnl.37.4.663"]
 updated: 2026-09-13
 ---
 
-# Jehenson 1987 — Phosphorus NMR spectroscopy study of muscular enzyme deficiencies involving glycogenolysis...
+# Jehenson 1987 — Phosphorus NMR Spectroscopy Distinguishes Glycogenolytic and Glycolytic Myopathies
 
-Jehenson, Fardeau, Marsac, Duboc, Tran Dinh, Syrota, "Phosphorus NMR spectroscopy study of muscular enzyme deficiencies involving glycogenolysis and glycolysis." (*Neurology*, 1987, [doi:10.1212/wnl.37.4.663](https://doi.org/10.1212/wnl.37.4.663), PMID 2951614) is one of the papers in this wiki's corpus not yet given a dedicated page as of the pilot batch; it is already cited inline on [GSD III Imaging And Spectroscopy](GSD-III-Imaging-And-Spectroscopy) and is backfilled here per the corpus completeness pass.
+Jehenson, Fardeau, Marsac, Duboc, Tran Dinh, Syrota, "Phosphorus NMR spectroscopy study of muscular enzyme deficiencies involving glycogenolysis and glycolysis" (*Neurology*, 1987, [doi:10.1212/wnl.37.4.663](https://doi.org/10.1212/wnl.37.4.663), PMID 2951614) is a ³¹P NMR spectroscopy study of 16 patients spanning several metabolic myopathies, establishing spectroscopic criteria that distinguish them non-invasively during exercise and recovery.
 
-## Abstract
+## Key findings
 
-We used phosphorus NMR spectroscopy to study 16 patients with muscular enzyme deficiencies affecting glycogenolysis and glycolysis. Study of phosphomonoester (Pm) kinetics and intracellular pH during exercise and recovery provided criteria for the distinction of these metabolic myopathies by NMR spectroscopy. The Pm peak was undetectable in patients lacking debrancher enzyme or phosphorylase. By contrast, in phosphofructokinase (PFK) or phosphoglycerate kinase (PGK) deficiency, the Pm peak was larger than that of inorganic phosphate in exercise, whereas it was always smaller in normal subjects. During recovery, the disappearance of Pm was slower in PGK than in PFK deficiency.
+- Phosphomonoester (Pm) kinetics and intracellular pH during exercise/recovery provided criteria for distinguishing different metabolic myopathies by NMR alone.
+- In patients lacking debrancher enzyme (GSD-III) or phosphorylase (GSD-V), the Pm peak was undetectable during exercise.
+- By contrast, in phosphofructokinase (GSD-VII) or phosphoglycerate kinase deficiency, the Pm peak during exercise was larger than the inorganic phosphate peak — the opposite pattern from normal subjects, in whom Pm is always smaller than inorganic phosphate.
+- During recovery, Pm disappearance was slower in PGK deficiency than in PFK deficiency, distinguishing those two conditions from each other as well.
 
 ## Where this intersects with the project
 
-This paper is cited on [GSD III Imaging And Spectroscopy](GSD-III-Imaging-And-Spectroscopy) ([*supports*](Edge-Types#supports)). See that page for how this paper's finding is used alongside the wiki's other sources on the same topic.
+This paper establishes a non-invasive spectroscopic signature — an undetectable exercise Pm peak — specific to debrancher and phosphorylase deficiency, distinct from the elevated-Pm pattern of downstream glycolytic enzyme defects. It supports [GSD III Imaging And Spectroscopy](GSD-III-Imaging-And-Spectroscopy) as early evidence that ³¹P NMR spectroscopy can help place a suspected metabolic myopathy into the glycogenolysis-versus-glycolysis category before biopsy or genetic testing.
 
 ## Link to the source
 

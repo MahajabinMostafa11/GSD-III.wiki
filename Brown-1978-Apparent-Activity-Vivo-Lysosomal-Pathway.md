@@ -1,10 +1,11 @@
 ---
 type: source-summary
-title: "Brown 1978 — The apparent activity in vivo of the lysosomal pathway of glycogen catabolism in cultured..."
-description: "The apparent activity in vivo of the lysosomal pathway of glycogen catabolism in cultured human skin fibroblasts from patients with type ..."
+title: "Brown 1978 — Lysosomal Glycogen Catabolism Persists in GSD-III Fibroblasts Despite Debrancher Deficiency"
+description: "In cultured GSD-III skin fibroblasts, hydrolytic (lysosomal) glycogen catabolism continues at a slow rate even though the debranching enzyme is absent, implicating autophagic-vacuole fusion as rate-limiting."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://pubmed.ncbi.nlm.nih.gov/353046/"
 ingestion_depth: abstract
+concept: "[[GSD-III]]"
 supports: "[[AGL-Protein-Turnover-And-Autophagy]]"
 tags: [intervention/dietary]
 evidence: C
@@ -13,17 +14,23 @@ sources: ["https://pubmed.ncbi.nlm.nih.gov/353046/"]
 updated: 2026-09-13
 ---
 
-# Brown 1978 — The apparent activity in vivo of the lysosomal pathway of glycogen catabolism in cultured...
+# Brown 1978 — Lysosomal Glycogen Catabolism Persists in GSD-III Fibroblasts Despite Debrancher Deficiency
 
-Brown, Waindle, "The apparent activity in vivo of the lysosomal pathway of glycogen catabolism in cultured human skin fibroblasts from patients with type III glycogen storage disease." (*Journal of Biological Chemistry*, 1978, PMID 353046) is one of the papers in this wiki's corpus not yet given a dedicated page as of the pilot batch; it is already cited inline on [AGL Protein Turnover And Autophagy](AGL-Protein-Turnover-And-Autophagy) and is backfilled here per the corpus completeness pass.
+Brown, Waindle, "The apparent activity in vivo of the lysosomal pathway of glycogen catabolism in cultured human skin fibroblasts from patients with type III glycogen storage disease" (*Journal of Biological Chemistry*, 1978, PMID 353046) is a cell-biology study tracing labeled glycogen turnover in cultured GSD-III fibroblasts to isolate the contribution of the lysosomal (autophagic) glycogen-degradation pathway from the (absent) cytosolic debranching pathway.
 
-## Abstract
+## Contribution
 
-The turnover of glycogen in vivo was studied in cultures of human skin fibroblasts from patients with type III glycogen storage disease. Since these cells lack the glycogen debranching enzyme (amylo-(1.fwdarw. 6)-glucosidase(EC 3.2.1.33)-4-.alpha.-glucanotransferase, EC 2.4.1.25), phosphorolysis of glycogen beyond its outermost branch points is not possible. Disappearance of previously labeled glucose units from the interior of the polysaccharide molecule during a decay period must be due to hydrolytic action. Comparison has been made of the activites and substrate specificities of the.alpha.-glucosidase which is known to be in lysosomes and of another.alpha.-glucosidase, active at neutral pH, which is not lysosomal. The latter enzyme has been found to have no hydrolytic action on the.alpha.-1,4-glucosidically linked units which are immediately peripheral to the outer branch points. The hydrolytic degradation of glycogen observed in these experiments is probably due to the action of the lysosomal.alpha.-glucosidase. The overall rate of catabolism of glycogen by this pathway is 2-4 nm of glucose formed/h per mg of total cellular protein. This rate is less than 1% of the maximum rate at which the lysosomal enzyme can act to degrade glycogen in vitro. Possible reasons for this large difference have been discussed, and it has been suggested that the rat-limiting step in the overall process may be the rate at which autophagic vacuoles containing glycogen fuse with primary lysosomes so that active glycogen hydrolysis can proceed.
+Because GSD-III fibroblasts lack debranching enzyme, phosphorolysis cannot proceed past the outer branch points of glycogen, so any loss of internally-labeled glucose units during a decay period must occur through hydrolytic (lysosomal) action rather than phosphorolysis — giving the authors a clean way to isolate and quantify the lysosomal pathway's activity in a system where the normal, dominant cytosolic pathway is genetically blocked.
+
+## Key findings
+
+- The lysosomal α-glucosidase, but not a separate non-lysosomal, neutral-pH α-glucosidase, was found capable of hydrolyzing the α-1,4-linked glucose units immediately peripheral to glycogen's outer branch points.
+- The observed rate of lysosomal glycogen catabolism in GSD-III fibroblasts was 2–4 nmol glucose formed per hour per mg cellular protein — less than 1% of the maximum rate the lysosomal enzyme can achieve against glycogen in vitro.
+- The authors propose the large gap between observed and maximal lysosomal enzyme activity is explained not by enzyme insufficiency but by the rate at which autophagic vacuoles containing glycogen fuse with primary lysosomes — i.e., autophagic delivery, not lysosomal enzyme capacity, is rate-limiting.
 
 ## Where this intersects with the project
 
-This paper is cited on [AGL Protein Turnover And Autophagy](AGL-Protein-Turnover-And-Autophagy) ([*supports*](Edge-Types#supports)). See that page for how this paper's finding is used alongside the wiki's other sources on the same topic.
+This is early direct evidence that the lysosomal/autophagic glycogen-clearance route remains active in GSD-III cells even though the primary cytosolic debranching pathway is genetically lost, and that autophagosome-lysosome fusion — not enzyme activity — throttles that route. It supports [AGL Protein Turnover And Autophagy](AGL-Protein-Turnover-And-Autophagy), which covers AGL's own autophagy-mediated clearance and the broader autophagy-lysosome axis in glycogen handling.
 
 ## Link to the source
 

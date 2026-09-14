@@ -1,10 +1,11 @@
 ---
 type: source-summary
-title: "Popova 1976 — [Disorder of liver glycogen metabolism in glycogenosis 3]"
-description: "[Disorder of liver glycogen metabolism in glycogenosis 3]"
+title: "Popova 1976 — Liver Glycogen Metabolism Disorder in Type III Glycogenosis"
+description: "A Russian-language clinical report on liver glycogen metabolism disorder in type III glycogenosis; the corpus record carries no abstract text."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://pubmed.ncbi.nlm.nih.gov/1069400/"
 ingestion_depth: abstract
+concept: "[[GSD-III]]"
 supports: "[[AGL-Gene-Structure-And-Cloning]]"
 tags: [system/hepatic]
 evidence: C
@@ -13,17 +14,17 @@ sources: ["https://pubmed.ncbi.nlm.nih.gov/1069400/"]
 updated: 2026-09-13
 ---
 
-# Popova 1976 — [Disorder of liver glycogen metabolism in glycogenosis 3]
+# Popova 1976 — Liver Glycogen Metabolism Disorder in Type III Glycogenosis
 
-Popova, Rozenfel'D, Chibisov, "[Disorder of liver glycogen metabolism in glycogenosis 3]." (*Voprosy Okhrany Materinstva I Detstva*, 1976, PMID 1069400) is one of the papers in this wiki's corpus not yet given a dedicated page as of the pilot batch; it is already cited inline on [AGL Gene Structure And Cloning](AGL-Gene-Structure-And-Cloning) and is backfilled here per the corpus completeness pass.
+Popova, Rozenfel'd, Chibisov, "Disorder of liver glycogen metabolism in glycogenosis 3" (*Voprosy Okhrany Materinstva I Detstva*, 1976, PMID 1069400) is a Russian-language clinical report on hepatic glycogen metabolism in type III glycogenosis, by the same research group as [Chibisov 1976](Chibisov-1976-Some-Cases).
 
-## Abstract
+## Key findings
 
-_No abstract text is recorded for this record in the corpus; this page is built from title/author/journal metadata only._
+No abstract text is recorded for this record in the corpus — only title, author, and journal metadata are available. No specific findings can be extracted beyond what the title states: the paper concerns a disorder of liver glycogen metabolism in type III glycogenosis, consistent with the same group's related 1976 case series.
 
 ## Where this intersects with the project
 
-This paper is cited on [AGL Gene Structure And Cloning](AGL-Gene-Structure-And-Cloning) ([*supports*](Edge-Types#supports)). See that page for how this paper's finding is used alongside the wiki's other sources on the same topic.
+Cited alongside [Chibisov 1976](Chibisov-1976-Some-Cases) as part of the same Soviet-era clinical-biochemical literature on hepatic glycogen handling in type III glycogenosis; it supports the historical clinical-diagnosis background on [AGL Gene Structure And Cloning](AGL-Gene-Structure-And-Cloning), though without abstract text it adds only bibliographic weight rather than an independently extractable finding.
 
 ## Link to the source
 

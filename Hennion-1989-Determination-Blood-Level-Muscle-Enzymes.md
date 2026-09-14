@@ -1,10 +1,11 @@
 ---
 type: source-summary
-title: "Hennion 1989 — [Determination of blood level of muscle enzymes in glycogenoses with liver involvement: a..."
-description: "[Determination of blood level of muscle enzymes in glycogenoses with liver involvement: a diagnostic criterion]"
+title: "Hennion 1989 — Elevated Creatine Phosphokinase Is Specific to Type III Among Hepatic Glycogenoses"
+description: "Among 36 hepatic-glycogenosis patients, serum creatine phosphokinase was elevated only in type III, distinguishing it from types I, VI, and IX, while other liver enzymes rose across all types."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://pubmed.ncbi.nlm.nih.gov/2742313/"
 ingestion_depth: abstract
+concept: "[[GSD-III]]"
 supports: "[[Biomarker-Creatine-Kinase-In-GSD-III]]"
 tags: [system/muscular, system/hepatic, evidence/diagnostic]
 evidence: B
@@ -13,17 +14,19 @@ sources: ["https://pubmed.ncbi.nlm.nih.gov/2742313/"]
 updated: 2026-09-13
 ---
 
-# Hennion 1989 — [Determination of blood level of muscle enzymes in glycogenoses with liver involvement: a...
+# Hennion 1989 — Elevated Creatine Phosphokinase Is Specific to Type III Among Hepatic Glycogenoses
 
-Hennion, Odievre, Labrune, Chalas, Pignon, "[Determination of blood level of muscle enzymes in glycogenoses with liver involvement: a diagnostic criterion]." (*Annales De Pediatrie*, 1989, PMID 2742313) is one of the papers in this wiki's corpus not yet given a dedicated page as of the pilot batch; it is already cited inline on [Biomarker Creatine Kinase In GSD III](Biomarker-Creatine-Kinase-In-GSD-III) and is backfilled here per the corpus completeness pass.
+Hennion, Odievre, Labrune, Chalas, Pignon, "Determination of blood level of muscle enzymes in glycogenoses with liver involvement: a diagnostic criterion" (*Annales de Pédiatrie*, 1989, PMID 2742313) is a 36-patient routine-testing study identifying which serum enzymes discriminate type III from the other hepatic glycogen storage disease types.
 
-## Abstract
+## Key findings
 
-Serum muscle enzyme activity assays were routinely performed in 36 patients with glycogen storage diseases (15 types 1a and 1b, 12 type III, and 9 types VI and IX). Creatine phosphokinase serum activity was increased only in type III. Glutamate-pyruvate transaminase, aldolase and lactate dehydrogenase serum activities were increased in all the forms of glycogen storage disease studied. Muscle involvement may at least partly explain the increased serum enzyme activities in type III.
+- Serum creatine phosphokinase (CPK) activity was increased only in the 12 type III patients, out of 36 total patients spanning types Ia/Ib (15), III (12), and VI/IX (9).
+- Glutamate-pyruvate transaminase, aldolase, and lactate dehydrogenase activities were elevated across all glycogen storage disease forms studied, not specific to any one type.
+- The authors conclude that muscle involvement likely at least partly explains the elevated serum enzyme activities seen specifically in type III.
 
 ## Where this intersects with the project
 
-This paper is cited on [Biomarker Creatine Kinase In GSD III](Biomarker-Creatine-Kinase-In-GSD-III) ([*supports*](Edge-Types#supports)). See that page for how this paper's finding is used alongside the wiki's other sources on the same topic.
+By showing CPK elevation is specific to type III among the hepatic glycogenoses studied (while the other liver-derived enzymes are non-specific), this paper directly supports [Biomarker Creatine Kinase In GSD III](Biomarker-Creatine-Kinase-In-GSD-III) as evidence for CPK's diagnostic value in distinguishing GSD-III from other hepatic glycogen storage disease subtypes on routine bloodwork alone.
 
 ## Link to the source
 

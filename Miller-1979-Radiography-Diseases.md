@@ -1,10 +1,11 @@
 ---
 type: source-summary
-title: "Miller 1979 — Radiography of glycogen storage diseases"
-description: "Radiography of glycogen storage diseases"
+title: "Miller 1979 — Radiographic Survey Across Glycogen Storage Disease Subtypes"
+description: "A 63-patient radiographic survey characterizes distinct imaging patterns across glycogen storage disease types, with type III findings notably milder than type I."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.2214/ajr.132.3.379"
 ingestion_depth: abstract
+concept: "[[GSD-III]]"
 supports: "[[GSD-III-Imaging-And-Spectroscopy]]"
 tags: [system/cardiac, system/muscular, system/hepatic, system/renal]
 evidence: C
@@ -13,17 +14,20 @@ sources: ["https://doi.org/10.2214/ajr.132.3.379"]
 updated: 2026-09-13
 ---
 
-# Miller 1979 — Radiography of glycogen storage diseases
+# Miller 1979 — Radiographic Survey Across Glycogen Storage Disease Subtypes
 
-Miller, Stanley, Gates, "Radiography of glycogen storage diseases." (*Ajr. American Journal of Roentgenology*, 1979, [doi:10.2214/ajr.132.3.379](https://doi.org/10.2214/ajr.132.3.379), PMID 106640) is one of the papers in this wiki's corpus not yet given a dedicated page as of the pilot batch; it is already cited inline on [GSD III Imaging And Spectroscopy](GSD-III-Imaging-And-Spectroscopy) and is backfilled here per the corpus completeness pass.
+Miller, Stanley, Gates, "Radiography of glycogen storage diseases" (*American Journal of Roentgenology*, 1979, [doi:10.2214/ajr.132.3.379](https://doi.org/10.2214/ajr.132.3.379), PMID 106640) is a 63-patient imaging survey (plain film, excretory urography, barium GI studies, ultrasonography, angiography) characterizing radiographic findings by glycogen storage disease type, with correlation to postmortem findings in a subset.
 
-## Abstract
+## Key findings
 
-Sixty-three patients with glycogen storage disease were evaluated. Findings on plain film examinations, excretory urography, barium gastrointestinal studies, ultrasonography, and angiography were categorized by type of glycogen storage disease. In type I findings include hepatomegaly with hepatic dysfunction, renomegaly with an increased incidence of renal calculi, and osteopenia with various associated osseous abnormalities. These changes were less pronounced in types III, IV, and VI. Type II displayed either cardiac or skeletal muscle glycogen deposition. Correlation with postmortem examination in 14 individuals is given.
+- Type I (glucose-6-phosphatase deficiency) showed the most severe pattern: hepatomegaly with hepatic dysfunction, renomegaly with an increased incidence of renal calculi, and osteopenia with associated osseous abnormalities.
+- These same changes — hepatomegaly, renal findings, osteopenia — were present but distinctly less pronounced in types III, IV, and VI, positioning type III as radiographically milder than type I on comparable organ systems.
+- Type II (Pompe disease) showed a different pattern entirely: cardiac or skeletal muscle glycogen deposition rather than the hepatic/renal/skeletal pattern of the other types.
+- Findings were correlated with postmortem examination in 14 of the 63 patients, anchoring the radiographic patterns to confirmed pathology.
 
 ## Where this intersects with the project
 
-This paper is cited on [GSD III Imaging And Spectroscopy](GSD-III-Imaging-And-Spectroscopy) ([*supports*](Edge-Types#supports)). See that page for how this paper's finding is used alongside the wiki's other sources on the same topic.
+This survey is an early cross-subtype benchmark establishing that type III's hepatic/renal/skeletal radiographic burden, while present, is milder than type I's — a comparative framing still relevant to how [GSD III Imaging And Spectroscopy](GSD-III-Imaging-And-Spectroscopy) characterizes what imaging modalities are (and are not) diagnostically informative in GSD-III relative to other glycogenoses.
 
 ## Link to the source
 

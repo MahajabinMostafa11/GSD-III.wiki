@@ -1,10 +1,11 @@
 ---
 type: source-summary
-title: "Ishihara 1986 — Insular amyloid in a case of type III glycogenosis with a special reference to the origin..."
-description: "Insular amyloid in a case of type III glycogenosis with a special reference to the origin of amyloid fibrils"
+title: "Ishihara 1986 — Pancreatic Beta Cells Directly Generate Islet Amyloid in a GSD-III Case"
+description: "Ultrastructural study of pancreatic islet amyloid in a type III glycogenosis case shows beta-cell granules transforming directly into amyloid fibrils within membrane-bound vesicles, implicating beta cells as the amyloid source."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.3109/01913128609032222"
 ingestion_depth: abstract
+concept: "[[GSD-III]]"
 supports: "[[Diabetes-And-Pancreatic-Findings-In-GSD-III]]"
 tags: [evidence/case-series]
 evidence: C
@@ -13,17 +14,19 @@ sources: ["https://doi.org/10.3109/01913128609032222"]
 updated: 2026-09-13
 ---
 
-# Ishihara 1986 — Insular amyloid in a case of type III glycogenosis with a special reference to the origin...
+# Ishihara 1986 — Pancreatic Beta Cells Directly Generate Islet Amyloid in a GSD-III Case
 
-Ishihara, Uchino, Takahashi, Kamei, Yokota, "Insular amyloid in a case of type III glycogenosis with a special reference to the origin of amyloid fibrils." (*Ultrastructural Pathology*, 1986, [doi:10.3109/01913128609032222](https://doi.org/10.3109/01913128609032222), PMID 3521020) is one of the papers in this wiki's corpus not yet given a dedicated page as of the pilot batch; it is already cited inline on [Diabetes And Pancreatic Findings In GSD III](Diabetes-And-Pancreatic-Findings-In-GSD-III) and is backfilled here per the corpus completeness pass.
+Ishihara, Uchino, Takahashi, Kamei, Yokota, "Insular amyloid in a case of type III glycogenosis with a special reference to the origin of amyloid fibrils" (*Ultrastructural Pathology*, 1986, [doi:10.3109/01913128609032222](https://doi.org/10.3109/01913128609032222), PMID 3521020) is an ultrastructural pathology study investigating the cellular origin of pancreatic islet amyloid deposits found in a patient with type III glycogenosis.
 
-## Abstract
+## Key findings
 
-Amyloid depositions of pancreatic islets were investigated with electron microscopy in a case of type III glycogenosis. Beta cells adjoining small amyloid depositions were shown to have cytoplasmic invaginations where closely packed amyloid fibrils were disclosed regularly orientated amyloid bundles. In the cytoplasm of the beta cells, some membrane-bounded vesicles contained amyloid fibrils and a few beta granules directly transformed into the fibrils within the vesicles. These findings indicate that, at least in this case, the beta cells play a crucial role in the formation of insular amyloid.
+- Electron microscopy showed beta cells adjoining small amyloid deposits had cytoplasmic invaginations containing closely packed, regularly oriented amyloid fibril bundles.
+- Some membrane-bounded vesicles within beta-cell cytoplasm contained amyloid fibrils; a few beta granules were observed transforming directly into fibrils within these vesicles.
+- The authors conclude that, in this case, beta cells themselves play a crucial and direct role in generating insular amyloid, rather than amyloid being deposited passively from an external source.
 
 ## Where this intersects with the project
 
-This paper is cited on [Diabetes And Pancreatic Findings In GSD III](Diabetes-And-Pancreatic-Findings-In-GSD-III) ([*supports*](Edge-Types#supports)). See that page for how this paper's finding is used alongside the wiki's other sources on the same topic.
+This case provides ultrastructural mechanistic detail on pancreatic islet pathology in GSD-III — direct beta-cell-driven amyloidogenesis — supporting [Diabetes And Pancreatic Findings In GSD III](Diabetes-And-Pancreatic-Findings-In-GSD-III), which tracks pancreatic endocrine involvement (including diabetes risk) in the disease.
 
 ## Link to the source
 

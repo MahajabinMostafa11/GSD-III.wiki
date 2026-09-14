@@ -1,10 +1,11 @@
 ---
 type: source-summary
-title: "De Parscau 1986 — [Continuous nocturnal intragastric feeding in glycogenosis type I and III]"
-description: "[Continuous nocturnal intragastric feeding in glycogenosis type I and III]"
+title: "De Parscau 1986 — Nocturnal Intragastric Feeding Controls Hypoglycemia but Not Cardiomyopathy in GSD-III"
+description: "A French case series of nocturnal intragastric feeding in type I and type III glycogenosis finds hypoglycemia well controlled in both, but metabolic and cardiac benefits seen in type I did not extend to type III."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://pubmed.ncbi.nlm.nih.gov/3095784/"
 ingestion_depth: abstract
+concept: "[[GSD-III]]"
 supports: "[[Cornstarch-Therapy-For-GSD-III]]"
 tags: [system/endocrine, intervention/dietary]
 evidence: C
@@ -13,17 +14,19 @@ sources: ["https://pubmed.ncbi.nlm.nih.gov/3095784/"]
 updated: 2026-09-13
 ---
 
-# De Parscau 1986 — [Continuous nocturnal intragastric feeding in glycogenosis type I and III]
+# De Parscau 1986 — Nocturnal Intragastric Feeding Controls Hypoglycemia but Not Cardiomyopathy in GSD-III
 
-De Parscau, Guibaud, Hermier, Francois, "[Continuous nocturnal intragastric feeding in glycogenosis type I and III]." (*Pediatrie*, 1986, PMID 3095784) is one of the papers in this wiki's corpus not yet given a dedicated page as of the pilot batch; it is already cited inline on [Cornstarch Therapy For GSD III](Cornstarch-Therapy-For-GSD-III) and is backfilled here per the corpus completeness pass.
+De Parscau, Guibaud, Hermier, Francois, "Continuous nocturnal intragastric feeding in glycogenosis type I and III" (*Pédiatrie*, 1986, PMID 3095784) is a French case series comparing outcomes of nocturnal intragastric feeding plus frequent daytime meals across three type I and four type III glycogen-storage-disease patients, followed for 2 to 8.5 years.
 
-## Abstract
+## Key findings
 
-Three patients with type I glycogen storage disease (GT I) and four patients with type III glycogen storage disease (GT III) have been treated with nocturnal intragastric feeding and frequent daytime meals for 2 to 8.5 years. In all of them, hypoglycemia was well controlled. Patients with GT. I showed a normal growth rate and an improvement of serum lactate, triglycerides, cholesterol and urate. Patients with GT. III showed no consistent changes in serum triglycerides cholesterol and transaminases and no improvement of myocardiopathy.
+- Hypoglycemia was well controlled in all seven patients (both types) on this feeding regimen.
+- Type I patients additionally showed a normal growth rate and improved serum lactate, triglycerides, cholesterol, and urate.
+- Type III patients, by contrast, showed no consistent improvement in serum triglycerides, cholesterol, or transaminases, and no improvement in myocardiopathy — the metabolic and cardiac benefits seen in type I did not carry over to type III on this regimen.
 
 ## Where this intersects with the project
 
-This paper is cited on [Cornstarch Therapy For GSD III](Cornstarch-Therapy-For-GSD-III) ([*supports*](Edge-Types#supports)). See that page for how this paper's finding is used alongside the wiki's other sources on the same topic.
+This early comparative case series draws a clinically important line: nocturnal intragastric feeding reliably fixes hypoglycemia in both GSD-I and GSD-III, but the broader metabolic and cardiac benefits documented in GSD-I do not generalize to GSD-III. It supports [Cornstarch Therapy For GSD III](Cornstarch-Therapy-For-GSD-III) as an early data point on the limits of glucose-centric dietary therapy alone for the cardiac and lipid dimensions of GSD-III, motivating the field's later shift toward protein-centered strategies.
 
 ## Link to the source
 
