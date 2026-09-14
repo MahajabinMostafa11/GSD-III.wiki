@@ -163,7 +163,7 @@ Entity pages for other diseases cited in this corpus for differential diagnosis,
 - [Fahiminiya 2014](Fahiminiya-2014-WES-Qatar-GSD9C-Misdiagnosis) — WES reclassifies a GSD3 diagnosis as GSD9C
 
 ### Backfilled source-summaries (already cited inline elsewhere; corpus-completeness pass)
-276 corpus papers were cited inline (author/year) on other pages but lacked their own dedicated `source-summary` page; these are being backfilled in batches of ~50, sorted by year, each carrying a `supports:` edge back to the page(s) that already cite it. 199 of 276 done after batch 4 (two batches remain). Batch 1 (1962–1994, 50 pages):
+276 corpus papers were cited inline (author/year) on other pages but lacked their own dedicated `source-summary` page; these were backfilled in five batches, sorted by year, each carrying a `supports:` edge back to the page(s) that already cite it. **268 of 276 backfilled — the planned five-batch backfill project is now complete** (batch 5, the final batch, added 69 pages spanning 2014–2026). A small honest gap remains between 268 and the original ~276 estimate — e.g. PMID 32939375, a 2020 ketogenic-diet paper flagged as a deferred straggler after batch 4, was not present in batch 5's candidate list and still lacks a page; see the batch-5 log entry. Batch 1 (1962–1994, 50 pages):
 - [Perkoff 1962](Perkoff-1962-Effects-Glucagon-Forms) — The effects of glucagon in three forms of glycogen storage disease
 - [Brombacher 1964](Brombacher-1964-Adult) — A Report of Two Adult Patients with Glycogen Storage Disease
 - [Chayoth 1967](Chayoth-1967-Debrancher-Enzyme-Activity-Blood-Cells) — Debrancher enzyme activity in blood cells of families with type III glycogen storage disease
@@ -369,6 +369,77 @@ Entity pages for other diseases cited in this corpus for differential diagnosis,
 - [Onal 2020](Onal-2020-Turkish-Novel-Variants) — Novel AGL variant of uncertain significance found in two further Turkish GSD-III patients
 - [Lim 2020](Lim-2020-AAV-Pullulanase-Gene-Therapy) — Smaller bacterial debranching enzyme (Pullulanase) overcomes the AAV packaging limit for gene therapy
 - [Kasapkara 2020](Kasapkara-2020-Modified-Atkins-Diet-Beneficial) — Modified Atkins diet drops transaminases and CK in 6 GSD-IIIa patients aged 3-31
+
+### Batch 5 (2014–2026, 69 pages) — final batch, backfill complete
+- [Zeharia 2014](Zeharia-2014-Israeli-GSD-III-Cohort) — 21-patient Israeli cohort corroborates the North African Jewish founder population two decades after Lerner
+- [Moggio 2014](Moggio-2014-Agl-Knockout-Mouse-Model) — Independent Agl knockout mouse recapitulates GSD-IIIa but without cirrhosis or adenomas
+- [Hartmann 2014](Hartmann-2014-Modified-Atkins-Diet-Myopathy) — Modified Atkins diet drops CK and improves cardiomyopathy in 2 boys, reversibly
+- [Abdusamad 2014](Abdusamad-2014-Saudi-Founder-Splice-Mutation) — IVS32-12A>G is a founder splice mutation in five consanguineous Saudi families
+- [Geramizadeh 2020](Geramizadeh-2020-Massively-Parallel-Sequencing-Systematic-Review) — Systematic review finds 93% exome-sequencing diagnostic yield for hepatic GSDs
+- [Hannibal 2020](Hannibal-2020-Metabolic-Profiling-Fibroblast-Subtyping) — Metabolomics distinguishes GSD subtypes in cultured fibroblasts; mitochondria appear normal
+- [Berling 2021](Berling-2021-Narrative-Review-Neuromuscular-Cardiac-Therapeutic) — GSD-III-specific narrative review of neuromuscular, cardiac, and therapeutic aspects
+- [Jeneson 2021](Jeneson-2021-Acute-Nutritional-Ketosis-Crossover-Trial) — Randomized crossover trial: ketone-ester drink benefits exercise only in the myopathic phenotype
+- [Young 2021](Young-2021-Glc4-Diurnal-Variability) — Glc4 excretion shows low diurnal variability, supporting single spot-urine sampling
+- [Yosovich 2021](Yosovich-2021-Pure-Adult-Onset-Myopathy) — Extremely rare pure adult-onset skeletal myopathy with no liver or cardiac involvement
+- [Sun 2021](Sun-2021-Usher-Syndrome-Uniparental-Isodisomy) — Paternal uniparental isodisomy causes concurrent GSD-III and Usher syndrome type 2A
+- [Paschall 2021](Paschall-2021-Physical-Therapy-Whole-Body-MRI-Children) — Musculoskeletal weakness is already detectable in children, not just adults
+- [Xie 2021](Xie-2021-Compound-Heterozygous-AGL-Variants-Two-Cases) — Two novel compound heterozygous AGL variants; reaffirms c.1735+1G>T as the most common Chinese allele
+- [Lachmann 2022](Lachmann-2022-Aerobic-Capacity-Skeletal-Muscle-Characteristics) — First normative reference values for aerobic capacity and strength in GSD-IIIa
+- [Nikeghbalian 2022](Nikeghbalian-2022-Liver-Transplantation-Iran) — First Iranian liver-transplant series for glycogen storage disease, 8 patients, favorable outcomes
+- [Tchan 2022](Tchan-2022-Pregnancy-Cesarean-Section-Management) — First detailed guide to cesarean-section and postpartum management in GSD-IIIa pregnancy
+- [Austin 2022](Austin-2022-Biotinidase-Activity-Monitoring-Marker) — Biotinidase activity correlates with hypertriglyceridemia and liver fibrosis
+- [Narayanachar 2022](Narayanachar-2022-Asian-Indian-GSD-Cohort) — Largest Asian Indian GSD cohort; GSD-III the single largest subgroup
+- [Hismi 2022](Hismi-2022-High-Fat-Diet-Reverses-Cardiomyopathy) — Within-patient ABA design: high-fat diet reverses, and its withdrawal re-reverses, cardiomyopathy
+- [Gao 2022](Gao-2022-Genotypic-Phenotypic-Twelve-Chinese-Children) — WES distinguishes overlapping GSD subtypes in 12 Chinese children
+- [Lim 2022](Lim-2022-Dual-Promoter-Suppresses-Cytotoxic-T-Cell-Response) — Liver-specific/ubiquitous dual promoter suppresses pullulanase-induced immune response
+- [Cekmen 2022](Cekmen-2022-Dental-Anesthesia-Case-Report) — Anesthetic management for routine dental surgery in a GSD-IIIa child
+- [Fischinger 2023](Fischinger-2023-Cytokine-Profiling-Hepatic-GSD) — Cytokine profiling suggests immunoregulatory imbalance in hepatic GSD
+- [Takeda 2023](Takeda-2023-Pulmonary-Veno-Occlusive-Disease) — Novel AGL variants co-occur with pulmonary veno-occlusive disease in GSD-IIIb
+- [Rossiaud 2023 (CRISPR)](Rossiaud-2023-CRISPR-hiPSC-Skeletal-Muscle-Model) — CRISPR-edited human iPSCs create the first human skeletal muscle model of GSD-III
+- [Rossi 2023](Rossi-2023-Nutritional-Management-Critical-Appraisal) — Low-carb high-fat diet shift reduces muscle/heart damage markers 50-75% over 2 years
+- [Liang 2023](Liang-2023-Novel-AGL-Variants-Two-Families) — Two novel AGL missense variants functionally validated in cell culture
+- [Cano 2023](Cano-2023-French-National-Protocol-PNDS) — French National Protocol establishes the corpus's only formal national GSD-III guideline
+- [Rossiaud 2023 (iPSC lines)](Rossiaud-2023-Three-iPSC-Lines-Generation) — Generation of three patient-derived GSD-III iPSC lines
+- [Gokcay 2024](Gokcay-2024-Ketogenic-Diet-Inborn-Errors-Review) — Review finds only case-level evidence for ketogenic diet in myopathic GSDs
+- [Machado 2024](Machado-2024-GlycoNOE-MRI-Mouse-Model) — GlycoNOE MRI noninvasively quantifies liver glycogen in a mouse model
+- [Rossiaud 2024 (mini-GDE)](Rossiaud-2024-Mini-GDE-Transgene-Corrects-Models) — Truncated mini-GDE transgene corrects GSD-III across mouse, rat, and human cell models
+- [Cimms 2024](Cimms-2024-Mixed-Methods-Burden-Of-Disease) — Adults prioritize muscle weakness, caregivers prioritize hypoglycemia, in burden-of-disease study
+- [Keyhanian 2024](Keyhanian-2024-GSD-IX-Misdiagnosed-As-Hepatic-GSD) — GSD-III considered and treated for before genetic testing confirmed GSD-IX
+- [Uno 2024](Uno-2024-Essential-Dextrin-Donor-Substrate-Structure) — Traditional mutation-classification assay measures an abnormal side activity of GDE
+- [Colao 2024](Colao-2024-Endocrine-Involvement-Hepatic-GSD-Review) — Review distinguishes genetic-defect-driven from treatment-driven endocrine complications
+- [Canda 2024](Canda-2024-Long-Term-High-Protein-High-Fat-Diet) — 24-month personalized high-protein/high-fat diet improves myopathy and cardiac markers in 10 children
+- [Rossiaud 2024 (rapamycin)](Rossiaud-2024-Rapamycin-Dual-AAV-Synergism) — Rapamycin synergizes with dual AAV gene therapy via lysosomal correction
+- [Pfeiffenberger 2024](Pfeiffenberger-2024-Myopathy-Exacerbation-After-Transplant) — Liver transplantation exacerbates muscle disease in GSD-IIIa
+- [Sweetat 2024](Sweetat-2024-GHF-201-Autophagic-Activator) — Autophagy activator GHF-201 alleviates pathology in mice and patient fibroblasts
+- [Venema 2024](Venema-2024-CGM-Metrics-Liver-GSD-Ketotic-Hypoglycemia) — CGM reveals persistent glycemic abnormality despite ongoing dietary treatment
+- [Mishra 2024](Mishra-2024-Mitochondrial-Dysfunction-GSD-Review) — Review links glycogen accumulation to mitochondrial dysfunction across GSD subtypes
+- [Fasolo 2024](Fasolo-2024-CGM-Pregnancy-Case-Report) — First documented CGM use in a pregnant GSD-IIIa patient
+- [Agarwala 2025](Agarwala-2025-CGM-Personalized-Management) — CGM-guided dietary adjustment improves glycemic control in Asian Indian GSD children
+- [Bigot 2025](Bigot-2025-Liver-Transplantation-Case-Series) — Three-patient adult liver-transplant case series, all favorable outcomes
+- [Liu 2025](Liu-2025-Recurrence-Myopathy-After-Transplant) — Vacuolar myopathy recurs six years after liver transplantation
+- [Akin 2025](Akin-2025-CGM-Nutritional-Status-Evaluation) — CGM confirms growth retardation despite guideline-concordant nutrition
+- [Polveche 2025](Polveche-2025-Galectin-3-Novel-Biomarker) — Galectin-3 identified as a treatment-responsive GSD-III biomarker
+- [Zhi 2025](Zhi-2025-Demyelinating-Electrophysiological-Features) — Late-onset case shows demyelinating, not axonal, neuropathy
+- [Rossi 2025](Rossi-2025-CGM-Consensus-Statement) — International consensus statement endorses CGM as standard of care
+- [Grunert 2025](Grunert-2025-International-Survey-Management-Practices) — International survey finds significant center-to-center variation in liver GSD management
+- [Chen 2025](Chen-2025-Human-GDE-Cryo-EM-Structure) — Cryo-EM structure of human GDE reveals a taxonomy of mutation mechanisms
+- [Vasudevan 2025](Vasudevan-2025-Pregnancy-Compound-Heterozygous-Variant) — Successful planned pregnancy and cardiac management in compound heterozygous GSD-IIIA
+- [Alrusayni 2025](Alrusayni-2025-Saudi-Hepatic-GSD-Characterization) — 65-patient Saudi cohort: GSD-III second most common hepatic GSD subtype
+- [Önenli Mungan 2025](Onenli-Mungan-2025-132-Patient-Hepatic-Glycogenosis-Cohort) — 132-patient cohort finds non-hepatic malignancy and novel structural anomalies
+- [Alibrahimi 2025](Alibrahimi-2025-Avascular-Necrosis-Case-Report) — Avascular necrosis of the hip as an uncommon complication
+- [Sun 2025 (MyoAAV)](Sun-2025-MyoAAV-Capsids-Skeletal-Muscle-Correction) — High-potency MyoAAV capsids enable skeletal muscle correction at 10-fold lower dose
+- [El-Khateeb 2025](El-Khateeb-2025-Jordanian-Genetic-Diagnosis) — WES identifies GSD variants in Jordanian patients; GSD-III 10% of cases
+- [Sun 2025 (dual promoter)](Sun-2025-Long-Term-Dual-Promoter-Gene-Therapy) — Long-term AAV dual-promoter gene therapy corrects murine GSD-III over 9 months
+- [Zhao 2025](Zhao-2025-Guillain-Barre-Syndrome-Case-Report) — Fatal Guillain-Barré syndrome co-occurring with GSD-III in a child
+- [Radwan 2025](Radwan-2025-Egyptian-Monogenic-Liver-Disease-Map) — AGL is the most commonly affected gene in a landmark Egyptian pediatric liver-disease cohort
+- [Lafhal 2025](Lafhal-2025-Novel-Nonsense-Mutation-Morocco) — First genetically confirmed Moroccan GSD-IIIa case
+- [Vangala 2026](Vangala-2026-Beaver-Tail-Hepatomegaly-Case-Report) — Novel Indian frameshift mutation with classic "beaver's tail" imaging
+- [John 2026](John-2026-StatPearls-GSD-Classification) — StatPearls reference classifies GSD subtypes by affected organ system
+- [Barranco-Gil 2026](Barranco-Gil-2026-Exercise-Intervention-Feasibility) — First exercise-therapy trial shows multisystem benefit in GSD-IIIa
+- [Parker 2026](Parker-2026-CHK1-Inhibition-C-Elegans-Model) — First C. elegans model identifies CHK1 inhibition as a druggable target
+- [Van Wittenberghe 2026](Van-Wittenberghe-2026-Lysosomal-Glycogen-Liver-Tumorigenesis) — Enhanced lysosomal glycogen breakdown drives liver tumorigenesis
+- [Zardo 2026](Zardo-2026-Cardiopulmonary-Exhaustive-Exercise) — Respiratory and skeletal muscle inefficiency underlie reduced exercise tolerance
+- [De Araujo 2026](De-Araujo-2026-Brazil-Multicenter-Hepatic-GSD-Study) — Brazilian multicenter study: growth impairment persists in GSD-III unlike GSD-IX
 
 ## Corpus & Methodology
 - [Publications GSD Corpus](Publications-GSD-Corpus) — 811-record bibliographic corpus of GSD-III literature (Google Scholar/PubMed/Web of Science, 1959–2026)
