@@ -8,7 +8,7 @@ tags: [AGL, mutation, genotype-phenotype, batch/2026-09-11-kg-rebuild]
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-11
+updated: 2026-09-14
 ---
 
 # p.R1147G — Isolated Glucosidase-Deficiency AGL Mutation
@@ -17,7 +17,7 @@ updated: 2026-09-11
 
 ## Discovery and independent mechanistic confirmation
 
-[Gokcay et al. 2009](https://doi.org/10.1038/jhg.2009.100) (PMID 19834502, *Journal of Human Genetics*) identified R1147G in a Turkish cohort alongside the W1327X founder mutation (see [Mutation W1327X](Mutation-W1327X)). In the same year, [Cheng, Saltiel & Omichi 2009](https://doi.org/10.1093/hmg/ddp128) (PMID 19299494, *Human Molecular Genetics*) independently found the same variant impairs glucosidase function specifically in an in-vitro assay — a clean case of an independent clinical-genetics finding and an independent biochemical-mechanism study converging on the same mutation's specific enzymatic effect, in the same publication year.
+[Gokcay et al. 2009](https://doi.org/10.1038/jhg.2009.100) (PMID 19834502, *Journal of Human Genetics*) identified R1147G in a Turkish cohort alongside the W1327X founder mutation (see [Mutation W1327X](Mutation-W1327X)), diagnosing a 12-year-old girl homozygous for the variant with isolated glucosidase deficiency. In the same year, [Cheng, Saltiel & Omichi 2009](https://doi.org/10.1093/hmg/ddp128) (PMID 19299494, *Human Molecular Genetics*) independently found the same variant impairs glucosidase function specifically in an in-vitro assay — a clean case of an independent clinical-genetics finding and an independent biochemical-mechanism study converging on the same mutation's specific enzymatic effect, in the same publication year. That same paper puts R1147G's severity in context: it also characterized carbohydrate-binding-domain mutations (G1448R, Y1445ins), which are markedly more severe than R1147G — abolishing *both* enzymatic activities and carbohydrate binding altogether, and specifically triggering enhanced proteasomal degradation of the protein (see [Mutation G1448R](Mutation-G1448R)) — whereas R1147G's single-activity impairment leaves the protein otherwise functional. Cheng 2009's broader conclusion, that inactivating either the transferase or the glucosidase activity alone is sufficient to cause GSD-III, is the mechanistic reason R1147G's narrower, single-activity defect still produces disease rather than a silent or subclinical variant.
 
 ## Clinical corroboration
 

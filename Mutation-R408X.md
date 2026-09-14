@@ -8,7 +8,7 @@ tags: [AGL, mutation, genotype-phenotype, batch/2026-09-11-kg-rebuild]
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-11
+updated: 2026-09-14
 ---
 
 # R408X (c.1222C>T) — Faroese Founder AGL Mutation
@@ -21,11 +21,11 @@ updated: 2026-09-11
 
 ## Recurrence, not single spread
 
-[Chan, Lee & Lam 2004](https://doi.org/10.1016/j.ymgme.2004.07.017) (PMID 15542399, *Molecular Genetics and Metabolism*) found R408X in 2 Hong Kong Chinese patients — critically, on a **different haplotype** than the Faroese cases, proving the mutation arose independently at least twice rather than spreading from one ancestral founder. This directly corroborates [Simonsen 2001](https://doi.org/10.1038/sj.ejhg.5200632)'s original haplotype finding and extends the recurrence pattern documented across this gene (see [AGL Recurrent Mutations](AGL-Recurrent-Mutations)).
+[Chan, Lee & Lam 2004](https://doi.org/10.1016/j.ymgme.2004.07.017) (PMID 15542399, *Molecular Genetics and Metabolism*) found R408X in one of 2 Hong Kong Chinese GSD-IIIa patients studied (the other carried a distinct novel 5bp deletion, 2715_2719delTCAGA in exon 22) — critically, 19-SNP intragenic haplotyping showed the Chinese R408X chromosome carries IVS16+8T/IVS23-21T, versus IVS16+8C/IVS23-21A on the Faroese founder chromosome — a **different haplotype** than the Faroese cases, proving the mutation arose independently at least twice rather than spreading from one ancestral founder. This directly corroborates [Simonsen 2001](https://doi.org/10.1038/sj.ejhg.5200632)'s original haplotype finding and extends the recurrence pattern documented across this gene (see [AGL Recurrent Mutations](AGL-Recurrent-Mutations)).
 
 ## Prevalence estimate
 
-Simonsen 2001 estimated Faroese GSD-IIIa prevalence at 1:3100–3600 based on this mutation — among the highest reported worldwide at the time of publication, later superseded by [Polychronakos 2015](Founder-Mutation-Cohort-Inuit-Nunavik)'s ~1:2500 Inuit estimate. This wiki treats "highest prevalence documented" claims as time-stamped to their publication date, not permanent rankings.
+Simonsen 2001 reports two independently derived prevalence figures, not one: a direct case count (14 known GSD-IIIA cases in a Faroese population of 45,000) giving 1:3100, and a neonatal-screening-based carrier estimate (R408X heterozygous in 9 of 272 Faroese newborns, versus 0 of 198 German newborns tested for comparison) giving a calculated 1:3600 (95% CI 1:700–1:6400) — two different methodologies converging on the same order of magnitude. Both were, at the time, among the highest reported worldwide, later superseded by [Polychronakos 2015](Founder-Mutation-Cohort-Inuit-Nunavik)'s ~1:2500 Inuit estimate. This wiki treats "highest prevalence documented" claims as time-stamped to their publication date, not permanent rankings.
 
 ## See also
 

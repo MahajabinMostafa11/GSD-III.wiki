@@ -9,7 +9,7 @@ evidence: D
 hub: true
 lifecycle: candidate
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-11
+updated: 2026-09-14
 ---
 
 # Gene Therapy For GSD-III
@@ -24,13 +24,13 @@ updated: 2026-09-11
 ## Cross-species enzyme substitution (working around the AAV packaging limit)
 
 - **Lim, Kishnani & Gao 2020**: substituted a smaller **bacterial** debranching enzyme (Pullulanase, 2.2 kb cDNA) for the too-large human GDE cDNA — a muscle/heart-targeted vector blocked glycogen accumulation and improved function in both tissues (not liver); a separate liver-targeted vector reduced liver glycogen by 75% and reversed hepatic fibrosis.
-- **Lim, Sun & Kishnani 2022**: a direct follow-up addressing the bacterial enzyme's cytotoxic T-cell immune response — a dual promoter (liver-specific + ubiquitous) reduced immunogenicity while still achieving glycogen clearance and fibrosis reversal.
+- **Lim, Sun & Kishnani 2022**: a direct follow-up addressing the bacterial enzyme's cytotoxic T-cell immune response — a ten-week course with the dual promoter (liver-specific + ubiquitous CB) reduced pullulanase-directed cytotoxic T-lymphocyte activity compared to the CB promoter alone, while still achieving glycogen clearance in liver, heart, and skeletal muscle, fibrosis reversal, improved muscle function, and significant drops in plasma ALT, AST, and CK — with the authors flagging long-term durability in adult mice and large animals as still untested at the time.
 - **Sun, Choi & Yi 2025**: a 9-month head-to-head comparison of the dual-promoter vector (AAV9-Dual-Pull) against a liver-specific-only vector (AAV9-LSP-Pull) confirmed the ubiquitous-promoter component is specifically what extends benefit beyond the liver to heart and skeletal muscle, not merely an immunogenicity fix. The authors' stated next step is testing in GSD-IIIa dogs before human translation.
 - **Yi, Liao & Zhang 2026** and **Sun, Barzi & Eisner 2025**: packaged the same dual-promoter transgene into muscle-tropic "MyoAAV" capsids, achieving markedly higher transduction at **10-fold lower doses**, working in **13-month-old aged mice** with established disease (not just prophylactic young-mouse treatment), with durable (9-month) correction and comparable human-hepatocyte transduction in chimeric-liver mice — a translatability check none of this lineage's earlier papers performed.
 
 ## Combination with a small molecule
 
-**Rossiaud et al. 2024** (*JCI Insight*), a distinct paper from the enzyme-replacement one above: combined the group's dual-AAV gene therapy with **rapamycin** (the same mTOR inhibitor [Fyfe 2014](Canine-Models-Of-GSD-III) tested alone in dogs), finding a **synergistic** biochemical and functional effect via correction of lysosomal impairment, and reduced immune response to the AAV vector itself — the only paper in this corpus to combine two previously-separate experimental strategies.
+**Rossiaud et al. 2024** (*JCI Insight*), a distinct paper from the enzyme-replacement one above: combined the group's dual-AAV gene therapy with **rapamycin** — the same mTOR inhibitor [Fyfe 2014](Canine-Models-Of-GSD-III) tested alone in GSD-IIIa dogs, where it significantly inhibited muscle glycogen accumulation by 16 months and reduced liver fibrosis at 16 months in both early- (2-month) and late- (8-month) treatment groups by suppressing hepatic stellate cell transition into myofibroblasts — finding a **synergistic** biochemical and functional effect via correction of lysosomal impairment, and reduced immune response to the AAV vector itself — the only paper in this corpus to combine two previously-separate experimental strategies.
 
 ## Field status
 

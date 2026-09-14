@@ -8,7 +8,7 @@ tags: [animal-model, cell-model, invertebrate-model]
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-11
+updated: 2026-09-14
 ---
 
 # GSD-III Cell And Invertebrate Models
@@ -22,8 +22,8 @@ Beyond mouse and dog, this corpus documents rat, human stem-cell, and nematode G
 ## Human cell models
 
 - **Xu et al. 2018**: a GDE-heterozygous human embryonic stem cell line via CRISPR/Cas9 — a carrier-state resource, distinct from the homozygous-knockout lines below, potentially useful for studying heterozygote biology rather than full disease modeling.
-- **Rossiaud et al. 2023** (*Frontiers in Cell and Developmental Biology*): an AGL-knockout human induced pluripotent stem cell (hiPSC) line, differentiated into skeletal muscle cells — the first human-cell (not animal) model of GSD-III. AAV-GDE treatment cleared accumulated glycogen, validating this as a platform for testing candidates in human cells before animal studies.
-- **Rossiaud et al. 2023** (*Stem Cell Research*), a distinct resource/methods paper from the same year: generated and fully characterized three patient-derived GSD-III iPSC lines via non-integrating Sendai virus reprogramming — the actual cell-line resource the CRISPR-edited hiPSC study above used as patient-derived comparators.
+- **Rossiaud et al. 2023** (*Frontiers in Cell and Developmental Biology*): an AGL-knockout human induced pluripotent stem cell (hiPSC) line, differentiated into skeletal muscle cells — the first human-cell (not animal) model of GSD-III. The CRISPR-edited cells faithfully recapitulated the phenotype of skeletal muscle differentiated from a genuine GSD-III patient's own hiPSCs, validating the engineered line against a real patient comparator, not just an internal control. AAV-GDE treatment cleared accumulated glycogen, validating this as a platform for testing candidates in human cells before animal studies.
+- **Rossiaud et al. 2023** (*Stem Cell Research*), a distinct resource/methods paper from the same year: generated and fully characterized three patient-derived GSD-III iPSC lines via non-integrating Sendai virus reprogramming — all three showed normal morphology, pluripotency markers, stable karyotype, and confirmed trilineage differentiation potential alongside the expected absence of GDE expression — the actual cell-line resource the CRISPR-edited hiPSC study above used as patient-derived comparators.
 
 ## The first *C. elegans* model
 

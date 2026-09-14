@@ -8,7 +8,7 @@ tags: [animal-model, canine]
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-11
+updated: 2026-09-14
 ---
 
 # Canine Models Of GSD-III
@@ -23,9 +23,9 @@ Dogs are this corpus's longest-studied spontaneous animal model of GSD-III, acro
 
 **Bali, Chen & Shelton 2007**: identified the actual causative mutation — a single-adenosine deletion in AGL exon 32 predicting a 126-residue C-terminal truncation — in dogs with episodic exercise intolerance and collapse, developing a DNA-based carrier test that identified carriers in the US, New Zealand, Australia, and Finland. The original genetic-discovery paper this canine lineage builds on.
 
-**Sun, Koeberl & Fyfe 2012**: the original detailed characterization, tracking 8 dogs from age 2 to 16 months. Liver glycogen rose through 12 months then dropped at 16 months (likely progressive fibrosis), while muscle glycogen rose continuously; electron microscopy showed disrupted myofibril contractile apparatus by 12–16 months.
+**Sun, Koeberl & Fyfe 2012**: the original detailed characterization, tracking 8 dogs from age 2 to 16 months. Monthly biochemistry showed ALT, AST, and ALP elevated and gradually increasing from early on, while serum CPK only exceeded the normal range after 12 months — muscle-enzyme elevation lagged liver-enzyme elevation by roughly a year in this model. Liver glycogen rose through 12 months then dropped at 16 months (likely progressive fibrosis), while muscle glycogen rose continuously; electron microscopy showed disrupted myofibril contractile apparatus by 12–16 months.
 
-**Sun, Young & Thurberg 2016**: the longest follow-up yet — 4 dogs to 32 months, 2 family-owned dogs to 11–12 *years*. Liver/muscle enzymes declined over time despite ongoing cirrhosis and muscle fibrosis — the same enzyme-normalization-without-resolution pattern documented in human patients ([Smith 2019](GSD-III-Hepatic-Adenoma-And-HCC-Risk), [Wolf 1992 JIMD](GSD-III-Hepatic-Adenoma-And-HCC-Risk)), now independently replicated across a near-lifetime timescale in dogs. Urinary [Glc4](Biomarker-Glc4-In-GSD-III) rose then declined with age, paralleling AST/ALT trends — cross-species biomarker validation.
+**Sun, Young & Thurberg 2016**: the longest follow-up yet — 4 dogs to 32 months, 2 family-owned dogs to 11–12 *years*. Liver/muscle enzymes declined over time despite ongoing cirrhosis and muscle fibrosis — the same enzyme-normalization-without-resolution pattern documented in human patients ([Smith 2019](GSD-III-Hepatic-Adenoma-And-HCC-Risk), [Wolf 1992 JIMD](GSD-III-Hepatic-Adenoma-And-HCC-Risk)), now independently replicated across a near-lifetime timescale in dogs. Glycogen deposition was documented well beyond liver and skeletal muscle — also the tongue, diaphragm, heart, and the phrenic and sciatic nerves — a wider tissue distribution than the 2012 characterization tracked. Urinary [Glc4](Biomarker-Glc4-In-GSD-III) rose then declined with age, paralleling AST/ALT trends — cross-species biomarker validation.
 
 ## First pharmacological test in this model
 

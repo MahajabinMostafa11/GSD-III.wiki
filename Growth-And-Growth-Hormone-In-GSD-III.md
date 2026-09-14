@@ -9,7 +9,7 @@ evidence: C
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-11
+updated: 2026-09-14
 ---
 
 # Growth And Growth Hormone In GSD-III
@@ -18,15 +18,15 @@ Growth retardation in GSD-III has at least two distinct mechanisms documented in
 
 ## Mechanistic findings
 
-- **Inui, Okada & Yabuuchi 1979**: hypoinsulinemia in pediatric patients, proposed as an adaptive response to chronic hypoglycemia contributing to growth failure — in apparent tension with [Reproductive Endocrinology](Reproductive-Endocrinology-In-GSD-III)'s finding of hyperinsulinism in *adults*; this wiki does not resolve whether this reflects an age-dependent shift, since no paper studies the same patients across both ages.
-- **Dunger, Preece & Holder 1982**: in 3 patients (of 13 hepatic-GSD), growth velocity correlated positively with plasma somatomedin (IGF-1) and inversely with the glucose-insulin ratio, cortisol, and growth hormone — framing growth retardation as an adaptive response to impaired glucose homeostasis.
-- **Dunger, Preece & Leonard 1984**: in 13 patients (of 31 hepatic-GSD), most grew at **normal velocity** throughout childhood, with delayed puberty but **normal final height** — more optimistic than the general "short stature" framing elsewhere, distinguishing GSD-III's trajectory (normal rate, delayed catch-up) from [GSD-I](GSD-I)'s (slow growth, no catch-up).
+- **Inui, Okada & Yabuuchi 1979**: hypoinsulinemia (by oral glucose tolerance testing, intravenous arginine infusion, and decreased urinary C-peptide) in ten pediatric patients (types I and III), with **glucagon secretion normal** on arginine loading — the defect is specific to insulin, not general pancreatic islet dysfunction — proposed as an adaptive response to chronic hypoglycemia contributing to growth failure, with urinary C-peptide suggested as a practical low-burden marker for tracking it. In apparent tension with [Reproductive Endocrinology](Reproductive-Endocrinology-In-GSD-III)'s finding of hyperinsulinism in *adults*; this wiki does not resolve whether this reflects an age-dependent shift, since no paper studies the same patients across both ages.
+- **Dunger, Preece & Holder 1982**: in 13 hepatic-GSD patients, height velocity SD score correlated positively with plasma somatomedin (IGF-1) and inversely with the glucose-insulin ratio, cortisol, and growth hormone — but **not at all with glucagon**, ruling glucagon out as a growth-relevant marker in this cohort. Treatment raised plasma somatomedin and lowered growth hormone and cortisol — framing growth retardation as an adaptive response to impaired glucose homeostasis, with somatomedin as the proximate mediator rather than growth hormone or glucagon directly.
+- **Dunger, Preece & Leonard 1984**: in 13 patients (of 31 hepatic-GSD), GSD-III had the **lowest presenting height SD score of the four hepatic types studied** (−2.4, vs. −2.13 type I, −2.0 type Ib, −1.6 type IX), yet most grew at **normal velocity** throughout childhood, with delayed puberty but **normal final height** — more optimistic than the general "short stature" framing elsewhere, distinguishing GSD-III's trajectory (normal rate, delayed catch-up despite the worst starting point) from [GSD-I](GSD-I)'s (slow growth, no catch-up without intensive, often incomplete, treatment).
 - **Wu, Yang & Sun 2025**: comparing 24 GSD-I and 14 GSD-III/[VI](GSD-VI)/[IX](GSD-IX) children, hyperlactatemia was the only independent negative predictor of height SDS across the combined cohort — a metabolic, not purely hormonal, growth-impairment mechanism.
 
 ## Broader cohort data
 
 - **Tylki-Szymańska, Książyk & Lipiński 2020**: in a combined GSD-III/VI/IX adult cohort (16 patients) over 20 years, short stature was the single most frequent complication (5/16).
-- **De Araujo, De Tommaso & Costa 2026**: a 13-center Brazilian study (132 patients, 13 GSD-III) found short stature common across GSD-I/III/IX alike, but only GSD-IX showed significant improvement with follow-up — GSD-III's growth impairment did not measurably improve with treatment in this cohort.
+- **De Araujo, De Tommaso & Costa 2026**: a 13-center Brazilian study (132 patients, 13 GSD-III) found short stature common across GSD-I/III/IX alike at admission (median height z-scores −2.06, −1.89, and −1.96 for types I, III, and IX respectively; median BMI z-scores above +1 in all three), but only GSD-IX showed statistically significant improvement in height (p=0.007) and BMI (p=0.020) z-scores with follow-up — GSD-III's growth impairment did not measurably improve with treatment in this cohort, even as cholesterol, triglycerides, lactate, and aminotransferases significantly improved with follow-up in types I and IX.
 
 ## A growth-hormone treatment complication
 
