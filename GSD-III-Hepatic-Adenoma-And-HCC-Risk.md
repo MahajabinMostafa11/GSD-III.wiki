@@ -18,7 +18,7 @@ Liver-cancer risk in GSD-III is real, but comparatively modest, and became more 
 
 ## The core evolving picture
 
-- **[Trioche 1997](Trioche-1997-Hepatocellular-Adenomas-GSD-I-III)** (43 patients, most-cited paper in the pilot batch): 25% had hepatic adenomas; **no malignant transformation observed** during follow-up. Yearly ultrasound + alpha-fetoprotein surveillance still recommended.
+- **[Trioche 1997](Trioche-1997-Hepatocellular-Adenomas-GSD-I-III)** (43 patients, cited 221 times): 25% had hepatic adenomas; **no malignant transformation observed** during follow-up. Yearly ultrasound + alpha-fetoprotein surveillance still recommended.
 - **[Demo 2007](Demo-2007-GSDIII-Hepatocellular-Carcinoma)** (45-patient series, a decade later, partially overlapping authorship via Y.T. Chen): **2 of 45 patients with confirmed HCC**, cirrhosis present in every HCC case. Genuine risk, no reliable biomarker yet to monitor for it.
 - **[Weinstein 2008](Weinstein-2008-Liver-Transplantation-GSD)**: liver pathology is **"not the major source of morbidity"** in GSD-IIIa relative to GSD-I/IV — only 2 of 44 reviewed pediatric GSD liver-transplant cases were GSD-III at all.
 - **[Hubert 2016](Hubert-2016-GSDIII-Natural-History)** (175 patients): liver complications (cirrhosis, adenoma, and/or HCC combined) in **11%**, the largest-sample estimate, though not separating HCC alone.
@@ -27,7 +27,7 @@ Trioche and Demo — the same research lineage a decade apart — show HCC risk 
 
 ## Enzyme normalization does not mean the disease is resolving
 
-- **Wolf & Coleman 1992** (a distinct 1992 Wolf paper from the pilot-batch one): in 13 patients, serum liver enzymes declined around puberty alongside decreasing liver size, yet periportal fibrosis and micronodular cirrhosis were still histologically present in childhood.
+- **Wolf & Coleman 1992** (a distinct 1992 Wolf paper from [Wolf 1992's biochemical-subtype paper](Wolf-1992-GSDIII-Biochemical-Myopathy-Cardiomyopathy)): in 13 patients, serum liver enzymes declined around puberty alongside decreasing liver size, yet periportal fibrosis and micronodular cirrhosis were still histologically present in childhood.
 - **Smith, Mavis & Kishnani 2019**: in 26 pediatric patients, 6 of 7 biopsied at median age 1.25 years already had **severe liver fibrosis**, even as aminotransferases declined significantly with age (p<0.001) — declining liver enzymes, the classic reassuring sign clinicians rely on, coexist with real, sometimes severe, histological fibrosis.
 
 ## A cirrhosis-free HCC exception

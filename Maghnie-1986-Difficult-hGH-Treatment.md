@@ -26,7 +26,7 @@ Maghnie, Marzani, Maggiore, Larizza, Ciceri, "Difficult hGH treatment in a patie
 
 ## Where this intersects with the project
 
-This case is a cautionary data point for [Growth And Growth Hormone In GSD III](Growth-And-Growth-Hormone-In-GSD-III): it shows that when true GH deficiency coexists with GSD-III (rather than GSD-III's growth failure being purely metabolic-adaptive, as other papers in this batch suggest), standard hGH replacement can trigger a severe hyperlipidemic reaction, so GH deficiency workup and treatment in GSD-III patients needs particular caution around lipid monitoring.
+This case is a cautionary data point for [Growth And Growth Hormone In GSD III](Growth-And-Growth-Hormone-In-GSD-III): it shows that when true GH deficiency coexists with GSD-III (rather than GSD-III's growth failure being purely metabolic-adaptive, as other papers cited on that page suggest), standard hGH replacement can trigger a severe hyperlipidemic reaction, so GH deficiency workup and treatment in GSD-III patients needs particular caution around lipid monitoring.
 
 ## Link to the source
 

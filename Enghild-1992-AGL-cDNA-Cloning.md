@@ -32,7 +32,7 @@ Clones and sequences the full-length cDNA for human muscle glycogen debranching 
 
 ## Where this intersects with the project
 
-This is the earliest molecular-biology paper in the pilot batch and the direct predecessor to [Dawson 1996](Dawson-1996-AGL-Gene-Structure)'s full genomic characterization — together they anchor [AGL Gene Structure And Cloning](AGL-Gene-Structure-And-Cloning) ([*supports*](Edge-Types#supports)).
+This is the earliest AGL cDNA-cloning paper in this wiki and the direct predecessor to [Dawson 1996](Dawson-1996-AGL-Gene-Structure)'s full genomic characterization — together they anchor [AGL Gene Structure And Cloning](AGL-Gene-Structure-And-Cloning) ([*supports*](Edge-Types#supports)).
 
 ## Quote
 

@@ -15,7 +15,7 @@ updated: 2026-09-09
 
 # Cheng 2007 — AGL Ubiquitination Links Cori Disease and Lafora Disease
 
-Cheng, Saltiel, Worby, Gentry, Dixon, Zhang, "A role for AGL ubiquitination in the glycogen storage disorders of Lafora and Cori's disease" (*Genes & Development*, 2007, [doi:10.1101/gad.1553207](https://doi.org/10.1101/gad.1553207), PMID 17908927, 98 citations) is a molecular-mechanism paper, not a clinical one — the only paper in this pilot batch studying AGL protein regulation rather than the gene or a clinical cohort.
+Cheng, Saltiel, Worby, Gentry, Dixon, Zhang, "A role for AGL ubiquitination in the glycogen storage disorders of Lafora and Cori's disease" (*Genes & Development*, 2007, [doi:10.1101/gad.1553207](https://doi.org/10.1101/gad.1553207), PMID 17908927, 98 citations) is a molecular-mechanism paper, not a clinical one — the first in this wiki's corpus to connect AGL protein regulation (rather than gene structure or clinical presentation) to a second disease, Lafora disease, via the shared E3 ligase Malin.
 
 ## Contribution
 
@@ -30,7 +30,7 @@ The G1448R AGL variant cannot bind glycogen and is unstable, but that instabilit
 
 ## Where this intersects with the project
 
-This is the only protein-regulation-level paper in the pilot batch, distinct from the gene-structural-characterization work on [AGL Gene Structure And Cloning](AGL-Gene-Structure-And-Cloning) (that page covers gene/cDNA structure; this paper covers post-translational protein stability and turnover, in its "Protein turnover and autophagy" section) — related in subject but not folded into that page, since it evidences a different kind of claim (regulation, not structure). A later corpus paper, Cheng, Saltiel & Omichi 2009, studies this same G1448R variant again alongside three other missense mutations and connects it to [AGL Genotype-Phenotype Correlation](AGL-Genotype-Phenotype-Correlation).
+This paper anchors [AGL Protein Turnover And Autophagy](AGL-Protein-Turnover-And-Autophagy)'s post-translational-regulation thread, distinct from the gene-structural-characterization work on [AGL Gene Structure And Cloning](AGL-Gene-Structure-And-Cloning) (that page covers gene/cDNA structure; this one covers protein stability and turnover) — related in subject but not folded into that page, since it evidences a different kind of claim (regulation, not structure). Cheng, Saltiel & Omichi 2009 studies this same G1448R variant again alongside three other missense mutations and connects it to [AGL Genotype-Phenotype Correlation](AGL-Genotype-Phenotype-Correlation).
 
 ## Quote
 

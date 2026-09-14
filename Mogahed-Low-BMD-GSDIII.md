@@ -16,11 +16,11 @@ updated: 2026-09-09
 
 # Mogahed — Low Bone Mineral Density in Children with GSD-III
 
-Mogahed & El-Moslemany, "A high prevalence of low bone mineral density in children with glycogen storage disease type III" (journal listed in this corpus record as `… OF MEDICAL SCIENCE` — likely *Archives of Medical Science* per the record's own BibTeX payload, but not confirmed independently; no DOI, PubMed ID, or `publication_year` recorded for this entry). This record has weaker metadata than the rest of the pilot batch and is flagged as such rather than treated as fully confirmed.
+Mogahed & El-Moslemany, "A high prevalence of low bone mineral density in children with glycogen storage disease type III" (journal listed in this corpus record as `… OF MEDICAL SCIENCE` — likely *Archives of Medical Science* per the record's own BibTeX payload, but not confirmed independently; no DOI, PubMed ID, or `publication_year` recorded for this entry). This record has weaker metadata than most other source-summary pages in this wiki and is flagged as such rather than treated as fully confirmed.
 
 ## Contribution
 
-The only paper in this pilot batch addressing skeletal/bone-mineral-density complications of GSD-III, in a pediatric cohort (ages 5–18, mean 10.52 ± 3.1 years).
+One of five papers cited on [Bone Density In GSD-III](Bone-Density-In-GSD-III) — this is the only one of them studying a pediatric cohort (ages 5–18, mean 10.52 ± 3.1 years).
 
 ## Key findings (in this cohort; exact patient count not stated in the available abstract)
 

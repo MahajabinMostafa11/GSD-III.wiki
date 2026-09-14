@@ -16,11 +16,11 @@ updated: 2026-09-09
 
 # Hubert 2016 — GSD-III Natural History (ISGSDIII)
 
-Hubert, Smit, Weinstein, et al., "Glycogen storage disease type III: diagnosis, genotype, management, clinical course and outcome" (*Journal of Inherited Metabolic Disease*, 2016, [doi:10.1007/s10545-016-9932-2](https://doi.org/10.1007/s10545-016-9932-2), PMID 27106217, 150 citations) is the largest natural-history cohort in this pilot batch, and the single most cross-cutting paper in it.
+Hubert, Smit, Weinstein, et al., "Glycogen storage disease type III: diagnosis, genotype, management, clinical course and outcome" (*Journal of Inherited Metabolic Disease*, 2016, [doi:10.1007/s10545-016-9932-2](https://doi.org/10.1007/s10545-016-9932-2), PMID 27106217, 150 citations) is the largest natural-history cohort in this wiki, and one of its most cross-cutting papers.
 
 ## Contribution
 
-The International Study on Glycogen Storage Disease Type III (ISGSDIII) is a retrospective, international, multi-centre cohort of **175 patients from 147 families** (86% GSD-IIIa, 14% GSD-IIIb), with adult follow-up in 91 patients — by far the largest cohort in this pilot batch (compare Trioche 1997's 43 patients or Demo 2007's 45).
+The International Study on Glycogen Storage Disease Type III (ISGSDIII) is a retrospective, international, multi-centre cohort of **175 patients from 147 families** (86% GSD-IIIa, 14% GSD-IIIb), with adult follow-up in 91 patients — by far the largest GSD-III cohort in this wiki (compare Trioche 1997's 43 patients or Demo 2007's 45).
 
 ## Key findings (in this 175-patient / 147-family cohort)
 
@@ -33,7 +33,7 @@ The International Study on Glycogen Storage Disease Type III (ISGSDIII) is a ret
 
 ## Where this intersects with the project
 
-This is the corpus's reference natural-history paper for GSD-III as a whole — its 11%/58%/15%/34% complication rates are the largest-cohort anchor figures this pilot batch has for hepatic, cardiac, and muscular involvement. It directly informs three topic pages in this wiki: [AGL Genotype-Phenotype Correlation](AGL-Genotype-Phenotype-Correlation) ([*supports*](Edge-Types#supports)), [GSD-III Cardiomyopathy Prevalence And Progression](GSD-III-Cardiomyopathy-Prevalence-And-Progression) ([*supports*](Edge-Types#supports)), and [GSD-III Hepatic Adenoma And HCC Risk](GSD-III-Hepatic-Adenoma-And-HCC-Risk) ([*supports*](Edge-Types#supports)).
+This is the corpus's reference natural-history paper for GSD-III as a whole — its 11%/58%/15%/34% complication rates are this wiki's largest-cohort anchor figures for hepatic, cardiac, and muscular involvement. It directly informs three topic pages in this wiki: [AGL Genotype-Phenotype Correlation](AGL-Genotype-Phenotype-Correlation) ([*supports*](Edge-Types#supports)), [GSD-III Cardiomyopathy Prevalence And Progression](GSD-III-Cardiomyopathy-Prevalence-And-Progression) ([*supports*](Edge-Types#supports)), and [GSD-III Hepatic Adenoma And HCC Risk](GSD-III-Hepatic-Adenoma-And-HCC-Risk) ([*supports*](Edge-Types#supports)).
 
 ## Quote
 

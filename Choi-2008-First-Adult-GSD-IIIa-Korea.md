@@ -28,7 +28,7 @@ Choi, Kim, Eun, Choi, Lee, "An adult case of glycogen storage disease type IIIa"
 
 ## Where this intersects with the project
 
-This late-diagnosed adult case adds Korea to the region-by-region coverage tracked on [AGL Mutation Surveys By Region](AGL-Mutation-Surveys-By-Region), which already includes a larger Korean cohort study (Chang 2014, also in this batch); it also reinforces this corpus's recurring finding that adult-onset diagnosis of GSD-IIIa via cardiomyopathy presentation is not unique to any one population, having now been independently reported in Japan (Higaki 2007), Korea (this paper), and elsewhere.
+This late-diagnosed adult case adds Korea to the region-by-region coverage tracked on [AGL Mutation Surveys By Region](AGL-Mutation-Surveys-By-Region), which already includes a larger Korean cohort study (Chang 2014); it also reinforces this corpus's recurring finding that adult-onset diagnosis of GSD-IIIa via cardiomyopathy presentation is not unique to any one population, having now been independently reported in Japan (Higaki 2007), Korea (this paper), and elsewhere.
 
 ## Link to the source
 

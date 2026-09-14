@@ -127,7 +127,7 @@ Other diseases cited across this corpus for differential diagnosis, comorbidity,
 - [Cairo University](Research-Group-Cairo-University) — El-Karaksy, Mogahed, Kotb; Egyptian pediatric hepatology
 - [Tunis](Research-Group-Tunis) — Abdelhak, Azzouz, Ben Dridi, Ben Chehida; two distinct regional AGL founder mutations
 
-### Individual Papers (pilot batch)
+### Individual Papers (hand-selected)
 14 papers whose contribution didn't fit cleanly into one topic page, or which anchor multiple pages, have their own hand-written `source-summary` page:
 - [Enghild 1992](Enghild-1992-AGL-cDNA-Cloning) — the first cloning of human muscle AGL cDNA
 - [Dawson 1996](Dawson-1996-AGL-Gene-Structure) — the AGL gene's full genomic structure and two tissue-specific promoters
@@ -136,7 +136,7 @@ Other diseases cited across this corpus for differential diagnosis, comorbidity,
 - [Wolf 1992](Wolf-1992-GSDIII-Biochemical-Myopathy-Cardiomyopathy) — biochemical subtype predicts myopathy and cardiomyopathy risk
 - [Lerner 1997](Lerner-1997-AGL-4455delT-North-African-Jewish) — the founder AGL mutation (4,455delT) in North African Jewish GSD-IIIa patients
 - [Hubert 2016](Hubert-2016-GSDIII-Natural-History) — the largest natural-history cohort in this wiki (175 patients)
-- [Trioche 1997](Trioche-1997-Hepatocellular-Adenomas-GSD-I-III) — hepatocellular adenomas in a 43-patient GSD-I/III series, the most-cited paper in the pilot batch
+- [Trioche 1997](Trioche-1997-Hepatocellular-Adenomas-GSD-I-III) — hepatocellular adenomas in a 43-patient GSD-I/III series, cited 221 times
 - [Demo 2007](Demo-2007-GSDIII-Hepatocellular-Carcinoma) — a single-center case series asking whether HCC is a real long-term complication
 - [Weinstein 2008](Weinstein-2008-Liver-Transplantation-GSD) — when liver transplantation is (and isn't) warranted for GSD, including GSD-III specifically
 - [Sannier 2011](Sannier-2011-Ketogenic-Diet-GSDIII-Cardiomyopathy) — a single-patient case report of ketogenic/high-protein diet improving cardiomyopathy

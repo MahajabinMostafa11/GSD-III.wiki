@@ -16,7 +16,7 @@ updated: 2026-09-13
 
 # Wolf 1992 — Serum Transaminases Track Liver (Not Muscle) Debrancher Deficiency and Decline After Puberty
 
-Wolf, Coleman, Chen, Winter, "Glycogen debranching enzyme deficiency: long-term study of serum enzyme activities and clinical features" (*Journal of Inherited Metabolic Disease*, 1992, [doi:10.1007/BF01800225](https://doi.org/10.1007/BF01800225), PMID 1293383) is a 13-patient longitudinal study tracking serum liver enzyme activities against biochemical subtype, diet, and clinical course, to explain why GSD-III's markedly elevated childhood transaminases decline in adulthood. (This is a distinct 1992 Wolf paper from the pilot-batch [Wolf-1992-GSDIII-Biochemical-Myopathy-Cardiomyopathy](Wolf-1992-GSDIII-Biochemical-Myopathy-Cardiomyopathy).)
+Wolf, Coleman, Chen, Winter, "Glycogen debranching enzyme deficiency: long-term study of serum enzyme activities and clinical features" (*Journal of Inherited Metabolic Disease*, 1992, [doi:10.1007/BF01800225](https://doi.org/10.1007/BF01800225), PMID 1293383) is a 13-patient longitudinal study tracking serum liver enzyme activities against biochemical subtype, diet, and clinical course, to explain why GSD-III's markedly elevated childhood transaminases decline in adulthood. (This is a distinct 1992 Wolf paper from [Wolf 1992's biochemical-subtype paper](Wolf-1992-GSDIII-Biochemical-Myopathy-Cardiomyopathy).)
 
 ## Key findings
 

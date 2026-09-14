@@ -27,7 +27,7 @@ El-Khateeb, Shboul & Fathallah, "Genetic diagnosis of Jordanian patients with gl
 
 ## Where this intersects with the project
 
-[AGL Mutation Surveys By Region](AGL-Mutation-Surveys-By-Region) already cites this paper directly, describing it as finding "whole-exome sequencing of 20 Jordanian GSD patients found GSD-III accounted for 10% of cases." That page positions this cohort alongside [Alrusayni 2025](Alrusayni-2025-Saudi-Hepatic-GSD-Characterization)'s Saudi cohort and [Radwan 2025](Radwan-2025-Egyptian-Monogenic-Liver-Disease-Map)'s Egyptian cohort, together forming a recent cluster of Middle Eastern regional genetic-epidemiology studies. This paper's specific additional contribution is its documentation of prenatal and preimplantation genetic diagnosis outcomes — a family-planning application not detailed in the other regional cohort papers in this batch.
+[AGL Mutation Surveys By Region](AGL-Mutation-Surveys-By-Region) already cites this paper directly, describing it as finding "whole-exome sequencing of 20 Jordanian GSD patients found GSD-III accounted for 10% of cases." That page positions this cohort alongside [Alrusayni 2025](Alrusayni-2025-Saudi-Hepatic-GSD-Characterization)'s Saudi cohort and [Radwan 2025](Radwan-2025-Egyptian-Monogenic-Liver-Disease-Map)'s Egyptian cohort, together forming a recent cluster of Middle Eastern regional genetic-epidemiology studies. This paper's specific additional contribution is its documentation of prenatal and preimplantation genetic diagnosis outcomes — a family-planning application not detailed in the other regional cohort papers cited above.
 
 ## Link to the source
 

@@ -146,7 +146,7 @@ Entity pages for other diseases cited in this corpus for differential diagnosis,
 - [Cairo University](Research-Group-Cairo-University)
 - [Tunis](Research-Group-Tunis)
 
-## Individual Papers (pilot batch, `source-summary`)
+## Individual Papers (hand-selected, `source-summary`)
 - [Enghild 1992](Enghild-1992-AGL-cDNA-Cloning) — first cloning of human muscle AGL cDNA
 - [Dawson 1996](Dawson-1996-AGL-Gene-Structure) — AGL gene's 85 kb/35-exon structure and two tissue-specific promoters
 - [Bao 1996](Bao-1996-AGL-Exon3-Mutations-GSDIIIb) — exon 3 mutations distinguish GSD-IIIb from GSD-IIIa
@@ -209,7 +209,7 @@ Entity pages for other diseases cited in this corpus for differential diagnosis,
 - [Baussan 1991](Baussan-1991-Biochemical-Diagnosis-Hepatic-Glycogen-Storage-Diseases-Years) — Biochemical diagnosis of hepatic glycogen-storage diseases: 20 years' French experience
 - [Yang 1991](Yang-1991-Adult-Mild-But-Complete-Absence) — Type III glycogen storage disease: an adult case with mild disease but complete enzyme absence
 - [Ayub 1991](Ayub-1991-Diet-Therapy-Severe-Expression-Debrancher) — Diet therapy in severe clinical expression of debrancher deficiency
-- [Wolf 1992 (JIMD)](Wolf-1992-Debranching-Enzyme-Deficiency-Long-term-Serum) — Long-term study of serum enzyme activities — a distinct 1992 Wolf paper from the pilot-batch one
+- [Wolf 1992 (JIMD)](Wolf-1992-Debranching-Enzyme-Deficiency-Long-term-Serum) — Long-term study of serum enzyme activities — a distinct 1992 Wolf paper from [Wolf 1992's biochemical-subtype paper](Wolf-1992-GSDIII-Biochemical-Myopathy-Cardiomyopathy)
 - [Matthews 1993](Matthews-1993-Cardiomyopathy) — Cardiomyopathy of glycogen storage disease type III
 - [Mather 1994](Mather-1994-Hepatic-Ultrasound-Findings-Diseases) — Hepatic ultrasound findings in the glycogen storage diseases
 - [Baccetti 1994](Baccetti-1994-Dental-Craniofacial-Findings-Child-Affected) — First description of craniofacial and dental abnormalities in a GSD-III child
@@ -316,7 +316,7 @@ Entity pages for other diseases cited in this corpus for differential diagnosis,
 - [Chang 2014](Chang-2014-Korean-AGL-Mutation-Analysis) — Three recurrent mutations account for 56% of alleles in eight Korean GSD-III children
 - [Fyfe 2014](Fyfe-2014-Rapamycin-Canine-Correction) — Rapamycin reduces muscle glycogen and prevents liver fibrosis progression in the canine model
 - [Chen 2014](Chen-2014-Mouse-Model-GSD-III) — Founding Agl-knockout mouse model recapitulates human GSD-IIIa except for normal lipid levels
-- [Lee & Leonard 1995](Lee-1995-Hepatic-Glycogen-Storage-Diseases-Beyond-Childhood) — All females over age 5 with GSD I, III, VI, or IX have polycystic ovaries (a 1995 straggler confirmed this batch)
+- [Lee & Leonard 1995](Lee-1995-Hepatic-Glycogen-Storage-Diseases-Beyond-Childhood) — All females over age 5 with GSD I, III, VI, or IX have polycystic ovaries (a 1995 straggler confirmed as a genuine, non-duplicate source)
 
 ### Batch 4 (2015–2020, 50 pages)
 - [Angelini 2015](Angelini-2015-Metabolic-Myopathies-Spectrum-Review) — Review situates GSD-III (Cori disease) among the broader spectrum of metabolic myopathies

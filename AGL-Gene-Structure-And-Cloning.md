@@ -17,7 +17,7 @@ updated: 2026-09-14
 
 AGL is a single gene producing multiple tissue-targeted isoforms via two promoters — the structural basis for why some mutations spare muscle (GSD-IIIb) while others do not (GSD-IIIa).
 
-## The core finding (pilot batch)
+## The core finding
 
 - **[Enghild 1992](Enghild-1992-AGL-cDNA-Cloning)** cloned the human muscle AGL cDNA: a 4,545 bp coding region, a 172,614 Da predicted protein (matching the ~165,000 Da purified protein), and 88% sequence identity to porcine debrancher.
 - **[Dawson 1996](Dawson-1996-AGL-Gene-Structure)** then characterized the full genomic gene: 85 kb, 35 exons, 7.0 kb mRNA, with **6 isoforms** and **2 distinct promoters** — one active in liver, muscle, and ovary cell lines (the widely-expressed isoform 1), one active only in muscle (the muscle-specific isoforms).

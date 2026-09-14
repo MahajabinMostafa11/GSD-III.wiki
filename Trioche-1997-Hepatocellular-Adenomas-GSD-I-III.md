@@ -1,7 +1,7 @@
 ---
 type: source-summary
 title: "Trioche 1997 — Hepatocellular Adenomas in GSD-I and GSD-III"
-description: "Hepatocellular adenomas in a 43-patient GSD-I/III series, the most-cited paper in the pilot batch."
+description: "Hepatocellular adenomas in a 43-patient GSD-I/III series, cited 221 times."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1097/00005176-199703000-00008"
 ingestion_depth: abstract
@@ -16,7 +16,7 @@ updated: 2026-09-09
 
 # Trioche 1997 — Hepatocellular Adenomas in GSD-I and GSD-III
 
-Trioche, Odièvre, Duvaltier, Labrune, et al., "Hepatocellular adenomas in glycogen storage disease type I and III: a series of 43 patients and review of the literature" (*Journal of Pediatric Gastroenterology and Nutrition*, 1997, [doi:10.1097/00005176-199703000-00008](https://doi.org/10.1097/00005176-199703000-00008), PMID 9138172, 221 citations — the most-cited paper in this pilot batch) is a joint GSD-I/GSD-III series, not GSD-III-only.
+Trioche, Odièvre, Duvaltier, Labrune, et al., "Hepatocellular adenomas in glycogen storage disease type I and III: a series of 43 patients and review of the literature" (*Journal of Pediatric Gastroenterology and Nutrition*, 1997, [doi:10.1097/00005176-199703000-00008](https://doi.org/10.1097/00005176-199703000-00008), PMID 9138172, 221 citations) is a joint GSD-I/GSD-III series, not GSD-III-only.
 
 ## Contribution
 

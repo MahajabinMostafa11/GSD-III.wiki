@@ -30,7 +30,7 @@ A case series across three referral centers asking whether a specific GSD-III bi
 
 ## Where this intersects with the project
 
-This is the earliest, and most direct, evidence in this pilot batch for the claim that biochemical/tissue subtype — not just clinical presentation — predicts cardiac and muscular morbidity in GSD-III, feeding [GSD-III Cardiomyopathy Prevalence And Progression](GSD-III-Cardiomyopathy-Prevalence-And-Progression) ([*supports*](Edge-Types#supports)) directly. It also predates and complements [Bao 1996](Bao-1996-AGL-Exon3-Mutations-GSDIIIb)'s molecular explanation for the IIIa/IIIb tissue-specificity split, so it also supports [AGL Genotype-Phenotype Correlation](AGL-Genotype-Phenotype-Correlation) as the clinical-correlation half of that story.
+This is among the earliest, and most direct, evidence in this wiki for the claim that biochemical/tissue subtype — not just clinical presentation — predicts cardiac and muscular morbidity in GSD-III, feeding [GSD-III Cardiomyopathy Prevalence And Progression](GSD-III-Cardiomyopathy-Prevalence-And-Progression) ([*supports*](Edge-Types#supports)) directly. It also predates and complements [Bao 1996](Bao-1996-AGL-Exon3-Mutations-GSDIIIb)'s molecular explanation for the IIIa/IIIb tissue-specificity split, so it also supports [AGL Genotype-Phenotype Correlation](AGL-Genotype-Phenotype-Correlation) as the clinical-correlation half of that story.
 
 ## Quote
 

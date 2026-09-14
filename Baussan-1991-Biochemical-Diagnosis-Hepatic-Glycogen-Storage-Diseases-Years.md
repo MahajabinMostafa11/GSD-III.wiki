@@ -26,7 +26,7 @@ Baussan, Moatti, Mathieu, Lemonnier, Maire, "Biochemical diagnosis of hepatic gl
 
 ## Where this intersects with the project
 
-As the largest single-country diagnostic cohort in this batch (242 patients, 84 GSD-III), this paper gives [GSD III Functional And Enzymatic Testing](GSD-III-Functional-And-Enzymatic-Testing) real-world confirmation, at scale, that debrancher enzyme activity can be reliably assayed in erythrocytes, leukocytes, and fibroblasts — not just liver tissue — tracking the field's shift away from invasive biopsy toward peripheral-blood-based diagnosis.
+As one of the largest single-country diagnostic cohorts in this wiki (242 patients, 84 GSD-III), this paper gives [GSD III Functional And Enzymatic Testing](GSD-III-Functional-And-Enzymatic-Testing) real-world confirmation, at scale, that debrancher enzyme activity can be reliably assayed in erythrocytes, leukocytes, and fibroblasts — not just liver tissue — tracking the field's shift away from invasive biopsy toward peripheral-blood-based diagnosis.
 
 ## Link to the source
 
