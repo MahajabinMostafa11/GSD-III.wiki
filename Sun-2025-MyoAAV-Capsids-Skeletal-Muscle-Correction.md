@@ -38,7 +38,7 @@ This is a genuinely distinct paper from the group's contemporaneous "Sun, Choi &
 DOI: [10.1016/j.omtm.2025.101567](https://doi.org/10.1016/j.omtm.2025.101567) · PMID: 40932992.
 
 ## See also
-
+- [Lim 2022 — A Liver-Specific/Ubiquitous Dual Promoter Suppresses Pullulanase-Induced Cytotoxic T Cell Response in Adult GSD IIIa Mice](Lim-2022-Dual-Promoter-Suppresses-Cytotoxic-T-Cell-Response)
 - [Gene Therapy For GSD-III](Gene-Therapy-For-GSD-III)
 - [Monteillet 2019 — Gene Therapy Challenges GSD I/III](Monteillet-2019-Gene-Therapy-Challenges-GSD-I-III)
 - [Puzzo 2018 — Liver/Muscle Targeted Gene Transfer](Puzzo-2018-Liver-Muscle-Targeted-Gene-Transfer)

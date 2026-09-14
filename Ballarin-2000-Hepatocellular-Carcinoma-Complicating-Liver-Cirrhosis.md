@@ -34,7 +34,7 @@ This paper is a significant data point pushing back against complacency about GS
 DOI: [10.1097/00004836-200007000-00020](https://doi.org/10.1097/00004836-200007000-00020) · PMID: [10914784](https://pubmed.ncbi.nlm.nih.gov/10914784/).
 
 ## See also
-
+- [Chihara 1998 — Fatal Variceal Hemorrhage From Cirrhosis in a 45-Year-Old GSD-IIIa Patient](Chihara-1998-Fatal-Liver-Cirrhosis-Esophageal-Variceal)
 - [Cirrhosis And Portal Hypertension In GSD III](Cirrhosis-And-Portal-Hypertension-In-GSD-III)
 - [Publications GSD Corpus](Publications-GSD-Corpus)
 - [GSD-III](GSD-III)

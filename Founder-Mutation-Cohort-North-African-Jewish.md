@@ -23,6 +23,6 @@ The North African Jewish population, largely resident in Israel, hosts a GSD-III
 This population is the primary subject of the [Ben-Gurion University / Soroka Medical Center](Research-Group-Ben-Gurion-Soroka) research group (Moses, Hershkovitz, Bashan), which has published on this cohort from 1983 through 2014.
 
 ## See also
-
+- [Zeharia 2014 — Israeli GSD-III Cohort Corroborates North African Jewish Founder Population, Two Decades After Lerner](Zeharia-2014-Israeli-GSD-III-Cohort)
 - [Mutation 4455delT](Mutation-4455delT)
 - [Research Group: Ben-Gurion University / Soroka](Research-Group-Ben-Gurion-Soroka)

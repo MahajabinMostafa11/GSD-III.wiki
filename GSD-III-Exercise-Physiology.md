@@ -7,6 +7,7 @@ concept: "[[GSD-III]]"
 supports: ["[[High-Protein-And-Ketogenic-Diets-For-GSD-III]]"]
 tags: [exercise-physiology, outcome-measures]
 evidence: C
+hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
 updated: 2026-09-11

@@ -7,6 +7,7 @@ concept: "[[GSD-III]]"
 supports: ["[[GSD-III-Cardiomyopathy-Prevalence-And-Progression]]"]
 tags: [treatment/dietary, ketogenic, high-protein]
 evidence: C
+hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
 updated: 2026-09-11

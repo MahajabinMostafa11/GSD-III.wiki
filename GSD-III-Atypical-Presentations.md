@@ -6,6 +6,7 @@ up: "[[GSD-III]]"
 concept: "[[GSD-III]]"
 tags: [atypical-presentation, myopathy]
 evidence: D
+hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
 updated: 2026-09-11

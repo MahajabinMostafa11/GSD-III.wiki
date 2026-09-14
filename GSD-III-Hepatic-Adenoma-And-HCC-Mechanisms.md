@@ -6,6 +6,7 @@ up: "[[GSD-III-Hepatic-Adenoma-And-HCC-Risk]]"
 concept: "[[GSD-III]]"
 tags: [hepatic, hepatocellular-carcinoma, mechanism]
 evidence: D
+hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
 updated: 2026-09-11

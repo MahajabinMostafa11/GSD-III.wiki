@@ -35,7 +35,7 @@ This is the detailed disease-natural-history paper for the canine model tracked 
 DOI: [10.1242/dmm.009712](https://doi.org/10.1242/dmm.009712) · PMID: 22736456.
 
 ## See also
-
+- [Sun 2016 — Long-Term Canine GSD-IIIa Natural History Shows Enzyme Normalization Without Disease Resolution, and Glc4 as a Less-Invasive Biomarker](Sun-2016-Canine-Natural-Progression-Glc4)
 - [Canine Models Of GSD III](Canine-Models-Of-GSD-III)
 - [Publications GSD Corpus](Publications-GSD-Corpus)
 - [GSD-III](GSD-III)

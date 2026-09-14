@@ -41,7 +41,7 @@ This paper is the concrete, citable precedent behind the caution already documen
 DOI: [10.1111/cge.12280](https://doi.org/10.1111/cge.12280) · PMID: 24102521.
 
 ## See also
-
+- [Keyhanian 2024 — GSD-III Considered and Initially Treated for Before Genetic Testing Confirmed GSD-IX](Keyhanian-2024-GSD-IX-Misdiagnosed-As-Hepatic-GSD)
 - [GSD-III Differential Diagnosis Pitfalls](GSD-III-Differential-Diagnosis-Pitfalls)
 - [Publications GSD Corpus](Publications-GSD-Corpus)
 - [GSD-IX](GSD-IX)

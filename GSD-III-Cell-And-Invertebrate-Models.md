@@ -5,6 +5,7 @@ description: "Rat, human stem-cell, and C. elegans models of GSD-III -- includin
 up: "[[GSD-III]]"
 concept: "[[GSD-III]]"
 tags: [animal-model, cell-model, invertebrate-model]
+hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
 updated: 2026-09-11

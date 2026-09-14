@@ -9,6 +9,7 @@ concept: "[[GSD-III]]"
 supports: "[[Reproductive-Endocrinology-In-GSD-III]]"
 tags: [PCOS, hyperinsulinism, endocrine, GSD-I]
 evidence: C
+hub: true
 lifecycle: stable
 sources: ["https://doi.org/10.1111/j.1365-2265.1995.tb02686.x"]
 updated: 2026-09-09

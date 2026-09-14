@@ -34,7 +34,7 @@ This is the first paper to document the elevated GSD-III incidence in the Faroe 
 DOI: [10.1159/000152716](https://doi.org/10.1159/000152716) · PMID: [1056894](https://pubmed.ncbi.nlm.nih.gov/1056894/).
 
 ## See also
-
+- [Simonsen 2001 — R408X Founder Mutation Confirms the Faroe Islands Has the World's Highest GSD-IIIa Prevalence](Simonsen-2001-Molecular-Genetic-Basis-Prevalence-Faroe)
 - [Founder Mutation Cohort Faroe Islands](Founder-Mutation-Cohort-Faroe-Islands)
 - [Publications GSD Corpus](Publications-GSD-Corpus)
 - [GSD-III](GSD-III)

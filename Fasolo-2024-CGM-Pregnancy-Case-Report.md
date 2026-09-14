@@ -34,7 +34,7 @@ Both [Continuous Glucose Monitoring In GSD-III](Continuous-Glucose-Monitoring-In
 DOI: [10.1016/j.clnesp.2024.11.010](https://doi.org/10.1016/j.clnesp.2024.11.010) · PMID: 39551345.
 
 ## See also
-
+- [Venema 2024 — Continuous Glucose Monitoring Reveals Persistent Glycemic Abnormality Despite Diet Therapy](Venema-2024-CGM-Metrics-Liver-GSD-Ketotic-Hypoglycemia)
 - [Continuous Glucose Monitoring In GSD-III](Continuous-Glucose-Monitoring-In-GSD-III)
 - [Pregnancy And Delivery Management In GSD-III](Pregnancy-And-Delivery-Management-In-GSD-III)
 - [Publications GSD Corpus](Publications-GSD-Corpus)

@@ -35,7 +35,7 @@ Kasapkara, Tumer, Oguz, Inci, Aktas, Olgac, Biberoglu, Okur & Ezgu, "Beneficial 
 DOI: [10.1159/000509335](https://doi.org/10.1159/000509335) · PMID: 32712609.
 
 ## See also
-
+- [Hartmann 2014 — Modified Atkins Diet Improves Myopathy and Cardiomyopathy in GSD-IIIa](Hartmann-2014-Modified-Atkins-Diet-Myopathy)
 - [High Protein And Ketogenic Diets For GSD III](High-Protein-And-Ketogenic-Diets-For-GSD-III)
 - [Publications GSD Corpus](Publications-GSD-Corpus)
 - [GSD-III](GSD-III)

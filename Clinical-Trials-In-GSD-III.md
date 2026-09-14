@@ -5,6 +5,7 @@ description: "This corpus's two identified randomized controlled trials for GSD-
 up: "[[GSD-III]]"
 concept: "[[GSD-III]]"
 tags: [treatment/dietary, clinical-trial]
+hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
 updated: 2026-09-11

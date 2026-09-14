@@ -7,6 +7,7 @@ concept: "[[GSD-III]]"
 supports: ["[[Cornstarch-Therapy-For-GSD-III]]"]
 tags: [treatment/dietary, cgm, monitoring]
 evidence: C
+hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
 updated: 2026-09-11

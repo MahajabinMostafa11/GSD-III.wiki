@@ -45,7 +45,7 @@ No dedicated Chinese cohort page exists: unlike the populations above, the Chine
 This page and its children answer "who studied this and in what population." The mutation entity pages (e.g. [Mutation W1327X](Mutation-W1327X)) answer "what is it, molecularly." The concept pages (e.g. [AGL Genotype-Phenotype Correlation](AGL-Genotype-Phenotype-Correlation)) answer "what did they find." A given paper is typically cited from more than one of these, each for the angle relevant to that page.
 
 ## See also
-
+- [Kotb 2004 — First Report of Subclinical Polyneuropathy Detectable by EMG in Liver Glycogenoses](Kotb-2004-Liver-Glycogenoses-Are-They-Possible)
 - [AGL Mutation Surveys By Region](AGL-Mutation-Surveys-By-Region)
 - [AGL Recurrent Mutations](AGL-Recurrent-Mutations)
 - [Publications GSD Corpus](Publications-GSD-Corpus)

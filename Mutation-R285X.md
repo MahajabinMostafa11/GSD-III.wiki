@@ -21,7 +21,7 @@ updated: 2026-09-11
 Alongside the intron-32 splice variant and R408X, R285X is one of several specific alleles in this corpus documented recurring independently across two or more unrelated populations, supporting recurrence — not single-founder spread — as the norm for this gene's more common alleles (see [AGL Recurrent Mutations](AGL-Recurrent-Mutations)).
 
 ## See also
-
+- [Higaki 2007 — Novel AGL Nonsense Mutation R285X Causes Hypertrophic-Cardiomyopathy-Like Presentation in a Japanese GSD-IIIa Patient](Higaki-2007-R285X-Cardiomyopathy-Japanese-Patient)
 - [c.2681+1G>A — Most Frequent Italian AGL Mutation](Mutation-c2681plus1GA)
 - [AGL Recurrent Mutations](AGL-Recurrent-Mutations)
 - [Mutation IVS32 Splice Variant](Mutation-IVS32-Splice-Variant)

@@ -5,6 +5,7 @@ description: "Seven-plus documented liver transplants for GSD-III complications,
 up: "[[GSD-III-Hepatic-Adenoma-And-HCC-Risk]]"
 concept: "[[GSD-III]]"
 tags: [liver-transplantation, hepatic]
+hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
 updated: 2026-09-11

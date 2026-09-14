@@ -38,7 +38,7 @@ This is the corpus's first atomic-resolution structural view of the debranching 
 DOI: [10.1038/ncomms11229](https://doi.org/10.1038/ncomms11229) · PMID: 27088557.
 
 ## See also
-
+- [Chen 2025 — Cryo-EM Structure of Human Glycogen Debranching Enzyme Reveals a Taxonomy of Mutation Mechanisms](Chen-2025-Human-GDE-Cryo-EM-Structure)
 - [AGL Protein Structure And Catalytic Mechanism](AGL-Protein-Structure-And-Catalytic-Mechanism)
 - [Publications GSD Corpus](Publications-GSD-Corpus)
 - [GSD-III](GSD-III)

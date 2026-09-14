@@ -39,7 +39,7 @@ This is a genotype-phenotype and population-genetics data point for [AGL Genotyp
 PMID: [9412782](https://pubmed.ncbi.nlm.nih.gov/9412782/). No DOI is recorded for this record in the corpus.
 
 ## See also
-
+- [Zeharia 2014 — Israeli GSD-III Cohort Corroborates North African Jewish Founder Population, Two Decades After Lerner](Zeharia-2014-Israeli-GSD-III-Cohort)
 - [Founder Mutation Cohort: North African Jewish](Founder-Mutation-Cohort-North-African-Jewish)
 - [4455delT — North African Jewish Founder AGL Mutation](Mutation-4455delT)
 - [c.4456delT — Inuit (Nunavik) Founder AGL Mutation](Mutation-c4456delT)

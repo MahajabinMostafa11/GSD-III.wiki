@@ -34,7 +34,7 @@ updated: 2026-09-13
 DOI: [10.1186/s13023-025-03783-4](https://doi.org/10.1186/s13023-025-03783-4) · PMID: 40760487.
 
 ## See also
-
+- [Fischinger Moura De Souza 2023 — Cytokine Profiling Suggests Immunoregulatory Imbalance in Hepatic GSD](Fischinger-2023-Cytokine-Profiling-Hepatic-GSD)
 - [Diabetes And Pancreatic Findings In GSD-III](Diabetes-And-Pancreatic-Findings-In-GSD-III)
 - [Publications GSD Corpus](Publications-GSD-Corpus)
 - [GSD-III](GSD-III)

@@ -21,5 +21,5 @@ Glycogen storage disease V (McArdle disease, myophosphorylase deficiency) is a m
 - [Gene Therapy For GSD-III](Gene-Therapy-For-GSD-III): Sun 2019's field-status review groups GSD-III with GSD-IV and GSD-V as having reached only "proof-of-concept" gene-therapy studies.
 
 ## See also
-
+- [Sun 2019 — Gene Therapy Review Places GSD-III Among GSD Subtypes Reaching Only Proof-of-Concept Stage](Sun-2019-Gene-Therapy-GSD-Review)
 - [GSD-III](GSD-III)

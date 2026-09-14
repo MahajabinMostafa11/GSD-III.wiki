@@ -40,7 +40,7 @@ The paper's central argument is mechanistic: it proposes that the metabolic dist
 DOI: [10.1016/j.bone.2016.02.012](https://doi.org/10.1016/j.bone.2016.02.012) · PMID: 26924264.
 
 ## See also
-
+- [Alibrahimi 2025 — Avascular Necrosis of the Hip as an Uncommon GSD-III Complication](Alibrahimi-2025-Avascular-Necrosis-Case-Report)
 - [Bone Density In GSD III](Bone-Density-In-GSD-III)
 - [Publications GSD Corpus](Publications-GSD-Corpus)
 - [GSD-III](GSD-III)

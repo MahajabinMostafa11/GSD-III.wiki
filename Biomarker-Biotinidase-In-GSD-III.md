@@ -6,6 +6,7 @@ up: "[[GSD-III]]"
 concept: "[[GSD-III]]"
 tags: [diagnosis, biomarker, biotinidase]
 evidence: C
+hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
 updated: 2026-09-11

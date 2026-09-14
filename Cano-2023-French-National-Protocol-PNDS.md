@@ -9,6 +9,7 @@ concept: "[[GSD-III]]"
 supports: ["[[GSD-III-Dietary-Guidelines-And-Consensus]]", "[[High-Protein-And-Ketogenic-Diets-For-GSD-III]]"]
 tags: [evidence/guideline, intervention/dietary]
 evidence: B
+hub: true
 lifecycle: active
 sources: ["https://doi.org/10.1186/s40001-023-01212-5"]
 updated: 2026-09-13

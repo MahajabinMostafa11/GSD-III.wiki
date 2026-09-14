@@ -6,6 +6,7 @@ up: "[[AGL-Genotype-Phenotype-Correlation]]"
 concept: "[[GSD-III]]"
 tags: [AGL, dual-diagnosis, comorbidity]
 evidence: D
+hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
 updated: 2026-09-11

@@ -5,6 +5,7 @@ description: "The Faroese GSD-IIIa founder population, carrying the R408X mutati
 up: "[[Research-Groups-And-Cohorts]]"
 concept: "[[GSD-III]]"
 tags: [population-genetics, founder-mutation, batch/2026-09-11-kg-rebuild]
+hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
 updated: 2026-09-11

@@ -9,6 +9,7 @@ concept: "[[GSD-III]]"
 supports: ["[[Biomarker-Biotinidase-In-GSD-III]]", "[[Clinical-Trials-In-GSD-III]]", "[[High-Protein-And-Ketogenic-Diets-For-GSD-III]]", "[[Rigoldi-2020-Dietary-Lipids-Systematic-Study]]"]
 tags: [intervention/dietary, system/musculoskeletal, system/cardiac, evidence/observational, population/pediatric]
 evidence: B
+hub: true
 lifecycle: active
 sources: ["https://doi.org/10.1002/jimd.12741"]
 updated: 2026-09-13

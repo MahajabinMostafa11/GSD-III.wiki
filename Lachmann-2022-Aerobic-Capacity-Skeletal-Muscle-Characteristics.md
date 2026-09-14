@@ -34,7 +34,7 @@ Lachmann, Hennis, Meijer, Bordoli, Rayat, Murphy, Ramachandran & Tomlinson, "Aer
 DOI: [10.1186/s13023-022-02184-1](https://doi.org/10.1186/s13023-022-02184-1) · PMID: 35101075.
 
 ## See also
-
+- [Barranco-Gil 2026 — First Exercise-Therapy Trial Shows Multisystem Benefit in GSD-IIIa](Barranco-Gil-2026-Exercise-Intervention-Feasibility)
 - [GSD-III Exercise Physiology](GSD-III-Exercise-Physiology)
 - [Publications GSD Corpus](Publications-GSD-Corpus)
 - [GSD-III](GSD-III)

@@ -6,6 +6,7 @@ up: "[[GSD-III]]"
 tags: [comparator-disease]
 ontology_id: MONDO:0009290
 ontology_label: "glycogen storage disease II"
+hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
 updated: 2026-09-11

@@ -38,7 +38,7 @@ The authors propose a specific mechanism for this counterintuitive finding: rest
 DOI: [10.1016/j.transproceed.2024.02.020](https://doi.org/10.1016/j.transproceed.2024.02.020) · PMID: 38834415.
 
 ## See also
-
+- [Bigot 2025 — Three-Patient Adult Case Series of Liver Transplantation in GSD-III](Bigot-2025-Liver-Transplantation-Case-Series)
 - [Liver Transplantation In GSD-III](Liver-Transplantation-In-GSD-III)
 - [GSD-III Perioperative Management](GSD-III-Perioperative-Management)
 - [Publications GSD Corpus](Publications-GSD-Corpus)

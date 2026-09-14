@@ -34,7 +34,7 @@ Abdusamad, Abu Ismail, Malibari, Al Balwi & Basit, "A founder splice site mutati
 DOI: [10.5144/0256-4947.2014.390](https://doi.org/10.5144/0256-4947.2014.390) · PMID: 25827695.
 
 ## See also
-
+- [Alrusayni 2025 — Clinical and Molecular Characterization of Hepatic Glycogen Storage Disease in Saudi Arabia](Alrusayni-2025-Saudi-Hepatic-GSD-Characterization)
 - [Mutation IVS32 Splice Variant](Mutation-IVS32-Splice-Variant)
 - [AGL Recurrent Mutations](AGL-Recurrent-Mutations)
 - [Publications GSD Corpus](Publications-GSD-Corpus)

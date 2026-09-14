@@ -6,6 +6,7 @@ up: "[[GSD-III]]"
 concept: "[[GSD-III]]"
 tags: [neuropathy, contested]
 evidence: D
+hub: true
 lifecycle: contested
 sources: ["raw sources/publications_gsd.json"]
 updated: 2026-09-11

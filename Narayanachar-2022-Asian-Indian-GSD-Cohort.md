@@ -34,7 +34,7 @@ Narayanachar, Srikanth, Shetty, Kumar, Anikar, Bhat & Narayan, "Molecular and cl
 DOI: [10.1371/journal.pone.0270373](https://doi.org/10.1371/journal.pone.0270373) · PMID: 35834487.
 
 ## See also
-
+- [Vangala 2026 — Novel Indian Frameshift Mutation in a Child With Classic 'Beaver's Tail' Hepatomegaly](Vangala-2026-Beaver-Tail-Hepatomegaly-Case-Report)
 - [AGL Mutation Surveys By Region](AGL-Mutation-Surveys-By-Region)
 - [Publications GSD Corpus](Publications-GSD-Corpus)
 - [GSD-III](GSD-III)

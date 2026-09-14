@@ -20,5 +20,5 @@ Usher syndrome type 2A is a hereditary condition causing combined hearing loss a
 - [Uniparental Isodisomy In GSD-III](Uniparental-Isodisomy-In-GSD-III): Sun, Wang & Wang 2021 report a case where a single paternal UPD1 event simultaneously produced homozygous pathogenic variants in two different genes on chromosome 1 (AGL and USH2A), causing both GSD-III and Usher syndrome type 2A in the same patient.
 
 ## See also
-
+- [Sun 2021 — Paternal Uniparental Isodisomy Causes Concurrent GSD-III and Usher Syndrome Type 2A](Sun-2021-Usher-Syndrome-Uniparental-Isodisomy)
 - [GSD-III](GSD-III)

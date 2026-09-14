@@ -35,7 +35,7 @@ This paper is one of the two directly conflicting positions tracked on [GSD-III 
 DOI: [10.1097/GIM.0b013e3181cd735b](https://doi.org/10.1097/GIM.0b013e3181cd735b) · PMID: 20071996.
 
 ## See also
-
+- [Fournier 2016 — No Peripheral Nerve Involvement Found in 16 Adult GSD-IIIa Patients](Fournier-2016-Peripheral-Neuropathy-Absent)
 - [GSD III Neuropathy Dispute](GSD-III-Neuropathy-Dispute)
 - [Publications GSD Corpus](Publications-GSD-Corpus)
 - [GSD-III](GSD-III)

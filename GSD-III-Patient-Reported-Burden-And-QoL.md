@@ -21,7 +21,7 @@ Direct patient-reported evidence that muscle/cardiac morbidity is not just a bio
 - **Cimms et al. 2024**: a mixed-methods burden-of-disease study (29 adults, 46 caregivers) found adults most often identify **muscle weakness** as their top interfering symptom and top treatment-goal priority, while caregivers focus on **hypoglycemia** — a direct disconnect between what patients themselves prioritize and what caregivers may be most vigilant about, broadly consistent with Sobhy 2021's finding above.
 
 ## See also
-
+- [Cimms 2024 — Mixed-Methods Study Finds Muscle Weakness and Hypoglycemia Are Top Patient and Caregiver Concerns](Cimms-2024-Mixed-Methods-Burden-Of-Disease)
 - [GSD-III Cardiomyopathy Prevalence And Progression](GSD-III-Cardiomyopathy-Prevalence-And-Progression)
 - [GSD-III Exercise Physiology](GSD-III-Exercise-Physiology)
 - [GSD-III](GSD-III)

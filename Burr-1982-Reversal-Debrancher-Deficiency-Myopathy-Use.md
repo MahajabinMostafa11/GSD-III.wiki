@@ -33,7 +33,7 @@ This is one of the earliest reports establishing the rationale for protein-based
 DOI: [10.1002/ana.410110417](https://doi.org/10.1002/ana.410110417) · PMID: [7049057](https://pubmed.ncbi.nlm.nih.gov/7049057/).
 
 ## See also
-
+- [Slonim 1984 — Seven-Patient Series Confirms High-Protein Nocturnal Therapy Reverses Myopathy and Growth Failure](Slonim-1984-Myopathy-Growth-Failure-Debrancher-Enzyme)
 - [High Protein And Ketogenic Diets For GSD III](High-Protein-And-Ketogenic-Diets-For-GSD-III)
 - [Publications GSD Corpus](Publications-GSD-Corpus)
 - [GSD-III](GSD-III)

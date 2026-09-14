@@ -37,7 +37,7 @@ The paper's core innovation is packaging-driven: the human GDE cDNA is too large
 DOI: [10.1016/j.omtm.2020.05.034](https://doi.org/10.1016/j.omtm.2020.05.034) · PMID: 32637453.
 
 ## See also
-
+- [Lim 2022 — A Liver-Specific/Ubiquitous Dual Promoter Suppresses Pullulanase-Induced Cytotoxic T Cell Response in Adult GSD IIIa Mice](Lim-2022-Dual-Promoter-Suppresses-Cytotoxic-T-Cell-Response)
 - [Gene Therapy For GSD III](Gene-Therapy-For-GSD-III)
 - [Publications GSD Corpus](Publications-GSD-Corpus)
 - [GSD-III](GSD-III)

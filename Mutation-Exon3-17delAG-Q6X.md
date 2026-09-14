@@ -5,6 +5,7 @@ description: "Two exon-3 AGL mutations (17delAG frameshift, Q6X nonsense) specif
 up: "[[AGL-Genotype-Phenotype-Correlation]]"
 concept: "[[GSD-III]]"
 tags: [AGL, mutation, genotype-phenotype, batch/2026-09-11-kg-rebuild]
+hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
 updated: 2026-09-11

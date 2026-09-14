@@ -25,7 +25,7 @@ Near-universal polycystic ovarian appearance with hyperinsulinism is the best-co
 **Guduk Sirvan, Tekin & Işler 2026**: a 28-year-old man with genetically confirmed GSD-III developed **hypogonadotropic hypogonadism and infertility** — low testosterone/LH/FSH, bilateral testicular atrophy, azoospermia, pituitary stalk hypoplasia on MRI, improving on testosterone replacement. A distinct reproductive-endocrine complication in a **male** patient — this corpus does not have enough male reproductive-endocrine cases to say whether this is a recurring pattern or an isolated one.
 
 ## See also
-
+- [Lee & Leonard 1995 — All Females Over Age 5 With GSD I, III, VI, or IX Have Morphologically Polycystic Ovaries](Lee-1995-Hepatic-Glycogen-Storage-Diseases-Beyond-Childhood)
 - [Diabetes And Pancreatic Findings In GSD-III](Diabetes-And-Pancreatic-Findings-In-GSD-III)
 - [Growth And Growth Hormone In GSD-III](Growth-And-Growth-Hormone-In-GSD-III)
 - [Pregnancy And Delivery Management In GSD-III](Pregnancy-And-Delivery-Management-In-GSD-III)

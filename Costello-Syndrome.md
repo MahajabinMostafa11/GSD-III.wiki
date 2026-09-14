@@ -20,5 +20,5 @@ Costello syndrome is a RASopathy caused by germline HRAS mutations, mechanistica
 - [Dual-Diagnosis Cases In GSD-III](Dual-Diagnosis-Cases-In-GSD-III): Oguro, Kurokawa & Kaji 2002 report Costello syndrome co-occurring with GSD-III; the record's truncated abstract does not detail whether the two conditions are mechanistically related or coincidental.
 
 ## See also
-
+- [Oguro 2002 — A Costello Syndrome Case Also Diagnosed With GSD-III](Oguro-2002-Costello-Syndrome)
 - [GSD-III](GSD-III)

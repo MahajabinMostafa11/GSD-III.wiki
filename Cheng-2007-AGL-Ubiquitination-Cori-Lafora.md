@@ -41,7 +41,7 @@ This is the only protein-regulation-level paper in the pilot batch, distinct fro
 DOI: [10.1101/gad.1553207](https://doi.org/10.1101/gad.1553207) · PMID: 17908927.
 
 ## See also
-
+- [Cheng 2009 — Four Missense AGL Mutations Map to Distinct Functional Domains, Explaining Isolated Enzymatic Deficiencies in GSD-III](Cheng-2009-Distinct-Missense-Mutations-Diverse-Cellular-Functions)
 - [AGL Protein Turnover And Autophagy](AGL-Protein-Turnover-And-Autophagy)
 - [G1448R — First AGL Missense Mutation Identified](Mutation-G1448R)
 - [Publications GSD Corpus](Publications-GSD-Corpus)

@@ -31,7 +31,7 @@ As a direct, cohort-grounded rebuttal to the facial-dysmorphy claim, this letter
 DOI: [10.1097/01.mcd.0000052342.43310.35](https://doi.org/10.1097/01.mcd.0000052342.43310.35) · PMID: [14564167](https://pubmed.ncbi.nlm.nih.gov/14564167/).
 
 ## See also
-
+- [Wraith 2002 — Seven Patients Share a Consistent Facial Phenotype, Founding the GSD-III Dysmorphism Claim](Wraith-2002-Facial-Appearance)
 - [GSD III Facial Phenotype Dispute](GSD-III-Facial-Phenotype-Dispute)
 - [Publications GSD Corpus](Publications-GSD-Corpus)
 - [GSD-III](GSD-III)

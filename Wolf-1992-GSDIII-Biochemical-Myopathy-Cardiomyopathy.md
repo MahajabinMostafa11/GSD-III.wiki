@@ -41,7 +41,7 @@ This is the earliest, and most direct, evidence in this pilot batch for the clai
 DOI: [10.7326/0003-4819-116-11-896](https://doi.org/10.7326/0003-4819-116-11-896) · PMID: 1580445.
 
 ## See also
-
+- [Wolf 1992 — Serum Transaminases Track Liver (Not Muscle) Debrancher Deficiency and Decline After Puberty](Wolf-1992-Debranching-Enzyme-Deficiency-Long-term-Serum)
 - [Research Group: Duke University](Research-Group-Duke-University)
 - [Publications GSD Corpus](Publications-GSD-Corpus)
 - [GSD-III](GSD-III)

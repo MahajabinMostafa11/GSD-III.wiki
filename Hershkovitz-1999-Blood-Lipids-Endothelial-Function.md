@@ -36,7 +36,7 @@ This is a directly relevant, methodologically controlled study for [Atherosclero
 DOI: [10.1023/a:1005687323096](https://doi.org/10.1023/a:1005687323096) · PMID: [10604141](https://pubmed.ncbi.nlm.nih.gov/10604141/).
 
 ## See also
-
+- [Yetman 2002 — Most Liver Glycogenosis Patients Show Hidden Hypertension on 24-Hour Monitoring](Yetman-2002-Circadian-Pattern-Blood-Pressure-Heart)
 - [Atherosclerosis Risk Dispute In GSD III](Atherosclerosis-Risk-Dispute-In-GSD-III)
 - [Publications GSD Corpus](Publications-GSD-Corpus)
 - [GSD-III](GSD-III)

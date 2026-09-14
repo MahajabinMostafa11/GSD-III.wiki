@@ -34,7 +34,7 @@ This is the direct empirical follow-up to Baumgartner 2007's founding biotinidas
 DOI: [10.1007/s10545-010-9139-x](https://doi.org/10.1007/s10545-010-9139-x) · PMID: 20532819.
 
 ## See also
-
+- [Austin 2022 — Biotinidase Activity Correlates With Hypertriglyceridemia and Liver Fibrosis in Hepatic GSD](Austin-2022-Biotinidase-Activity-Monitoring-Marker)
 - [Biomarker Biotinidase In GSD III](Biomarker-Biotinidase-In-GSD-III)
 - [Publications GSD Corpus](Publications-GSD-Corpus)
 - [GSD-III](GSD-III)

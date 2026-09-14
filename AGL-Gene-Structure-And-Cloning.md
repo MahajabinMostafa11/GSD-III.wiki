@@ -7,6 +7,7 @@ concept: "[[GSD-III]]"
 supports: ["[[AGL-Genotype-Phenotype-Correlation]]"]
 tags: [AGL, gene-structure, molecular-biology]
 evidence: C
+hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
 updated: 2026-09-11

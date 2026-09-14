@@ -7,6 +7,7 @@ concept: "[[GSD-III]]"
 supports: ["[[AGL-Protein-Turnover-And-Autophagy]]"]
 tags: [treatment/pharma, small-molecule]
 evidence: D
+hub: true
 lifecycle: candidate
 sources: ["raw sources/publications_gsd.json"]
 updated: 2026-09-11

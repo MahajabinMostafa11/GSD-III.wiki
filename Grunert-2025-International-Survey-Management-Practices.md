@@ -34,7 +34,7 @@ Grunert, Rossi & Derks, "State of the art management practices for liver glycoge
 DOI: [10.1016/j.ymgme.2025.109129](https://doi.org/10.1016/j.ymgme.2025.109129) · PMID: 40435569.
 
 ## See also
-
+- [Rossi 2025 — International Consensus Statement Endorses CGM as Standard of Care in Liver GSDs](Rossi-2025-CGM-Consensus-Statement)
 - [GSD-III Dietary Guidelines, Consensus, And Decompensation Triggers](GSD-III-Dietary-Guidelines-And-Consensus)
 - [High-Protein And Ketogenic Diets For GSD-III](High-Protein-And-Ketogenic-Diets-For-GSD-III)
 - [Publications GSD Corpus](Publications-GSD-Corpus)

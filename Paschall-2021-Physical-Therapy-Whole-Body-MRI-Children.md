@@ -34,7 +34,7 @@ Paschall, Boggs, Bowling, Case, Kishnani, Khan, Enam, Austin & Hijazi, "Physical
 DOI: [10.1016/j.ymgme.2021.10.002](https://doi.org/10.1016/j.ymgme.2021.10.002) · PMID: 34649782.
 
 ## See also
-
+- [Barranco-Gil 2026 — First Exercise-Therapy Trial Shows Multisystem Benefit in GSD-IIIa](Barranco-Gil-2026-Exercise-Intervention-Feasibility)
 - [GSD-III Exercise Physiology](GSD-III-Exercise-Physiology)
 - [GSD-III Cardiomyopathy Prevalence And Progression](GSD-III-Cardiomyopathy-Prevalence-And-Progression)
 - [Publications GSD Corpus](Publications-GSD-Corpus)

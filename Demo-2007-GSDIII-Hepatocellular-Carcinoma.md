@@ -9,6 +9,7 @@ concept: "[[GSD-III]]"
 supports: "[[GSD-III-Hepatic-Adenoma-And-HCC-Risk]]"
 tags: [hepatocellular-carcinoma, liver-cirrhosis, long-term-complication]
 evidence: C
+hub: true
 lifecycle: stable
 sources: ["https://doi.org/10.1016/j.jhep.2006.09.022"]
 updated: 2026-09-09

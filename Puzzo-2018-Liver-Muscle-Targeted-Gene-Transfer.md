@@ -9,6 +9,7 @@ concept: "[[GSD-III]]"
 supports: "[[Gene-Therapy-For-GSD-III]]"
 tags: [intervention/pharma, mechanism/gene-therapy, system/hepatic, system/muscle, evidence/mechanistic]
 evidence: C
+hub: true
 lifecycle: active
 sources: ["https://doi.org/10.1016/j.ymthe.2017.12.019"]
 updated: 2026-09-13

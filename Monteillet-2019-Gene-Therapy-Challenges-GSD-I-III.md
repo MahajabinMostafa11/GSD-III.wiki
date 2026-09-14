@@ -9,6 +9,7 @@ concept: "[[GSD-III]]"
 supports: "[[Gene-Therapy-For-GSD-III]]"
 tags: [intervention/pharma, mechanism/gene-therapy, evidence/review]
 evidence: C
+hub: true
 lifecycle: active
 sources: ["https://doi.org/10.1089/hum.2019.102"]
 updated: 2026-09-13

@@ -32,7 +32,7 @@ This is one of the earliest ultrastructural demonstrations that peripheral nerve
 DOI: [10.1002/mus.880080808](https://doi.org/10.1002/mus.880080808) · PMID: [3864008](https://pubmed.ncbi.nlm.nih.gov/3864008/).
 
 ## See also
-
+- [Inoue 1986 — Adult-Onset GSD-III Case Shows Glycogen Within Sural Nerve Axons Themselves](Inoue-1986-Accumulation-Sural-Nerve-Axons-Adult-onset)
 - [GSD III Neuropathy Dispute](GSD-III-Neuropathy-Dispute)
 - [Publications GSD Corpus](Publications-GSD-Corpus)
 - [GSD-III](GSD-III)

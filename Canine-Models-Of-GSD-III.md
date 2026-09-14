@@ -5,6 +5,7 @@ description: "The Curly-Coated Retriever line, genetically identified in 2007, i
 up: "[[GSD-III]]"
 concept: "[[GSD-III]]"
 tags: [animal-model, canine]
+hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
 updated: 2026-09-11

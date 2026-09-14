@@ -5,6 +5,7 @@ description: "At least three independently generated GSD-III mouse knockout line
 up: "[[GSD-III]]"
 concept: "[[GSD-III]]"
 tags: [animal-model, mouse]
+hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
 updated: 2026-09-11

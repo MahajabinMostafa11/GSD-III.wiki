@@ -6,6 +6,7 @@ up: "[[GSD-III]]"
 concept: "[[GSD-III]]"
 tags: [diagnosis, facial-phenotype, contested]
 evidence: D
+hub: true
 lifecycle: contested
 sources: ["raw sources/publications_gsd.json"]
 updated: 2026-09-11

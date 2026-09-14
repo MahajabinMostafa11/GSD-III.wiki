@@ -25,7 +25,7 @@ Serum creatine kinase (CK) elevation is specifically associated with GSD-III amo
 CK is also used as a treatment-response marker throughout [Dietary And Nutritional Management](Cornstarch-Therapy-For-GSD-III) and [High-Protein And Ketogenic Diets](High-Protein-And-Ketogenic-Diets-For-GSD-III), where its decline is repeatedly used to document dietary-intervention benefit.
 
 ## See also
-
+- [Ozand 2003 — CK Proposed as a Pathognomonic Marker to Rapidly Screen Hepatosplenomegaly for GSD-III](Ozand-2003-Simple-Rapid-Test-Differential-Diagnosis)
 - [Biotinidase Activity As A GSD-III Biomarker](Biomarker-Biotinidase-In-GSD-III)
 - [GSD-III Other Candidate Biomarkers](GSD-III-Other-Candidate-Biomarkers)
 - [Biomarker Glc4 In GSD-III](Biomarker-Glc4-In-GSD-III)
