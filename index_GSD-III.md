@@ -163,7 +163,7 @@ Entity pages for other diseases cited in this corpus for differential diagnosis,
 - [Fahiminiya 2014](Fahiminiya-2014-WES-Qatar-GSD9C-Misdiagnosis) — WES reclassifies a GSD3 diagnosis as GSD9C
 
 ### Backfilled source-summaries (already cited inline elsewhere; corpus-completeness pass)
-276 corpus papers were cited inline (author/year) on other pages but lacked their own dedicated `source-summary` page; these are being backfilled in batches of ~50, sorted by year, each carrying a `supports:` edge back to the page(s) that already cite it. Batch 1 (1962–1994, 50 pages):
+276 corpus papers were cited inline (author/year) on other pages but lacked their own dedicated `source-summary` page; these are being backfilled in batches of ~50, sorted by year, each carrying a `supports:` edge back to the page(s) that already cite it. 149 of 276 done after batch 3 (three batches remain). Batch 1 (1962–1994, 50 pages):
 - [Perkoff 1962](Perkoff-1962-Effects-Glucagon-Forms) — The effects of glucagon in three forms of glycogen storage disease
 - [Brombacher 1964](Brombacher-1964-Adult) — A Report of Two Adult Patients with Glycogen Storage Disease
 - [Chayoth 1967](Chayoth-1967-Debrancher-Enzyme-Activity-Blood-Cells) — Debrancher enzyme activity in blood cells of families with type III glycogen storage disease
@@ -264,6 +264,59 @@ Entity pages for other diseases cited in this corpus for differential diagnosis,
 - [Wraith 2002](Wraith-2002-Facial-Appearance) — Seven patients share a consistent facial phenotype, founding the GSD-III dysmorphism claim
 - [Wu 1996](Wu-1996-Expression-Catalytically-Active-Human-Multifunctional) — Insect-cell-produced recombinant debrancher enzyme is catalytically active but GAA uptake fails
 - [Yetman 2002](Yetman-2002-Circadian-Pattern-Blood-Pressure-Heart) — Most liver glycogenosis patients show hidden hypertension on 24-hour monitoring
+
+### Batch 3 (2003–2014, 51 pages)
+- [Marfaing-Koka 2003](Marfaing-Koka-2003-Hemostatic-Proteins-GSD-Ia) — GSD-Ia hemostatic-protein study with only 1 of 15 hepatic-adenoma patients being GSD-III; no GSD-III-specific finding
+- [Ojeda 2005](Ojeda-2005-GSD-III-Hepatocellular-Carcinoma-Spanish-Case) — First Spanish-literature case of GSD-III cirrhosis progressing to hepatocellular carcinoma
+- [Joensen 2006](Joensen-2006-Faroe-Islands-Metabolic-Diseases-Survey) — Founder-effect review of GSD-IIIa alongside two other Faroese metabolic diseases
+- [Odawara 2006](Odawara-2006-AGL-Mutation-Heterogeneity-Five-Countries) — Six novel AGL mutations across German, Canadian, Afghan, Iranian, and Turkish patients
+- [Chen 2007 (reply)](Chen-2007-Reply-Abnormal-Glycogen-Structure-Cirrhosis-HCC) — Reply defends abnormal glycogen structure over fatty-acid oxidation as the cirrhosis/HCC driver
+- [Cochrane 2007](Cochrane-2007-Nesiritide-Bridge-Multi-Organ-Transplant) — Nesiritide bridges a pre-transplant patient's heart failure without sacrificing renal function
+- [Bali 2007](Bali-2007-Curly-Coated-Retriever-AGL-Mutation) — AGL frameshift mutation founds the Curly-Coated Retriever canine GSD-IIIa model
+- [Schrijver 2007](Schrijver-2007-Ashkenazi-Carrier-Screening-Array) — Ashkenazi Jewish carrier-screening microarray includes GSD-III among 15 conditions
+- [Caslake 2007](Caslake-2007-Serum-Lipid-Lipoprotein-Profile-GSD) — Heterogeneous HDL distribution distinguishes GSD-III dyslipidemia from GSD-Ia's
+- [Wang 2007](Wang-2007-Living-Donor-Liver-Transplantation-GSD) — 12-year Taiwanese living-donor series shows excellent outcomes for 3 GSD-III children
+- [Ozen 2007](Ozen-2007-Glycogen-Storage-Diseases-New-Perspectives) — Review distinguishing GSD-IIIa (liver+muscle) from GSD-IIIb (liver-only)
+- [Kuipers 2007](Kuipers-2007-Fatty-Acid-Oxidation-Hypothesis-Cirrhosis-HCC) — Letter proposes fatty-acid oxidation as an alternative driver of GSD-III cirrhosis/HCC
+- [Higaki 2007](Higaki-2007-R285X-Cardiomyopathy-Japanese-Patient) — Novel AGL nonsense mutation R285X causes cardiomyopathy in a Japanese patient
+- [Chowdhary 2007](Chowdhary-2007-Equine-AGL-Gene-Structure) — Equine AGL gene structure shows conserved cross-species alternative splicing
+- [Emeksiz 2007](Emeksiz-2007-Endothelial-Dysfunction-Intima-Media-Thickness) — Endothelial dysfunction and increased carotid IMT predict premature atherosclerosis in GSD-III
+- [Baumgartner 2007](Baumgartner-2007-Biotinidase-Biomarker-Hepatic-GSD) — Serum biotinidase elevated across hepatic GSDs but least sensitive (62%) for GSD-III
+- [Choi 2008](Choi-2008-First-Adult-GSD-IIIa-Korea) — First adult GSD-IIIa case diagnosed in Korea, presenting with hypertrophic cardiomyopathy
+- [Bernier 2008](Bernier-2008-Hyperlipidemia-Age-Metabolic-Control) — Hypertriglyceridemia in 44 GSD-III patients is most prominent before age 3
+- [Coker 2009](Coker-2009-Antioxidative-Defense-hsCRP-Pilot) — Normal hsCRP despite dyslipidemia in a pilot GSD-Ia/GSD-III antioxidant study
+- [Cheng 2009](Cheng-2009-Distinct-Missense-Mutations-Diverse-Cellular-Functions) — Four missense AGL mutations map to distinct functional domains
+- [Dagli 2009](Dagli-2009-Reversal-Cardiomyopathy-Diet-Modification) — High-protein, low-cornstarch diet reverses established GSD-IIIa cardiomyopathy
+- [Guo 2009](Guo-2009-Clinical-Pathological-Features-China) — 12-patient Chinese cohort confirms epinephrine-stimulation testing and vacuolar myopathy
+- [Fateen 2009](Fateen-2009-Egyptian-AGL-Mutations-L620P-IIId) — Six novel Egyptian AGL mutations include L620P, the second-ever GSD-IIId mutation
+- [Ismail 2009](Ismail-2009-Secondary-Diabetes-Insulin-Case) — Secondary diabetes in a GSD-III patient successfully managed with insulin
+- [Gokcay 2009](Gokcay-2009-Turkish-Cohort-R1147G-Isolated-Glucosidase-Deficiency) — 23-patient Turkish cohort identifies R1147G, the first isolated-glucosidase-deficiency mutation
+- [Austin 2010a](Austin-2010-Electrodiagnostic-Characteristics) — Nerve conduction studies find neuropathy more common with age, including in GSD-IIIb
+- [Sozmen 2010](Sozmen-2010-Trace-Elements-Antioxidative-Status) — Decreased selenium/ceruloplasmin/GPx in dyslipidemic GSD-III patients, without explaining atherosclerotic escape
+- [Sujatha 2010](Sujatha-2010-Prenatal-Diagnosis-Indian-Family) — Second-trimester prenatal diagnosis of GSD-III in an Indian family
+- [Durkie 2010](Durkie-2010-Irish-Population-Cohort) — 15-patient Irish cohort: the only missense mutation is associated with milder disease
+- [Boyette 2010](Boyette-2010-Echocardiographic-Manifestations-Progression) — Echocardiography in 33 patients confirms LV mass increases progressively with age in GSD-IIIa
+- [Angaroni 2010](Angaroni-2010-Biotinidase-Long-Term-Variability) — Repeated testing reveals substantial inter/intra-patient biotinidase variability
+- [Claeys 2010](Claeys-2010-Multiparametric-NMR-Imaging-Spectroscopy) — Multi-parametric NMR shows altered muscle perfusion contributes to GSD-III exercise intolerance
+- [Austin 2010b](Austin-2010-AGL-Mutation-Analysis-25-Novel) — Sequencing 34 patients finds 25 novel AGL mutations and confirms the GSD-IIIb exon-3 diagnostic rule
+- [Labarbera 2010](Labarbera-2010-Premature-Coronary-Artery-Disease) — First reported case of premature atherosclerotic heart disease (cardiac arrest) in GSD-III
+- [Hewson 2011](Hewson-2011-Recurrence-Quantification-Grip-Contractions) — Recurrence quantification analysis of grip-force signals distinguishes GSD-III from controls
+- [Artan 2012](Artan-2012-Ten-Turkish-Patients-Four-Novel-Mutations) — Ten Turkish patients independently confirm the W1327X founder mutation plus four novel mutations
+- [Ramachandran 2012](Ramachandran-2012-Pregnancy-Management-Single-Centre) — 15 pregnancies in 7 women with GSD-III show good outcomes; cardiomyopathy is the key risk to monitor
+- [Bouguila 2012](Bouguila-2012-Tunisian-Founder-Mutation-c3216-3217delGA) — c.3216_3217delGA identified as a second, distinct Tunisian AGL founder mutation
+- [Bolton 2012](Bolton-2012-Multidisciplinary-Obstetric-Management) — Obstetric case uses an arterial line to avoid blood-pressure-cuff-induced muscle cramps
+- [Goudriaan 2012](Goudriaan-2012-Glc4-UPLC-MS-Assay-Validation) — UPLC-MS/MS assay establishes age-dependent reference ranges for urinary Glc4
+- [Sun 2012](Sun-2012-Canine-Model-Characterization) — Detailed 16-month characterization of the Curly-Coated Retriever GSD-IIIa canine model
+- [Drake 2012](Drake-2012-Bulbar-Muscle-Weakness-Lingual-Infiltration) — First report of bulbar muscle weakness and fatty lingual infiltration in GSD-IIIa
+- [Ben Dridi 2012](Ben-Dridi-2012-W1327X-High-Frequency-Central-Tunisia) — W1327X found in 9 of 26 central Tunisian patients, a second independent founder population
+- [Bali 2013](Bali-2013-Alglucosidase-Alfa-Repurposed-Therapy) — Repurposed Pompe-disease enzyme reduces glycogen 17-48% in GSD-IIIa patient myoblasts
+- [Jardel 2013](Jardel-2013-Exercise-Intolerance-Weakness-Energy-Deficiency) — Glucose infusion raises peak work rate 30%, showing energy deficiency drives exercise intolerance
+- [Khelifa 2013](Khelifa-2013-Novel-Intronic-Mutation-Tunisian-Family) — Novel intron-21 splice mutation is the tenth distinct AGL mutation found in Tunisia
+- [Ishige-Wada 2013](Ishige-Wada-2013-Liver-Cirrhosis-LDLT-Novel-Mutations) — Compound heterozygous AGL mutations cause cirrhosis, treated by living donor liver transplantation
+- [Chang 2014](Chang-2014-Korean-AGL-Mutation-Analysis) — Three recurrent mutations account for 56% of alleles in eight Korean GSD-III children
+- [Fyfe 2014](Fyfe-2014-Rapamycin-Canine-Correction) — Rapamycin reduces muscle glycogen and prevents liver fibrosis progression in the canine model
+- [Chen 2014](Chen-2014-Mouse-Model-GSD-III) — Founding Agl-knockout mouse model recapitulates human GSD-IIIa except for normal lipid levels
+- [Lee & Leonard 1995](Lee-1995-Hepatic-Glycogen-Storage-Diseases-Beyond-Childhood) — All females over age 5 with GSD I, III, VI, or IX have polycystic ovaries (a 1995 straggler confirmed this batch)
 
 ## Corpus & Methodology
 - [Publications GSD Corpus](Publications-GSD-Corpus) — 811-record bibliographic corpus of GSD-III literature (Google Scholar/PubMed/Web of Science, 1959–2026)
