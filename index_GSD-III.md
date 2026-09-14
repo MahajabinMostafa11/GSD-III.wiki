@@ -163,7 +163,7 @@ Entity pages for other diseases cited in this corpus for differential diagnosis,
 - [Fahiminiya 2014](Fahiminiya-2014-WES-Qatar-GSD9C-Misdiagnosis) — WES reclassifies a GSD3 diagnosis as GSD9C
 
 ### Backfilled source-summaries (already cited inline elsewhere; corpus-completeness pass)
-276 corpus papers were cited inline (author/year) on other pages but lacked their own dedicated `source-summary` page; these are being backfilled in batches of ~50, sorted by year, each carrying a `supports:` edge back to the page(s) that already cite it. 149 of 276 done after batch 3 (three batches remain). Batch 1 (1962–1994, 50 pages):
+276 corpus papers were cited inline (author/year) on other pages but lacked their own dedicated `source-summary` page; these are being backfilled in batches of ~50, sorted by year, each carrying a `supports:` edge back to the page(s) that already cite it. 199 of 276 done after batch 4 (two batches remain). Batch 1 (1962–1994, 50 pages):
 - [Perkoff 1962](Perkoff-1962-Effects-Glucagon-Forms) — The effects of glucagon in three forms of glycogen storage disease
 - [Brombacher 1964](Brombacher-1964-Adult) — A Report of Two Adult Patients with Glycogen Storage Disease
 - [Chayoth 1967](Chayoth-1967-Debrancher-Enzyme-Activity-Blood-Cells) — Debrancher enzyme activity in blood cells of families with type III glycogen storage disease
@@ -317,6 +317,58 @@ Entity pages for other diseases cited in this corpus for differential diagnosis,
 - [Fyfe 2014](Fyfe-2014-Rapamycin-Canine-Correction) — Rapamycin reduces muscle glycogen and prevents liver fibrosis progression in the canine model
 - [Chen 2014](Chen-2014-Mouse-Model-GSD-III) — Founding Agl-knockout mouse model recapitulates human GSD-IIIa except for normal lipid levels
 - [Lee & Leonard 1995](Lee-1995-Hepatic-Glycogen-Storage-Diseases-Beyond-Childhood) — All females over age 5 with GSD I, III, VI, or IX have polycystic ovaries (a 1995 straggler confirmed this batch)
+
+### Batch 4 (2015–2020, 50 pages)
+- [Angelini 2015](Angelini-2015-Metabolic-Myopathies-Spectrum-Review) — Review situates GSD-III (Cori disease) among the broader spectrum of metabolic myopathies
+- [Anwar 2015](Anwar-2015-Tailored-Cornstarch-Dosing-Improves-Growth) — Individualizing cornstarch dosing intervals to fasting tolerance improves growth and reduces seizures in 32 children
+- [Smit 2015](Smit-2015-Dietary-Management-Evidence-Review) — Evidence review: euglycemia alone is not sufficient to prevent GSD-III complications; carbohydrate excess may itself be harmful
+- [Ucar 2015](Ucar-2015-Western-Turkey-AGL-Mutation-Spectrum) — 12-patient Western Turkey cohort shows a mutation spectrum distinct from the Eastern Turkey founder cluster
+- [Polychronakos 2015](Polychronakos-2015-Inuit-Nunavik-Whole-Exome-Founder-Mutation) — Whole-exome sequencing identifies c.4456delT as an Inuit Nunavik founder mutation (~1:2500 prevalence)
+- [Laforet 2015](Laforet-2015-Non-Ischaemic-Forearm-Exercise-Test) — Validates the non-ischaemic forearm exercise test for McArdle disease, noting GSD-III can mimic its pattern
+- [Madsen 2015](Madsen-2015-Skeletal-Muscle-Metabolism-Exercise-Fructose) — GSD-IIIa has dynamic exercise energy deficiency like McArdle disease; oral fructose improves exercise tolerance
+- [Gershen 2015](Gershen-2015-Skeletal-Muscle-Pathology-Case) — Single case shows vacuolar myopathy with 11% residual debrancher activity
+- [Sun 2015](Sun-2015-Preclinical-Therapy-Development-Review) — Preclinical GSD gene-therapy/small-molecule review corroborates rapamycin's liver-fibrosis reduction
+- [Zhang 2015](Zhang-2015-Family-AGL-Mutation-Optic-Neuritis) — Novel AGL compound mutation in a Chinese family co-occurring with retrobulbar optic neuritis
+- [Riva 2015](Riva-2015-Lens-Opacities-GSD-I-III) — First documented lens opacities in GSD-I/III, present only in patients over 23
+- [Oterdoom 2015](Oterdoom-2015-Non-Cirrhotic-HCC-Case) — First documented hepatocellular carcinoma in asymptomatic, non-cirrhotic GSD-III
+- [Sival 2016](Sival-2016-Muscle-Ultrasound-GSD-I-III) — Muscle ultrasound shows myopathy stabilizes in adult GSD-I but progresses in adult GSD-III
+- [Fournier 2016](Fournier-2016-Peripheral-Neuropathy-Absent) — No peripheral nerve involvement in 16 adult GSD-IIIa patients, contradicting Austin 2010
+- [Ben Dridi 2016](Ben-Dridi-2016-Tunisia-Settlement-History-W1327X) — Mitochondrial/Y-chromosome analysis traces the W1327X founder mutation's introduction into central Tunisia
+- [Sun 2016](Sun-2016-Canine-Natural-Progression-Glc4) — Long-term canine follow-up (to 11-12 years) shows enzyme normalization without resolution, and Glc4 as a biomarker
+- [Grigorescu-Sido 2016](Grigorescu-Sido-2016-Romanian-Nonsense-Mutation) — First genetically confirmed Romanian GSD-IIIa case, with a novel AGL nonsense mutation
+- [Colao 2016](Colao-2016-Reduced-Bone-Mineral-Density) — Reduced bone density in 9 GSD-III patients correlates with metabolic imbalance, not reduced activity
+- [Feng 2016](Feng-2016-AGL-Crystal-Structure) — First crystal structure of glycogen debranching enzyme, solved using a fungal ortholog
+- [Kachetel 2016](Kachetel-2016-Cross-Sectional-Muscle-Function) — Purdue pegboard and dynamometry identified as the most age-sensitive GSD-III muscle outcome measures
+- [Weinhaus 2017](Weinhaus-2017-AGL-Bladder-Cancer-Screen) — AGL loss drives aggressive bladder cancer growth independent of glycogen metabolism (moonlighting role)
+- [Song 2017](Song-2017-Novel-Splice-Mutation-Siblings) — Novel splice mutation c.959-1G>C found alongside recurrent c.1735+1G>T in two Chinese siblings
+- [Kachetel 2017](Kachetel-2017-Longitudinal-Muscle-Function) — Longitudinal follow-up shows handgrip strength and MFM decline specifically after the mid-30s
+- [Strokova 2017](Strokova-2017-Lipid-Cardiovascular-Review) — Frames the field's recognized paradox of vascular resistance to atherosclerosis despite proatherogenic lipids
+- [Ranganath 2017](Ranganath-2017-GSD-VI-PYGL-Misdiagnosis) — A child suspected of GSD-III was confirmed to have GSD-VI via a novel PYGL mutation
+- [Zobeiri 2017](Zobeiri-2017-Liver-Transplant-Myopathic-Patient) — Successful liver transplant in a myopathic GSD-IIIa patient with decompensated cirrhosis
+- [Djordjevic 2018](Djordjevic-2018-Serbian-GSD-I-Cohort-Reclassification) — NGS reclassifies 5 of 38 Serbian GSD-I-suspected patients into other subtypes including GSD-III
+- [Quackenbush 2018](Quackenbush-2018-Double-Heterozygosity-GSD-Ia-III) — Two children with genuine double heterozygosity for GSD-Ia and GSD-III present late as short stature
+- [Puzzo 2018](Puzzo-2018-Liver-Muscle-Targeted-Gene-Transfer) — Rescuing GSD-III requires separate liver- and muscle-targeted GDE gene transfer
+- [Zeman 2018](Zeman-2018-ApoC-III-Aberrant-Glycosylation) — Aberrant ApoC-III glycosylation is a shared candidate biomarker for GSD-III and GSD-IX
+- [Brown 2018](Brown-2018-Gys2-RNAi-Liver-Injury-Prevention) — RNAi silencing of glycogen synthase (Gys2) prevents liver injury in a GSD-III mouse model
+- [Petit 2018](Petit-2018-Iranian-Cohort-Novel-Mutations) — First comprehensive Iranian GSD-III report: 5 patients, 5 novel homozygous AGL mutations
+- [Moggio 2018](Moggio-2018-Glucose-Free-High-Protein-Diet-Mice) — Glucose-free/high-protein diet outperforms high-protein-only in a GSD-III mouse model
+- [Ben Ameur 2018](Ben-Ameur-2018-Lower-Intake-Severe-Outcome-Tunisia) — Lower caloric/protein/cornstarch intake associated with more severe outcomes in 50 Tunisian patients
+- [Sassi 2019](Sassi-2019-Neuromuscular-Natural-History-Tunisia) — Same 50-patient Tunisian cohort confirms the diet-severity link for neuromuscular natural history
+- [Moggio 2019](Moggio-2019-Agl-Knockout-Bladder-Carcinogenesis) — Agl-knockout mice confirm AGL loss promotes chemical bladder carcinogenesis in vivo
+- [Novelli 2019](Novelli-2019-Uniparental-Isodisomy-Growth-Retardation) — Paternal UPD1 causes GSD-III with profound growth retardation, possibly via DIRAS3 overexpression
+- [Habes 2019](Habes-2019-Whole-Body-Muscle-MRI) — Whole-body MRI shows predominant fatty replacement in lower-limb and postural muscles
+- [Abdullah 2019](Abdullah-2019-Malaysian-AGL-Mutation-Spectrum) — First Malaysian AGL mutation report: 6 novel mutations including an intron-retention variant
+- [Sun 2019](Sun-2019-Gene-Therapy-GSD-Review) — Gene therapy review places GSD-III among GSD subtypes reaching only proof-of-concept stage
+- [Smith 2019](Smith-2019-Liver-Fibrosis-Natural-History) — Severe liver fibrosis can occur at an early age in GSD-III even as aminotransferases decline
+- [Tresso 2019](Tresso-2019-Modified-Atkins-Diet-Case) — Modified Atkins ketogenic diet raises ejection fraction from 30% to 45% in an adult patient
+- [Monteillet 2019](Monteillet-2019-Gene-Therapy-Challenges-GSD-I-III) — Names AAV transgene loss and high-dose multi-tissue targeting as the key unsolved gene-therapy challenges
+- [Liu 2019](Liu-2019-Uniparental-Isodisomy-AGL-SURF1) — First reported GSD-III case from paternal uniparental isodisomy of chromosome 1
+- [Madelaine 2019](Madelaine-2019-Muscle-Biopsy-Morphology-Autophagy) — 30-biopsy international study finds stereotyped vacuolar myopathy and dysregulated autophagy
+- [Farah 2020](Farah-2020-Autophagy-Glycogen-Storage-Perspectives) — Review frames autophagy as a cross-cutting theme linking multiple glycogen storage disorders
+- [Rigoldi 2020](Rigoldi-2020-Dietary-Lipids-Systematic-Study) — International study of 28 dietary-lipid-manipulation cases finds CK decline and reduced cardiac hypertrophy
+- [Onal 2020](Onal-2020-Turkish-Novel-Variants) — Novel AGL variant of uncertain significance found in two further Turkish GSD-III patients
+- [Lim 2020](Lim-2020-AAV-Pullulanase-Gene-Therapy) — Smaller bacterial debranching enzyme (Pullulanase) overcomes the AAV packaging limit for gene therapy
+- [Kasapkara 2020](Kasapkara-2020-Modified-Atkins-Diet-Beneficial) — Modified Atkins diet drops transaminases and CK in 6 GSD-IIIa patients aged 3-31
 
 ## Corpus & Methodology
 - [Publications GSD Corpus](Publications-GSD-Corpus) — 811-record bibliographic corpus of GSD-III literature (Google Scholar/PubMed/Web of Science, 1959–2026)
