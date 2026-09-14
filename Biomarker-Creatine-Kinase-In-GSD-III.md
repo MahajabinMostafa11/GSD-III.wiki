@@ -30,3 +30,4 @@ CK is also used as a treatment-response marker throughout [Dietary And Nutrition
 - [GSD-III Other Candidate Biomarkers](GSD-III-Other-Candidate-Biomarkers)
 - [Biomarker Glc4 In GSD-III](Biomarker-Glc4-In-GSD-III)
 - [GSD-III](GSD-III)
+- [Hennion 1989](Hennion-1989-Determination-Blood-Level-Muscle-Enzymes)

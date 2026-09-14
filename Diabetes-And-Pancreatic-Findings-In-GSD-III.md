@@ -37,3 +37,4 @@ Three further single-cohort or single-case findings, of the same evidentiary wei
 - [Reproductive Endocrinology In GSD-III](Reproductive-Endocrinology-In-GSD-III)
 - [Growth And Growth Hormone In GSD-III](Growth-And-Growth-Hormone-In-GSD-III)
 - [GSD-III](GSD-III)
+- [Ishihara 1986](Ishihara-1986-Insular-Amyloid-Glycogenosis-Special-Reference)

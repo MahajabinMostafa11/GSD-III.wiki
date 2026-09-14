@@ -53,3 +53,4 @@ Surveillance is warranted because HCC is a real, accumulating risk with age; tra
 - [Hubert 2016](Hubert-2016-GSDIII-Natural-History)
 - [Weinstein 2008](Weinstein-2008-Liver-Transplantation-GSD)
 - [GSD-III](GSD-III)
+- [Wolf 1992 (JIMD)](Wolf-1992-Debranching-Enzyme-Deficiency-Long-term-Serum)

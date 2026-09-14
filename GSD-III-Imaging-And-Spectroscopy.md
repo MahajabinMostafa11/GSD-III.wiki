@@ -26,3 +26,5 @@ Non-invasive imaging and spectroscopy findings that distinguish GSD-III from oth
 - [GSD-III Differential Diagnosis Pitfalls](GSD-III-Differential-Diagnosis-Pitfalls)
 - [GSD-III Functional And Enzymatic Testing](GSD-III-Functional-And-Enzymatic-Testing)
 - [GSD-III](GSD-III)
+- [Miller 1979](Miller-1979-Radiography-Diseases)
+- [Jehenson 1987](Jehenson-1987-Phosphorus-NMR-Spectroscopy-Muscular-Enzyme)

@@ -58,3 +58,5 @@ This page is marked `hub: true`: all 17 named-mutation entity pages carry `up:` 
 - [Bao 1996](Bao-1996-AGL-Exon3-Mutations-GSDIIIb)
 - [Lerner 1997](Lerner-1997-AGL-4455delT-North-African-Jewish)
 - [GSD-III](GSD-III)
+- [Brown 1990](Brown-1990-Immunoblot-Analyses-Debranching-Enzyme-Different)
+- [Yang 1991](Yang-1991-Adult-Mild-But-Complete-Absence)

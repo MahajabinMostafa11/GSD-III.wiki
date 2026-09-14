@@ -36,3 +36,5 @@ Together these three cases show cirrhosis in GSD-III carries its own mortality r
 - [GSD-III Hepatic Adenoma And HCC Risk](GSD-III-Hepatic-Adenoma-And-HCC-Risk)
 - [Liver Transplantation In GSD-III](Liver-Transplantation-In-GSD-III)
 - [GSD-III](GSD-III)
+- [Fellows 1983](Fellows-1983-Glycogenosis-Presenting-Liver-Adults-Atypical)
+- [Mather 1994](Mather-1994-Hepatic-Ultrasound-Findings-Diseases)

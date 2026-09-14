@@ -27,3 +27,4 @@ R408X was later found independently in Hong Kong Chinese patients on a different
 - [Founder Mutation Cohort: Inuit (Nunavik)](Founder-Mutation-Cohort-Inuit-Nunavik)
 - [Mutation R408X](Mutation-R408X)
 - [Research Groups And Cohorts](Research-Groups-And-Cohorts)
+- [Cohn 1975](Cohn-1975-Amylo-1-Glucosidase-Deficiency-Glycogenosis-Faroe)

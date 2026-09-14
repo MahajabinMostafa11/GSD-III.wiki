@@ -49,3 +49,4 @@ Each comparator disease above links to its own entity page carrying a verified M
 - [GSD-IX](GSD-IX)
 - [Celiac Disease](Celiac-Disease)
 - [GSD-III](GSD-III)
+- [Singer 1984](Singer-1984-Varieties-Neuromuscular-Debrancher-Deficiency)

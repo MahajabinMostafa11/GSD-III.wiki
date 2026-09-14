@@ -6,7 +6,7 @@ up: "[[Home_GSD-III]]"
 tags: [navigation, catalog]
 lifecycle: active
 sources: []
-updated: 2026-09-11
+updated: 2026-09-13
 ---
 
 # Index — GSD-III
@@ -161,6 +161,59 @@ Entity pages for other diseases cited in this corpus for differential diagnosis,
 - [Hindmarsh 1995](Hindmarsh-1995-Polycystic-Ovaries-Hepatic-GSD) — polycystic ovaries and hyperinsulinism
 - [Mogahed](Mogahed-Low-BMD-GSDIII) — low bone mineral density in a pediatric cohort
 - [Fahiminiya 2014](Fahiminiya-2014-WES-Qatar-GSD9C-Misdiagnosis) — WES reclassifies a GSD3 diagnosis as GSD9C
+
+### Backfilled source-summaries (already cited inline elsewhere; corpus-completeness pass)
+276 corpus papers were cited inline (author/year) on other pages but lacked their own dedicated `source-summary` page; these are being backfilled in batches of ~50, sorted by year, each carrying a `supports:` edge back to the page(s) that already cite it. Batch 1 (1962–1994, 50 pages):
+- [Perkoff 1962](Perkoff-1962-Effects-Glucagon-Forms) — The effects of glucagon in three forms of glycogen storage disease
+- [Brombacher 1964](Brombacher-1964-Adult) — A Report of Two Adult Patients with Glycogen Storage Disease
+- [Chayoth 1967](Chayoth-1967-Debrancher-Enzyme-Activity-Blood-Cells) — Debrancher enzyme activity in blood cells of families with type III glycogen storage disease
+- [Field 1968](Field-1968-Studies-Limit-Dextrinosis-Genetic) — Studies in glycogen storage disease. 3. Limit dextrinosis: a genetic study
+- [Cohn 1975](Cohn-1975-Amylo-1-Glucosidase-Deficiency-Glycogenosis-Faroe) — Amylo-1,60glucosidase deficiency (glycogenosis type III) in the Faroe Islands
+- [Chibisov 1976](Chibisov-1976-Some-Cases) — Some cases of Type III glycogen storage disease
+- [Popova 1976](Popova-1976-Liver-Metabolism-Glycogenosis) — [Disorder of liver glycogen metabolism in glycogenosis 3]
+- [Lundblad 1978](Lundblad-1978-Glucose-containing-Oligosaccharides-Urine-II) — Glucose-containing oligosaccharides in the urine of patients with glycogen storage disease
+- [Brown 1978](Brown-1978-Apparent-Activity-Vivo-Lysosomal-Pathway) — The apparent activity in vivo of the lysosomal pathway of glycogen catabolism in cultured fibroblasts
+- [Miller 1979](Miller-1979-Radiography-Diseases) — Radiography of glycogen storage diseases
+- [Inui 1979](Inui-1979-Insulin-Glucagon-Secretion-Hepatic-Glycogenoses) — Insulin and glucagon secretion in hepatic glycogenoses
+- [Cohen 1979](Cohen-1979-Renal-Tubular-Acidosis-Associated-Glycogenosis) — Renal tubular acidosis associated with type III glycogenosis
+- [Dunger 1982](Dunger-1982-Growth-Endocrine-Changes-Hepatic-Glycogenoses) — Growth and endocrine changes in the hepatic glycogenoses
+- [Burr 1982](Burr-1982-Reversal-Debrancher-Deficiency-Myopathy-Use) — Reversal of debrancher deficiency myopathy by the use of high-protein nutrition
+- [Faed 1983](Faed-1983-Amylo-1-Glucosidase-Activity-Cultured-Cells) — Amylo-1,6-glucosidase activity in cultured cells: a deficiency in type III glycogenosis
+- [Slonim 1983](Slonim-1983-Amino-Acid-Disturbances-Glycogenosis-Differences) — Amino acid disturbances in type III glycogenosis: differences from type I glycogenosis
+- [Walvoort 1983](Walvoort-1983-Diseases-Animals-Their-Potential-Value) — Glycogen storage diseases in animals and their potential value as models of human disease
+- [Fellows 1983](Fellows-1983-Glycogenosis-Presenting-Liver-Adults-Atypical) — Type III glycogenosis presenting as liver disease in adults with atypical histological features
+- [Slonim 1984](Slonim-1984-Myopathy-Growth-Failure-Debrancher-Enzyme) — Myopathy and growth failure in debrancher enzyme deficiency: improvement with high-protein diet
+- [Dunger 1984](Dunger-1984-Patterns-Growth-Hepatic-Glycogenoses) — Patterns of growth in the hepatic glycogenoses
+- [Singer 1984](Singer-1984-Varieties-Neuromuscular-Debrancher-Deficiency) — Clinical varieties of neuromuscular disease in debrancher deficiency
+- [Janse 1985](Janse-1985-Debranching-Enzyme-Fibroblasts-Amniotic-Fluid) — Debranching enzyme in fibroblasts, amniotic fluid cells and chorionic villi
+- [Wolff 1985](Wolff-1985-Peripheral-Nerve-Glycogenosis-Selective-Involvement) — Peripheral nerve in type III glycogenosis: selective involvement of unmyelinated fibers
+- [Mathieu 1986](Mathieu-1986-Possible-Prenatal-Diagnosis-Glycogenosis) — Possible prenatal diagnosis of type III glycogenosis
+- [De Parscau 1986](De-Parscau-1986-Continuous-Nocturnal-Intragastric-Feeding-Glycogenosis) — [Continuous nocturnal intragastric feeding in glycogenosis type I and III]
+- [Ben-David 1986](Ben-David-1986-Neuromuscular-Involvement) — Neuromuscular involvement in glycogen storage disease type III
+- [Inoue 1986](Inoue-1986-Accumulation-Sural-Nerve-Axons-Adult-onset) — Accumulation of glycogen in sural nerve axons in adult-onset type III glycogenosis
+- [Maghnie 1986](Maghnie-1986-Difficult-hGH-Treatment) — Difficult hGH treatment in a patient with type III glycogen storage disease
+- [Ishihara 1986](Ishihara-1986-Insular-Amyloid-Glycogenosis-Special-Reference) — Insular amyloid in a case of type III glycogenosis
+- [Pact 1986](Pact-1986-Ischemic-Exercise-Test-Normal-Adults) — The ischemic exercise test in normal adults and in patients with weakness and cramps
+- [Jehenson 1987](Jehenson-1987-Phosphorus-NMR-Spectroscopy-Muscular-Enzyme) — Phosphorus NMR spectroscopy study of muscular enzyme deficiencies involving glycogenolysis
+- [He 1987](He-1987-Debranching-Enzyme-Purification-Antibody-Characterization) — Glycogen debranching enzyme: purification, antibody characterization, and immunoblot analysis
+- [Dinari 1987](Dinari-1987-Transient-Acute-Cortical-Blindness-Associated) — Transient acute cortical blindness associated with hypoglycemia
+- [Van Teeffelen-Heithoff 1988](Van-Teeffelen-Heithoff-1988-Glycogen-Storage-Type-I-Type-III-Pyruvate-Carboxylase-Deficiency) — GSD type-I and type-III and pyruvate-carboxylase deficiency: results of long-term cornstarch treatment
+- [Hennion 1989](Hennion-1989-Determination-Blood-Level-Muscle-Enzymes) — [Determination of blood level of muscle enzymes in glycogenoses with liver involvement]
+- [Lapidot 1989](Lapidot-1989-Glucose-Recycling-Production-Glycogenosis-Type-I) — Glucose recycling and production in glycogenosis type-I and type-III
+- [Moses 1989](Moses-1989-Cardiac-Involvement) — Cardiac involvement in glycogen storage disease type III
+- [Moses 1990](Moses-1990-Long-term-Outcome-Diseases) — The long-term outcome of patients with glycogen storage diseases
+- [Ding 1990](Ding-1990-Definitive-Prenatal-Diagnosis) — Definitive prenatal diagnosis for type III glycogen storage disease
+- [Brown 1990](Brown-1990-Immunoblot-Analyses-Debranching-Enzyme-Different) — Immunoblot analyses of glycogen debranching enzyme in different subtypes of GSD-III
+- [Roig 1990](Roig-1990-Skin-Biopsy-Findings-Glycogenosis-Biochemical) — Skin biopsy findings in glycogenosis III: clinical, biochemical, and electrophysiological correlation
+- [Balistreri 1990](Balistreri-1990-Efficacy-Cornstarch-Therapy-Glycogen-storage) — Efficacy of cornstarch therapy in type III glycogen-storage disease
+- [Baussan 1991](Baussan-1991-Biochemical-Diagnosis-Hepatic-Glycogen-Storage-Diseases-Years) — Biochemical diagnosis of hepatic glycogen-storage diseases: 20 years' French experience
+- [Yang 1991](Yang-1991-Adult-Mild-But-Complete-Absence) — Type III glycogen storage disease: an adult case with mild disease but complete enzyme absence
+- [Ayub 1991](Ayub-1991-Diet-Therapy-Severe-Expression-Debrancher) — Diet therapy in severe clinical expression of debrancher deficiency
+- [Wolf 1992 (JIMD)](Wolf-1992-Debranching-Enzyme-Deficiency-Long-term-Serum) — Long-term study of serum enzyme activities — a distinct 1992 Wolf paper from the pilot-batch one
+- [Matthews 1993](Matthews-1993-Cardiomyopathy) — Cardiomyopathy of glycogen storage disease type III
+- [Mather 1994](Mather-1994-Hepatic-Ultrasound-Findings-Diseases) — Hepatic ultrasound findings in the glycogen storage diseases
+- [Baccetti 1994](Baccetti-1994-Dental-Craniofacial-Findings-Child-Affected) — Dental and craniofacial findings in a child affected by glycogen storage disease type III
+- [Boesel 1994](Boesel-1994-Hypotonic-Infant-Complete-Deficiencies-Acid) — A hypotonic infant with complete deficiencies of acid maltase and debrancher enzyme
 
 ## Corpus & Methodology
 - [Publications GSD Corpus](Publications-GSD-Corpus) — 811-record bibliographic corpus of GSD-III literature (Google Scholar/PubMed/Web of Science, 1959–2026)

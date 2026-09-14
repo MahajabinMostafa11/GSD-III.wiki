@@ -27,3 +27,4 @@ Renal function appears preserved in GSD-III specifically — a case where a syst
 - [GSD-I](GSD-I)
 - [GSD-IX](GSD-IX)
 - [GSD-III](GSD-III)
+- [Cohen 1979](Cohen-1979-Renal-Tubular-Acidosis-Associated-Glycogenosis)

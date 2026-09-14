@@ -34,3 +34,4 @@ Glycogen storage disease I (von Gierke disease, glucose-6-phosphatase deficiency
 ## See also
 
 - [GSD-III](GSD-III)
+- [Dunger 1984](Dunger-1984-Patterns-Growth-Hepatic-Glycogenoses)

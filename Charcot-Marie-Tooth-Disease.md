@@ -22,3 +22,4 @@ Charcot-Marie-Tooth disease is a hereditary peripheral neuropathy, mechanistical
 ## See also
 
 - [GSD-III](GSD-III)
+- [Singer 1984](Singer-1984-Varieties-Neuromuscular-Debrancher-Deficiency)

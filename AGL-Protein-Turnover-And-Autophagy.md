@@ -42,3 +42,4 @@ Connects to [Sweetat 2024](Small-Molecule-And-Repurposed-Drug-Therapies-For-GSD-
 - [GSD-II (Pompe Disease)](GSD-II-Pompe-Disease)
 - [GSD-V (McArdle Disease)](GSD-V-McArdle-Disease)
 - [GSD-III](GSD-III)
+- [Brown 1978](Brown-1978-Apparent-Activity-Vivo-Lysosomal-Pathway)

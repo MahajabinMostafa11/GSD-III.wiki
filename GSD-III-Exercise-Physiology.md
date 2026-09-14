@@ -47,3 +47,4 @@ Exercise intolerance in GSD-IIIa has a *dynamic*, exercise-triggered energy-supp
 - [GSD-III Cardiomyopathy Prevalence And Progression](GSD-III-Cardiomyopathy-Prevalence-And-Progression)
 - [High-Protein And Ketogenic Diets For GSD-III](High-Protein-And-Ketogenic-Diets-For-GSD-III)
 - [GSD-III](GSD-III)
+- [Lapidot 1989](Lapidot-1989-Glucose-Recycling-Production-Glycogenosis-Type-I)

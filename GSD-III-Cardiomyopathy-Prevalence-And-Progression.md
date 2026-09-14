@@ -49,3 +49,7 @@ This page is marked `hub: true`: several treatment, comorbidity, and case pages 
 - [GSD-I](GSD-I)
 - [GSD-IX](GSD-IX)
 - [GSD-III](GSD-III)
+- [Ben-David 1986](Ben-David-1986-Neuromuscular-Involvement)
+- [Moses 1989](Moses-1989-Cardiac-Involvement)
+- [Moses 1990](Moses-1990-Long-term-Outcome-Diseases)
+- [Matthews 1993](Matthews-1993-Cardiomyopathy)

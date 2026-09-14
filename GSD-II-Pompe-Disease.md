@@ -28,3 +28,4 @@ Glycogen storage disease II (Pompe disease, acid alpha-glucosidase/acid maltase 
 ## See also
 
 - [GSD-III](GSD-III)
+- [Boesel 1994](Boesel-1994-Hypotonic-Infant-Complete-Deficiencies-Acid)

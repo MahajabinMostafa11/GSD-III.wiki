@@ -44,3 +44,4 @@ A further angle on the same puzzle: why don't patients show the expected downstr
 
 - [Lipid Metabolism In GSD-III](Lipid-Metabolism-In-GSD-III)
 - [GSD-III](GSD-III)
+- [Janse 1985](Janse-1985-Debranching-Enzyme-Fibroblasts-Amniotic-Fluid)

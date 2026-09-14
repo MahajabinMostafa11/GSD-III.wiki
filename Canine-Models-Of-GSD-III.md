@@ -38,3 +38,4 @@ Dogs are this corpus's longest-studied spontaneous animal model of GSD-III, acro
 - [Small Molecule And Repurposed Drug Therapies For GSD-III](Small-Molecule-And-Repurposed-Drug-Therapies-For-GSD-III)
 - [Biomarker Glc4 In GSD-III](Biomarker-Glc4-In-GSD-III)
 - [GSD-III](GSD-III)
+- [Walvoort 1983](Walvoort-1983-Diseases-Animals-Their-Potential-Value)

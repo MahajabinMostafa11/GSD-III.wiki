@@ -43,3 +43,8 @@ Draws on the same subtype-genotype link documented in [AGL Genotype-Phenotype Co
 - [Mutation Exon3 17delAG Q6X](Mutation-Exon3-17delAG-Q6X)
 - [GSD-III Differential Diagnosis Pitfalls](GSD-III-Differential-Diagnosis-Pitfalls)
 - [GSD-III](GSD-III)
+- [Chayoth 1967](Chayoth-1967-Debrancher-Enzyme-Activity-Blood-Cells)
+- [Faed 1983](Faed-1983-Amylo-1-Glucosidase-Activity-Cultured-Cells)
+- [Mathieu 1986](Mathieu-1986-Possible-Prenatal-Diagnosis-Glycogenosis)
+- [Ding 1990](Ding-1990-Definitive-Prenatal-Diagnosis)
+- [Brown 1990](Brown-1990-Immunoblot-Analyses-Debranching-Enzyme-Different)

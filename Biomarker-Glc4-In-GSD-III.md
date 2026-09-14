@@ -39,3 +39,4 @@ Urinary glucose tetrasaccharide (Glc4), an established [GSD-II (Pompe disease)](
 - [Canine Models Of GSD-III](Canine-Models-Of-GSD-III)
 - [GSD-II (Pompe Disease)](GSD-II-Pompe-Disease)
 - [GSD-III](GSD-III)
+- [Lundblad 1978](Lundblad-1978-Glucose-containing-Oligosaccharides-Urine-II)

@@ -69,3 +69,5 @@ Across case reports, small series, two randomized trials, a national guideline, 
 - [GSD-III Exercise Physiology](GSD-III-Exercise-Physiology)
 - [Sannier 2011](Sannier-2011-Ketogenic-Diet-GSDIII-Cardiomyopathy)
 - [GSD-III](GSD-III)
+- [Burr 1982](Burr-1982-Reversal-Debrancher-Deficiency-Myopathy-Use)
+- [Slonim 1984](Slonim-1984-Myopathy-Growth-Failure-Debrancher-Enzyme)

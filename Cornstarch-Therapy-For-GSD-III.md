@@ -43,3 +43,7 @@ Complements [Clinical Trials In GSD-III](Clinical-Trials-In-GSD-III) (GLYDE is o
 - [Clinical Trials In GSD-III](Clinical-Trials-In-GSD-III)
 - [Continuous Glucose Monitoring In GSD-III](Continuous-Glucose-Monitoring-In-GSD-III)
 - [GSD-III](GSD-III)
+- [De Parscau 1986](De-Parscau-1986-Continuous-Nocturnal-Intragastric-Feeding-Glycogenosis)
+- [Van Teeffelen-Heithoff 1988](Van-Teeffelen-Heithoff-1988-Glycogen-Storage-Type-I-Type-III-Pyruvate-Carboxylase-Deficiency)
+- [Balistreri 1990](Balistreri-1990-Efficacy-Cornstarch-Therapy-Glycogen-storage)
+- [Ayub 1991](Ayub-1991-Diet-Therapy-Severe-Expression-Debrancher)

@@ -55,3 +55,8 @@ This is the molecular-mechanism substrate for [Cardiac And Muscle Involvement In
 - [AGL Protein Structure And Catalytic Mechanism](AGL-Protein-Structure-And-Catalytic-Mechanism)
 - [AGL Genotype-Phenotype Correlation](AGL-Genotype-Phenotype-Correlation)
 - [GSD-III](GSD-III)
+- [Brombacher 1964](Brombacher-1964-Adult)
+- [Field 1968](Field-1968-Studies-Limit-Dextrinosis-Genetic)
+- [Chibisov 1976](Chibisov-1976-Some-Cases)
+- [Popova 1976](Popova-1976-Liver-Metabolism-Glycogenosis)
+- [He 1987](He-1987-Debranching-Enzyme-Purification-Antibody-Characterization)

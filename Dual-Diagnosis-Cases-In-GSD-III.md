@@ -37,3 +37,4 @@ Each comparator disease above links to its own entity page carrying a verified M
 - [Costello Syndrome](Costello-Syndrome)
 - [Celiac Disease](Celiac-Disease)
 - [GSD-III](GSD-III)
+- [Boesel 1994](Boesel-1994-Hypotonic-Infant-Complete-Deficiencies-Acid)

@@ -26,3 +26,4 @@ Rare but documented ocular and CNS findings, spanning functional/reversible and 
 - [Dental And Craniofacial Findings In GSD-III](Dental-And-Craniofacial-Findings-In-GSD-III)
 - [Pulmonary Vascular Disease In GSD-III](Pulmonary-Vascular-Disease-In-GSD-III)
 - [GSD-III](GSD-III)
+- [Dinari 1987](Dinari-1987-Transient-Acute-Cortical-Blindness-Associated)
