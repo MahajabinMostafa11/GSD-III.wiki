@@ -8,7 +8,7 @@ tags: [hepatic, risk-stratification, monitoring]
 evidence: C
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-11
+updated: 2026-09-14
 ---
 
 # GSD-III Hepatic Risk Stratification And Monitoring
@@ -32,3 +32,4 @@ These thresholds complement the biomarker candidates on [GSD-III Other Candidate
 - [GSD-III Hepatic Adenoma And HCC Risk](GSD-III-Hepatic-Adenoma-And-HCC-Risk)
 - [GSD-III Other Candidate Biomarkers](GSD-III-Other-Candidate-Biomarkers)
 - [GSD-III](GSD-III)
+- [Chistova 1988](Chistova-1988-Hepatic-Form-Glycogenosis-Children)

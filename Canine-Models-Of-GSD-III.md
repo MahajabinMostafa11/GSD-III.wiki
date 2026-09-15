@@ -40,3 +40,6 @@ Dogs are this corpus's longest-studied spontaneous animal model of GSD-III, acro
 - [Biomarker Glc4 In GSD-III](Biomarker-Glc4-In-GSD-III)
 - [GSD-III](GSD-III)
 - [Walvoort 1983](Walvoort-1983-Diseases-Animals-Their-Potential-Value)
+- [Strande 1976 (clinical/pathological)](Strande-1976-Glycogenosis-In-The-Dog-Clinical-Pathological)
+- [Strande 1976 (enzyme studies)](Strande-1976-Glycogenosis-Type-III-Dog-Enzyme-Studies)
+- [Mochizuki 1977](Mochizuki-1977-Glycogen-Storage-Disease-Dogs-Uncertain-Subtype)

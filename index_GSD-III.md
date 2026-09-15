@@ -6,7 +6,7 @@ up: "[[Home_GSD-III]]"
 tags: [navigation, catalog]
 lifecycle: active
 sources: []
-updated: 2026-09-13
+updated: 2026-09-14
 ---
 
 # Index — GSD-III
@@ -443,6 +443,56 @@ Entity pages for other diseases cited in this corpus for differential diagnosis,
 
 ### Closeout straggler (found after batch 5)
 - [Campa 2020](Campa-2020-Longest-Ketogenic-Diet-Follow-Up) — 4-year continuous-ketosis case, the longest ketogenic-diet follow-up reported to date, normalized cardiac and hepatic parameters
+
+### Group B backfill — genuinely uncited papers, filtered subset
+255 corpus papers were never mentioned anywhere in this wiki at all (Group B, distinct from the "already cited inline elsewhere" Group A backfilled above). Cross-referencing Group B against every exclusion already documented on [Corpus Curation Pipeline](Corpus-Curation-Pipeline) (recall-imprecision/disease mismatches, unusable/contaminated abstracts, and papers too thin to synthesize) narrowed this to a 116-paper filtered subset genuinely worth a dedicated page; a further handful were found to be undocumented mismatches or too-thin during processing itself and were added to that page's exclusion lists instead of getting a page here. Being processed in batches of ~50, sorted by year; unlike the Group A pages above, these carry a `supports`/`related` edge only where the paper's own content genuinely fits an existing hub (there is no pre-existing citing sentence to verify against, since these were never cited before).
+
+#### Batch 1 (1961–1988, 45 pages)
+- [Pena 1961](Pena-1961-Limit-Dextrinosis-Case-Report) — functional and enzymatic diagnosis of a limit dextrinosis case
+- [Clement 1964](Clement-1964-Insulin-Hypersensitivity-Hypoglycemia) — Cori's type III glycogenosis hypoglycemia attributed to insulin hypersensitivity
+- [Limbeck 1965](Limbeck-1965-Double-Barrel-Glucagon-Test) — a two-stage glucagon test correlated with direct enzyme assay in limit dextrinosis
+- [Taricco Lavin 1965](Taricco-Lavin-1965-Forbes-Disease-Triiodothyronine-Trial) — Forbes' disease case with a therapeutic triiodothyronine trial
+- [Hsia 1970](Hsia-1970-Amylo-Glucosidase-Human-Fibroblasts) — amylo-1,6-glucosidase deficiency demonstrated in cultured human fibroblasts
+- [Vuust 1970](Vuust-1970-Forbes-Disease-Glycogenosis-Type-3) — Forbes' disease (glycogenosis type 3)
+- [Cholnoky 1970](Cholnoky-1970-Laboratory-Diagnosis-Limit-Dextrinosis) — assessability of laboratory tests in diagnosing limit dextrinosis
+- [Moe 1970](Moe-1970-Genetic-Studies-Glycogen-Storage-Disease-Type-3) — genetic studies in glycogen storage disease type 3
+- [Garatun-Tjeldsto 1971](Garatun-Tjeldsto-1971-Kinetics-Amylo-Glucosidase-Erythrocytes) — kinetics of amylo-1,6-glucosidase in human erythrocytes
+- [Sanna 1972](Sanna-1972-Hepatic-Glycogenosis-Cori-Disease-Signs) — hepatic glycogenosis without a confirmed enzyme deficiency, with Cori-disease-like signs
+- [Waaler 1972](Waaler-1972-GSD-III-And-Diabetes-Mellitus) — glycogen storage disease type III and diabetes mellitus
+- [Revenkova 1975](Revenkova-1975-Infantile-Glycogenosis-Case) — infantile case whose title names both glycogenosis 3 and Pompe's disease
+- [Strande 1976 (clinical/pathological)](Strande-1976-Glycogenosis-In-The-Dog-Clinical-Pathological) — four related German Shepherd dogs with generalized glycogenosis
+- [Strande 1976 (enzyme studies)](Strande-1976-Glycogenosis-Type-III-Dog-Enzyme-Studies) — confirms the canine disease as the biochemical equivalent of Cori's disease
+- [Porter 1977](Porter-1977-Portacaval-Shunt-Glycogen-Storage-Disease) — portacaval shunt as a historical surgical treatment for glycogen storage disease
+- [Mochizuki 1977](Mochizuki-1977-Glycogen-Storage-Disease-Dogs-Uncertain-Subtype) — a canine case whose own title marks the GSD subtype as uncertain
+- [Paris 1977](Paris-1977-Hepatic-Glycogenosis-3-Case-Report) — a case of hepatic glycogenosis type 3
+- [Gautier 1978](Gautier-1978-Myocardiopathies-Glycogenosis-Cohort) — cardiomyopathy across a 33-patient glycogenosis cohort, including 6 type III cases
+- [Palcoux 1979](Palcoux-1979-Glycogenosis-Type-III-Myocardiopathy) — glycogenosis type III myocardiopathy
+- [Rozenberg 1980](Rozenberg-1980-Forbes-Disease) — Forbes' disease
+- [Miyaji 1980](Miyaji-1980-Erythrocyte-Glycogen-Determination-Method) — an alkali-extraction method for determining erythrocyte glycogen concentration
+- [Chibisov 1982](Chibisov-1982-Hyperlipoproteinemia-Glycogenosis-Treatment) — hyperlipoproteinemia in glycogenosis and its treatment
+- [Lundblad 1983](Lundblad-1983-Urinary-Tetrasaccharide-Heterozygotes) — increased urinary glycogen-derived tetrasaccharide in GSD-II/GSD-III heterozygotes
+- [Pieniazek 1983](Pieniazek-1983-Debranching-Enzyme-Leukocytes-Erythrocyte-Glycogen) — debranching enzyme activity in leukocytes and erythrocyte glycogen content
+- [Nagamatsu 1983](Nagamatsu-1983-Glycogenosis-III-Peripheral-Nerve-Muscular-Hypertrophy) — adult case with peripheral nerve disorder and muscular hypertrophy
+- [Rhead 1983](Rhead-1983-Intraoral-Nighttime-Feeding-Attachment) — an intraoral nighttime feeding attachment for GSD types I and III
+- [Janick 1983](Janick-1983-Diet-Growth-Children-GSD-I-III) — diet and growth of children with GSD types I and III
+- [Takemura 1983](Takemura-1983-Adult-Onset-Type-III-Glycogenosis-Case) — a case of adult-onset type III glycogenosis
+- [Yedwab 1984](Yedwab-1984-Pregnancy-Amylo-Glucosidase-Deficiency) — pregnancy associated with amylo-1,6-glucosidase deficiency
+- [Sanders 1984](Sanders-1984-Teenager-Hepatic-Filling-Defect) — a teenager with a hepatic filling defect
+- [Mahoney 1984](Mahoney-1984-Diagnosing-Managing-Type-I-Type-III-GSD) — diagnosing and managing type I and type III glycogen storage diseases
+- [Howell 1984](Howell-1984-Cardiac-Involvement-GSD-III-Endomyocardial-Biopsy) — cardiac involvement in GSD-III characterized by endomyocardial biopsy
+- [Chamlian 1984](Chamlian-1984-Hepatic-Glycogen-Conformation-Chemical-Study) — chemical study of hepatic glycogen conformation in two glycogenosis cases
+- [Maruyama 1984](Maruyama-1984-Neuromuscular-Disorders-Cori-Forbes-Disease) — a study of neuromuscular disorders in type III glycogenosis
+- [Cornelio 1985](Cornelio-1985-Myopathies-Due-To-Enzyme-Deficiencies-Review) — myopathies due to enzyme deficiencies across glycogenoses and mitochondrial disorders
+- [Winterer 1985](Winterer-1985-Myopathy-Debrancher-Enzyme-Deficiency) — myopathy in debrancher enzyme deficiency
+- [Heyman 1985](Heyman-1985-Liver-Spleen-Scintigraphy-Glycogen-Storage-Disease) — liver-spleen scintigraphy findings across the hepatic glycogenoses
+- [Deckelbaum 1985](Deckelbaum-1985-C14-Glucose-Incorporation-Glycogen-Debranching) — [14C]glucose incorporation reveals an assay artifact in blood-derived GSD-III cells
+- [Watanabe 1986](Watanabe-1986-31P-NMR-Spectroscopy-Myopathies-Whole-Body-MR) — whole-body 31P-NMR spectroscopy applied to myopathies
+- [Okamoto 1986](Okamoto-1986-Adult-Type-III-Glycogenosis-Lobulated-Fibers) — an adult with type III glycogenosis and lobulated muscle fibers
+- [Martinez Matos 1987](Martinez-Matos-1987-Forbes-Cori-Disease-Reversible-Worsening) — reversible worsening in Forbes-Cori disease with a non-evolutive neuromuscular disorder
+- [Khubal'd 1987](Khubald-1987-Metabolic-Adaptation-Fasting-Glycogenosis-III-IV) — metabolic adaptation between feedings in children with glycogenosis types III and IV
+- [Greene 1987](Greene-1987-Cornstarch-Therapy-Type-III-GSD-Case) — cornstarch therapy improves growth and hepatic dysfunction in a GSD-III case
+- [Chistova 1988](Chistova-1988-Hepatic-Form-Glycogenosis-Children) — clinico-biochemical and morphological characteristics of hepatic glycogenosis in children
+- [Murase 1988](Murase-1988-31P-NMR-Case-Type-III-Glycogenosis) — 31P-NMR study of a case of type III glycogenosis
 
 ## Corpus & Methodology
 - [Publications GSD Corpus](Publications-GSD-Corpus) — 811-record bibliographic corpus of GSD-III literature (Google Scholar/PubMed/Web of Science, 1959–2026)

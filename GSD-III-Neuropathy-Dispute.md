@@ -52,3 +52,5 @@ Whether peripheral neuropathy is a real feature of GSD-III is actively disputed 
 - [Fournier 2016](Fournier-2016-Peripheral-Neuropathy-Absent)
 - [Zhi 2025](Zhi-2025-Demyelinating-Electrophysiological-Features)
 - [Zhao 2025](Zhao-2025-Guillain-Barre-Syndrome-Case-Report)
+- [Nagamatsu 1983](Nagamatsu-1983-Glycogenosis-III-Peripheral-Nerve-Muscular-Hypertrophy)
+- [Maruyama 1984](Maruyama-1984-Neuromuscular-Disorders-Cori-Forbes-Disease)

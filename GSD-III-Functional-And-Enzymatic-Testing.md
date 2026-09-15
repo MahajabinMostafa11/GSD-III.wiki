@@ -9,7 +9,7 @@ evidence: C
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-13
+updated: 2026-09-14
 ---
 
 # GSD-III Functional And Enzymatic Testing
@@ -52,3 +52,12 @@ Before genetic testing existed, GSD-III diagnosis and carrier detection relied o
 - [Brown 1990](Brown-1990-Immunoblot-Analyses-Debranching-Enzyme-Different)
 - [Roig 1990](Roig-1990-Skin-Biopsy-Findings-Glycogenosis-Biochemical)
 - [Baussan 1991](Baussan-1991-Biochemical-Diagnosis-Hepatic-Glycogen-Storage-Diseases-Years)
+- [Pena 1961](Pena-1961-Limit-Dextrinosis-Case-Report)
+- [Limbeck 1965](Limbeck-1965-Double-Barrel-Glucagon-Test)
+- [Hsia 1970](Hsia-1970-Amylo-Glucosidase-Human-Fibroblasts)
+- [Cholnoky 1970](Cholnoky-1970-Laboratory-Diagnosis-Limit-Dextrinosis)
+- [Garatun-Tjeldsto 1971](Garatun-Tjeldsto-1971-Kinetics-Amylo-Glucosidase-Erythrocytes)
+- [Miyaji 1980](Miyaji-1980-Erythrocyte-Glycogen-Determination-Method)
+- [Pieniazek 1983](Pieniazek-1983-Debranching-Enzyme-Leukocytes-Erythrocyte-Glycogen)
+- [Chamlian 1984](Chamlian-1984-Hepatic-Glycogen-Conformation-Chemical-Study)
+- [Deckelbaum 1985](Deckelbaum-1985-C14-Glucose-Incorporation-Glycogen-Debranching)

@@ -10,7 +10,7 @@ evidence: C
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-13
+updated: 2026-09-14
 ---
 
 # AGL Genotype-Phenotype Correlation
@@ -64,3 +64,6 @@ This page is marked `hub: true`: all 17 named-mutation entity pages carry `up:` 
 - [Yang 1991](Yang-1991-Adult-Mild-But-Complete-Absence)
 - [GSD-III Cardiomyopathy Prevalence And Progression](GSD-III-Cardiomyopathy-Prevalence-And-Progression)
 - [AGL Protein Structure And Catalytic Mechanism](AGL-Protein-Structure-And-Catalytic-Mechanism)
+- [Takemura 1983](Takemura-1983-Adult-Onset-Type-III-Glycogenosis-Case)
+- [Cornelio 1985](Cornelio-1985-Myopathies-Due-To-Enzyme-Deficiencies-Review)
+- [Winterer 1985](Winterer-1985-Myopathy-Debrancher-Enzyme-Deficiency)

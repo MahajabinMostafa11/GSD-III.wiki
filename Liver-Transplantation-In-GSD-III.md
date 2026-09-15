@@ -39,3 +39,4 @@ This corpus documents at least 7 liver transplants for GSD-III complications, ev
 - [Cirrhosis And Portal Hypertension In GSD-III](Cirrhosis-And-Portal-Hypertension-In-GSD-III)
 - [GSD-III Perioperative Management](GSD-III-Perioperative-Management)
 - [GSD-III](GSD-III)
+- [Porter 1977](Porter-1977-Portacaval-Shunt-Glycogen-Storage-Disease)

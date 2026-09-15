@@ -37,3 +37,4 @@ GSD-III's hyperlipidemia is not a single uniform phenomenon across hepatic GSD s
 - [GSD-VI](GSD-VI)
 - [GSD-IX](GSD-IX)
 - [GSD-III](GSD-III)
+- [Chibisov 1982](Chibisov-1982-Hyperlipoproteinemia-Glycogenosis-Treatment)

@@ -33,3 +33,5 @@ Several documented cases fall outside GSD-III's typical presentation pattern, ex
 - [GSD-III Neuropathy Dispute](GSD-III-Neuropathy-Dispute)
 - [GSD-III Cardiomyopathy Prevalence And Progression](GSD-III-Cardiomyopathy-Prevalence-And-Progression)
 - [GSD-III](GSD-III)
+- [Okamoto 1986](Okamoto-1986-Adult-Type-III-Glycogenosis-Lobulated-Fibers)
+- [Martinez Matos 1987](Martinez-Matos-1987-Forbes-Cori-Disease-Reversible-Worsening)

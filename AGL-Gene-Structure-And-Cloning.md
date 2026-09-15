@@ -68,3 +68,4 @@ This is the molecular-mechanism substrate for [Cardiac And Muscle Involvement In
 - [He 1987](He-1987-Debranching-Enzyme-Purification-Antibody-Characterization)
 - [Bao 1997 — 4529insA/Y1510X](Bao-1997-Nonsense-Mutation-Due-Single-Base)
 - [Bao 1997 — Polymorphic Markers](Bao-1997-Polymorphic-Markers-Debranching-Enzyme-Gene)
+- [Moe 1970](Moe-1970-Genetic-Studies-Glycogen-Storage-Disease-Type-3)

@@ -9,7 +9,7 @@ evidence: C
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-13
+updated: 2026-09-14
 ---
 
 # Glc4 (Urinary Tetraglucoside) As A GSD-III Biomarker
@@ -41,3 +41,4 @@ Urinary glucose tetrasaccharide (Glc4), an established [GSD-II (Pompe disease)](
 - [GSD-II (Pompe Disease)](GSD-II-Pompe-Disease)
 - [GSD-III](GSD-III)
 - [Lundblad 1978](Lundblad-1978-Glucose-containing-Oligosaccharides-Urine-II)
+- [Lundblad 1983](Lundblad-1983-Urinary-Tetrasaccharide-Heterozygotes)

@@ -41,3 +41,5 @@ Three further single-cohort or single-case findings, of the same evidentiary wei
 - [Growth And Growth Hormone In GSD-III](Growth-And-Growth-Hormone-In-GSD-III)
 - [GSD-III](GSD-III)
 - [Ishihara 1986](Ishihara-1986-Insular-Amyloid-Glycogenosis-Special-Reference)
+- [Clement 1964](Clement-1964-Insulin-Hypersensitivity-Hypoglycemia)
+- [Waaler 1972](Waaler-1972-GSD-III-And-Diabetes-Mellitus)

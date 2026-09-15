@@ -36,6 +36,7 @@ DOI: [10.1016/0009-8981(85)90326-2](https://doi.org/10.1016/0009-8981(85)90326-2
 ## See also
 
 - [GSD III Functional And Enzymatic Testing](GSD-III-Functional-And-Enzymatic-Testing)
+- [Hsia 1970](Hsia-1970-Amylo-Glucosidase-Human-Fibroblasts) — earlier precedent establishing fibroblasts as a debrancher-enzyme assay tissue
 - [Atherosclerosis Risk Dispute In GSD III](Atherosclerosis-Risk-Dispute-In-GSD-III)
 - [Publications GSD Corpus](Publications-GSD-Corpus)
 - [GSD-III](GSD-III)

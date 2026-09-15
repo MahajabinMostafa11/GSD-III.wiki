@@ -54,3 +54,6 @@ This page is marked `hub: true`: several treatment, comorbidity, and case pages 
 - [Moses 1989](Moses-1989-Cardiac-Involvement)
 - [Moses 1990](Moses-1990-Long-term-Outcome-Diseases)
 - [Matthews 1993](Matthews-1993-Cardiomyopathy)
+- [Gautier 1978](Gautier-1978-Myocardiopathies-Glycogenosis-Cohort)
+- [Palcoux 1979](Palcoux-1979-Glycogenosis-Type-III-Myocardiopathy)
+- [Howell 1984](Howell-1984-Cardiac-Involvement-GSD-III-Endomyocardial-Biopsy)

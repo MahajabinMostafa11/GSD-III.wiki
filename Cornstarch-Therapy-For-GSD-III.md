@@ -48,3 +48,6 @@ Complements [Clinical Trials In GSD-III](Clinical-Trials-In-GSD-III) (GLYDE is o
 - [Van Teeffelen-Heithoff 1988](Van-Teeffelen-Heithoff-1988-Glycogen-Storage-Type-I-Type-III-Pyruvate-Carboxylase-Deficiency)
 - [Balistreri 1990](Balistreri-1990-Efficacy-Cornstarch-Therapy-Glycogen-storage)
 - [Ayub 1991](Ayub-1991-Diet-Therapy-Severe-Expression-Debrancher)
+- [Rhead 1983](Rhead-1983-Intraoral-Nighttime-Feeding-Attachment)
+- [Khubal'd 1987](Khubald-1987-Metabolic-Adaptation-Fasting-Glycogenosis-III-IV)
+- [Greene 1987](Greene-1987-Cornstarch-Therapy-Type-III-GSD-Case)

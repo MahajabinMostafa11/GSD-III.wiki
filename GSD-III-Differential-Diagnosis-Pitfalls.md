@@ -51,3 +51,4 @@ Each comparator disease above links to its own entity page carrying a verified M
 - [Celiac Disease](Celiac-Disease)
 - [GSD-III](GSD-III)
 - [Singer 1984](Singer-1984-Varieties-Neuromuscular-Debrancher-Deficiency)
+- [Revenkova 1975](Revenkova-1975-Infantile-Glycogenosis-Case)

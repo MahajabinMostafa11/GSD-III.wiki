@@ -50,3 +50,4 @@ Growth retardation in GSD-III has at least two distinct mechanisms documented in
 - [Dunger 1982](Dunger-1982-Growth-Endocrine-Changes-Hepatic-Glycogenoses)
 - [Dunger 1984](Dunger-1984-Patterns-Growth-Hepatic-Glycogenoses)
 - [Maghnie 1986](Maghnie-1986-Difficult-hGH-Treatment)
+- [Janick 1983](Janick-1983-Diet-Growth-Children-GSD-I-III)

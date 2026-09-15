@@ -10,7 +10,7 @@ evidence: D
 hub: true
 lifecycle: candidate
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-13
+updated: 2026-09-14
 ---
 
 # Small-Molecule And Repurposed-Drug Therapies For GSD-III
@@ -46,3 +46,4 @@ At least eight genuinely distinct experimental strategies exist across this page
 - [AGL Protein Turnover And Autophagy](AGL-Protein-Turnover-And-Autophagy)
 - [GSD-II (Pompe Disease)](GSD-II-Pompe-Disease)
 - [GSD-III](GSD-III)
+- [Taricco Lavin 1965](Taricco-Lavin-1965-Forbes-Disease-Triiodothyronine-Trial)

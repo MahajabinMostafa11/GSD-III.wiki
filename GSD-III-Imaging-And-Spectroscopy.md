@@ -8,7 +8,7 @@ tags: [diagnosis, imaging]
 evidence: C
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-11
+updated: 2026-09-14
 ---
 
 # GSD-III Imaging And Spectroscopy
@@ -28,3 +28,6 @@ Non-invasive imaging and spectroscopy findings that distinguish GSD-III from oth
 - [GSD-III](GSD-III)
 - [Miller 1979](Miller-1979-Radiography-Diseases)
 - [Jehenson 1987](Jehenson-1987-Phosphorus-NMR-Spectroscopy-Muscular-Enzyme)
+- [Heyman 1985](Heyman-1985-Liver-Spleen-Scintigraphy-Glycogen-Storage-Disease)
+- [Watanabe 1986](Watanabe-1986-31P-NMR-Spectroscopy-Myopathies-Whole-Body-MR)
+- [Murase 1988](Murase-1988-31P-NMR-Case-Type-III-Glycogenosis)

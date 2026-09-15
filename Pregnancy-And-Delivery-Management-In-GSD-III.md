@@ -9,7 +9,7 @@ evidence: C
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-13
+updated: 2026-09-14
 ---
 
 # Pregnancy And Delivery Management In GSD-III
@@ -30,3 +30,4 @@ GSD-III patients generally have successful pregnancies without fertility issues,
 - [Reproductive Endocrinology In GSD-III](Reproductive-Endocrinology-In-GSD-III)
 - [Continuous Glucose Monitoring In GSD-III](Continuous-Glucose-Monitoring-In-GSD-III)
 - [GSD-III](GSD-III)
+- [Yedwab 1984](Yedwab-1984-Pregnancy-Amylo-Glucosidase-Deficiency)

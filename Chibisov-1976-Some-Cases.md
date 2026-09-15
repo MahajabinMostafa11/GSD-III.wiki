@@ -35,6 +35,7 @@ DOI: [10.1016/0009-8981(76)90250-3](https://doi.org/10.1016/0009-8981(76)90250-3
 
 ## See also
 - [Popova 1976 — Liver Glycogen Metabolism Disorder in Type III Glycogenosis](Popova-1976-Liver-Metabolism-Glycogenosis)
+- [Chibisov 1982](Chibisov-1982-Hyperlipoproteinemia-Glycogenosis-Treatment) — same lead author, later report on hyperlipoproteinemia treatment
 - [AGL Gene Structure And Cloning](AGL-Gene-Structure-And-Cloning)
 - [Publications GSD Corpus](Publications-GSD-Corpus)
 - [GSD-III](GSD-III)

@@ -25,3 +25,4 @@ A genuinely new complication category for this wiki, established by one detailed
 - [Ocular And CNS Findings In GSD-III](Ocular-And-CNS-Findings-In-GSD-III)
 - [GSD-III](GSD-III)
 - [Baccetti 1994](Baccetti-1994-Dental-Craniofacial-Findings-Child-Affected)
+- [Rhead 1983](Rhead-1983-Intraoral-Nighttime-Feeding-Attachment) — an intraoral dental prosthetic device for nocturnal feeding in GSD types I and III
