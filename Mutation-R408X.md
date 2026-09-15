@@ -17,11 +17,11 @@ updated: 2026-09-14
 
 ## Population and prevalence
 
-[Simonsen 2001](https://doi.org/10.1038/sj.ejhg.5200632) (PMID 11378828, *European Journal of Human Genetics*) found R408X homozygous in all 6 studied Faroese GSD-IIIa children, always on the same haplotype — a genuine founder pattern. The same mutation was also found on 2 of 100 chromosomes among 50 unrelated European/North American patients, showing it is not exclusively Faroese.
+[Simonsen 2001](Simonsen-2001-Molecular-Genetic-Basis-Prevalence-Faroe) (PMID 11378828, *European Journal of Human Genetics*) found R408X homozygous in all 6 studied Faroese GSD-IIIa children, always on the same haplotype — a genuine founder pattern. The same mutation was also found on 2 of 100 chromosomes among 50 unrelated European/North American patients, showing it is not exclusively Faroese.
 
 ## Recurrence, not single spread
 
-[Chan, Lee & Lam 2004](https://doi.org/10.1016/j.ymgme.2004.07.017) (PMID 15542399, *Molecular Genetics and Metabolism*) found R408X in one of 2 Hong Kong Chinese GSD-IIIa patients studied (the other carried a distinct novel 5bp deletion, 2715_2719delTCAGA in exon 22) — critically, 19-SNP intragenic haplotyping showed the Chinese R408X chromosome carries IVS16+8T/IVS23-21T, versus IVS16+8C/IVS23-21A on the Faroese founder chromosome — a **different haplotype** than the Faroese cases, proving the mutation arose independently at least twice rather than spreading from one ancestral founder. This directly corroborates [Simonsen 2001](https://doi.org/10.1038/sj.ejhg.5200632)'s original haplotype finding and extends the recurrence pattern documented across this gene (see [AGL Recurrent Mutations](AGL-Recurrent-Mutations)).
+[Chan, Lee & Lam 2004](Chan-2004-DNA-based-Subtyping-Mutation-Haplotype-AGL) (PMID 15542399, *Molecular Genetics and Metabolism*) found R408X in one of 2 Hong Kong Chinese GSD-IIIa patients studied (the other carried a distinct novel 5bp deletion, 2715_2719delTCAGA in exon 22) — critically, 19-SNP intragenic haplotyping showed the Chinese R408X chromosome carries IVS16+8T/IVS23-21T, versus IVS16+8C/IVS23-21A on the Faroese founder chromosome — a **different haplotype** than the Faroese cases, proving the mutation arose independently at least twice rather than spreading from one ancestral founder. This directly corroborates [Simonsen 2001](Simonsen-2001-Molecular-Genetic-Basis-Prevalence-Faroe)'s original haplotype finding and extends the recurrence pattern documented across this gene (see [AGL Recurrent Mutations](AGL-Recurrent-Mutations)).
 
 ## Prevalence estimate
 

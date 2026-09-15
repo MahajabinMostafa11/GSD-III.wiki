@@ -46,7 +46,7 @@ Taken together: this is the most plausible molecular explanation for why some AG
 
 ## Cross-species conservation
 
-**Chowdhary, Mata & Giulotto 2007** (*Gene*, [doi:10.1016/j.gene.2007.07.034](https://doi.org/10.1016/j.gene.2007.07.034), PMID 17905541) characterized the equine (horse) AGL gene — 69 kb, 35 exons, matching the human gene's exon count, with 5 tissue-dependent splicing variants encoding 2 protein isoforms. Explicitly framed around understanding Cori-Forbes disease, this shows the tissue-specific alternative-splicing mechanism is evolutionarily conserved, not a human-specific quirk.
+**[Chowdhary, Mata & Giulotto 2007](Chowdhary-2007-Equine-AGL-Gene-Structure)** (*Gene*, [doi:10.1016/j.gene.2007.07.034](https://doi.org/10.1016/j.gene.2007.07.034), PMID 17905541) characterized the equine (horse) AGL gene — 69 kb, 35 exons, matching the human gene's exon count, with 5 tissue-dependent splicing variants encoding 2 protein isoforms. Explicitly framed around understanding Cori-Forbes disease, this shows the tissue-specific alternative-splicing mechanism is evolutionarily conserved, not a human-specific quirk.
 
 ## Where this intersects with the project
 

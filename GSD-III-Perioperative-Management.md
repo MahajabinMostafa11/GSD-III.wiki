@@ -18,9 +18,9 @@ GSD-III's combination of hypoglycemia risk, delayed anesthetic recovery, and ble
 
 ## Case reports
 
-- **Tobias & Mohart 2002**: perioperative management of a 28-month-old undergoing cardiopulmonary bypass for atrial septal defect repair, framed around GSD-III's core perioperative risk triad — fasting/stress-induced hypoglycemia, hepatic dysfunction (with cirrhosis a risk by the third or fourth decade), and cardiomyopathy when muscle enzyme is also deficient — all three simultaneously in play during bypass.
+- **[Tobias & Mohart 2002](Tobias-2002-Perioperative-Management-Child-Undergoing-Cardiopulmonary)**: perioperative management of a 28-month-old undergoing cardiopulmonary bypass for atrial septal defect repair, framed around GSD-III's core perioperative risk triad — fasting/stress-induced hypoglycemia, hepatic dysfunction (with cirrhosis a risk by the third or fourth decade), and cardiomyopathy when muscle enzyme is also deficient — all three simultaneously in play during bypass.
 - **Valencia, Ochoa & Gómez 2015**: the largest perioperative case series in this corpus — GSD-III was the single most common inborn error of metabolism (7 of 19 pediatric patients, 37%) undergoing non-cardiac surgery at one Colombian center; anesthetic complications occurred only in the unrelated nonketotic-hyperglycinemia patients.
-- **Cekmen, Aykenar & Cekmen 2022** and **Çekmen, Haka & Cekmen 2025**: dental sedation and living-donor liver transplant cases respectively, reinforcing that even routine procedures require the same multidisciplinary glucose/airway/bleeding precautions as major surgery. The 2022 dental case adds a specific pharmacological point beyond glucose/airway vigilance — drug dosing in GSD-III must also account for an increased volume of distribution and decreased hepatic metabolic activity — and was further complicated by the patient's own unrelated egg/milk allergy, underscoring that perioperative planning has to absorb comorbidities incidental to the GSD-III diagnosis itself.
+- **[Cekmen, Aykenar & Cekmen 2022](Cekmen-2022-Dental-Anesthesia-Case-Report)** and **Çekmen, Haka & Cekmen 2025**: dental sedation and living-donor liver transplant cases respectively, reinforcing that even routine procedures require the same multidisciplinary glucose/airway/bleeding precautions as major surgery. The 2022 dental case adds a specific pharmacological point beyond glucose/airway vigilance — drug dosing in GSD-III must also account for an increased volume of distribution and decreased hepatic metabolic activity — and was further complicated by the patient's own unrelated egg/milk allergy, underscoring that perioperative planning has to absorb comorbidities incidental to the GSD-III diagnosis itself.
 
 ## A comorbidity case
 
@@ -28,7 +28,7 @@ GSD-III's combination of hypoglycemia risk, delayed anesthetic recovery, and ble
 
 ## Post-liver-transplant myopathy caveat
 
-**Liu 2025 and Pfeiffenberger 2024**, cited in more depth on [Liver Transplantation In GSD-III](Liver-Transplantation-In-GSD-III): two cases showing liver transplantation cures the hepatic disease without addressing — and possibly worsening — the myopathy this page's other cases manage perioperatively.
+**[Liu 2025](Liu-2025-Recurrence-Myopathy-After-Transplant) and [Pfeiffenberger 2024](Pfeiffenberger-2024-Myopathy-Exacerbation-After-Transplant)**, cited in more depth on [Liver Transplantation In GSD-III](Liver-Transplantation-In-GSD-III): two cases showing liver transplantation cures the hepatic disease without addressing — and possibly worsening — the myopathy this page's other cases manage perioperatively.
 
 ## See also
 

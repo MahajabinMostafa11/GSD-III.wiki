@@ -26,15 +26,15 @@ Growth retardation in GSD-III has at least two distinct mechanisms documented in
 ## Broader cohort data
 
 - **Tylki-Szymańska, Książyk & Lipiński 2020**: in a combined GSD-III/VI/IX adult cohort (16 patients) over 20 years, short stature was the single most frequent complication (5/16).
-- **De Araujo, De Tommaso & Costa 2026**: a 13-center Brazilian study (132 patients, 13 GSD-III) found short stature common across GSD-I/III/IX alike at admission (median height z-scores −2.06, −1.89, and −1.96 for types I, III, and IX respectively; median BMI z-scores above +1 in all three), but only GSD-IX showed statistically significant improvement in height (p=0.007) and BMI (p=0.020) z-scores with follow-up — GSD-III's growth impairment did not measurably improve with treatment in this cohort, even as cholesterol, triglycerides, lactate, and aminotransferases significantly improved with follow-up in types I and IX.
+- **[De Araujo, De Tommaso & Costa 2026](De-Araujo-2026-Brazil-Multicenter-Hepatic-GSD-Study)**: a 13-center Brazilian study (132 patients, 13 GSD-III) found short stature common across GSD-I/III/IX alike at admission (median height z-scores −2.06, −1.89, and −1.96 for types I, III, and IX respectively; median BMI z-scores above +1 in all three), but only GSD-IX showed statistically significant improvement in height (p=0.007) and BMI (p=0.020) z-scores with follow-up — GSD-III's growth impairment did not measurably improve with treatment in this cohort, even as cholesterol, triglycerides, lactate, and aminotransferases significantly improved with follow-up in types I and IX.
 
 ## A growth-hormone treatment complication
 
-**Maghnie, Marzani & Maggiore 1986**: a boy with both GSD-III and true growth hormone deficiency developed extreme blood lipid elevation when treated with substitutive hGH, resolving after discontinuation — the same distinction **Colao, Brunetti & Strisciuglio 2024** makes generally for insulin resistance: some endocrine complications in GSD-III may be treatment-driven rather than a direct consequence of the AGL mutation itself.
+**Maghnie, Marzani & Maggiore 1986**: a boy with both GSD-III and true growth hormone deficiency developed extreme blood lipid elevation when treated with substitutive hGH, resolving after discontinuation — the same distinction **[Colao, Brunetti & Strisciuglio 2024](Colao-2024-Endocrine-Involvement-Hepatic-GSD-Review)** makes generally for insulin resistance: some endocrine complications in GSD-III may be treatment-driven rather than a direct consequence of the AGL mutation itself.
 
 ## A distinct inheritance-linked case
 
-**Novelli et al. 2019**, cited in more depth on [Uniparental Isodisomy In GSD-III](Uniparental-Isodisomy-In-GSD-III): profound growth retardation (<3 SD) hypothesized to relate to imprinted-gene overexpression from the UPD event itself, rather than the AGL mutation alone — a distinct mechanism from the general short-stature observations above.
+**[Novelli et al. 2019](Novelli-2019-Uniparental-Isodisomy-Growth-Retardation)**, cited in more depth on [Uniparental Isodisomy In GSD-III](Uniparental-Isodisomy-In-GSD-III): profound growth retardation (<3 SD) hypothesized to relate to imprinted-gene overexpression from the UPD event itself, rather than the AGL mutation alone — a distinct mechanism from the general short-stature observations above.
 
 ## See also
 

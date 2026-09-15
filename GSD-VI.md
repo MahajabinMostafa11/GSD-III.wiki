@@ -18,7 +18,7 @@ Glycogen storage disease VI (liver glycogen phosphorylase deficiency) is a hepat
 
 ## Mentioned alongside GSD-III in this corpus
 
-- [GSD-III Differential Diagnosis Pitfalls](GSD-III-Differential-Diagnosis-Pitfalls): Ranganath & Jagadisan 2017 report a child initially suspected of GSD-III whose pathogenic PYGL mutation confirmed GSD-VI instead.
+- [GSD-III Differential Diagnosis Pitfalls](GSD-III-Differential-Diagnosis-Pitfalls): [Ranganath & Jagadisan 2017](Ranganath-2017-GSD-VI-PYGL-Misdiagnosis) report a child initially suspected of GSD-III whose pathogenic PYGL mutation confirmed GSD-VI instead.
 - [Growth And Growth Hormone In GSD-III](Growth-And-Growth-Hormone-In-GSD-III): Wu 2025 compares height-SDS predictors across GSD-I and GSD-III/VI/IX; Tylki-Szymańska 2020's combined GSD-III/VI/IX adult cohort found short stature its most frequent complication.
 - [Reproductive Endocrinology In GSD-III](Reproductive-Endocrinology-In-GSD-III): Lee & Leonard 1995 found polycystic ovaries in all females over age 5 across GSD I, III, VI, and IX.
 - [Lipid Metabolism In GSD-III](Lipid-Metabolism-In-GSD-III): Strokova 2019's 62-child cohort spans GSD-I/III/VI/IX.
