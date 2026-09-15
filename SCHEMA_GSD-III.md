@@ -116,7 +116,7 @@ Source material arrives in two possible depths, and both are first-class — nei
 
 ## Ontology Binding
 
-Disease and phenotype references are grounded in authoritative ontologies rather than free text — see [Ontology Binding Skill](../.claude/skills/ontology-binding/SKILL.md) for the operational rule; this section defines the frontmatter contract.
+Disease and phenotype references are grounded in authoritative ontologies rather than free text — see [Ontology Binding Skill](../../.claude/skills/ontology-binding/SKILL.md) for the operational rule; this section defines the frontmatter contract.
 
 **Required on the top-level disease entity page** — the page most other pages `up:`-reference (the page for the disease this wiki is about).
 
