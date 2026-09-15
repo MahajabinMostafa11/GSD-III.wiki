@@ -4,6 +4,12 @@ title: "Choi 2008 — First Adult GSD-IIIa Case Diagnosed in Korea, Presenting W
 description: "A 52-year-old Korean woman presenting with dyspnea, weakness, and hepatomegaly is diagnosed with GSD-IIIa via liver/muscle biopsy and DNA analysis — the first adult GSD-IIIa diagnosis reported in Korea."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.3350/kjhep.2008.14.2.219"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/2008_Kyeong Ok Kim_NoPMID.pdf"
+fulltext_url: "https://drive.google.com/file/d/1OSaKLXhK9cguevvhvhloctzu8Lg_9qUu/view"
+fulltext_sha256: "48825dc57275410b482b9684f19448ffaeca6644eb04fe838357a05dd8b74825"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "open-access"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[AGL-Mutation-Surveys-By-Region]]"

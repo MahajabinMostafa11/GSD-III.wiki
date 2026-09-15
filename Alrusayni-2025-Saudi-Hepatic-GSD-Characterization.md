@@ -4,6 +4,12 @@ title: "Alrusayni 2025 — Clinical and Molecular Characterization of Hepatic Gl
 description: "A 65-patient retrospective Saudi cohort finding GSD-III the second most common hepatic GSD subtype (20%), with 8 novel and 4 founder variants among 27 identified."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1371/journal.pone.0329008"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/Alrusayni-2025-Saudi-Hepatic-GSD-Characterization.pdf"
+fulltext_url: "https://drive.google.com/file/d/1kayXJhyvrokf5_e0KQWtPs-M68txD6JY/view"
+fulltext_sha256: "02191b2cc1ad9bf33107e0fcd0946053288d6003f75a90d47280e6e84d5544f0"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "open-access"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[AGL-Mutation-Surveys-By-Region]]"

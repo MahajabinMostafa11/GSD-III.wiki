@@ -4,6 +4,12 @@ title: "Bao 1996 — Exon 3 Mutations Distinguish GSD-IIIb from GSD-IIIa"
 description: "Exon 3 AGL mutations distinguish the muscle-sparing GSD-IIIb subtype from GSD-IIIa."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1172/JCI118799"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/1996_J Shen_NoPMID.pdf"
+fulltext_url: "https://drive.google.com/file/d/1UwNf8K9ZYY1TQUds7vhPid3zPLYhHJT8/view"
+fulltext_sha256: "b5ded1f8752f92a6119495ace01b175c26533f79f3161d4399e99119558a1850"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "open-access"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: ["[[AGL-Gene-Structure-And-Cloning]]", "[[AGL-Genotype-Phenotype-Correlation]]", "[[GSD-III-Cardiomyopathy-Prevalence-And-Progression]]"]

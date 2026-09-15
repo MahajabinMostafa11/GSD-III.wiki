@@ -4,6 +4,12 @@ title: "Chen 2025 — Cryo-EM Structure of Human Glycogen Debranching Enzyme Rev
 description: "The first cryo-EM structure of the actual human GDE enzyme, correlating disease-variant activity with structure to identify multiple distinct mechanisms by which mutations cause GSD-III."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1038/s41467-025-61077-6"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/2025_Huiyi Guan_NoPMID.pdf"
+fulltext_url: "https://drive.google.com/file/d/12GKAxVSFBHXlapOf8LCNsorPu6jcpZGj/view"
+fulltext_sha256: "9fced0e023c5c46ea66606ff0ec86454eb7a5b90b79ffcc2665d39c78fe2644b"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "nd-library"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[AGL-Protein-Structure-And-Catalytic-Mechanism]]"

@@ -4,6 +4,12 @@ title: "Deckelbaum 1985 — [14C]Glucose Incorporation Reveals Alpha-1,4-Bond-Sp
 description: "A detailed biochemical study using [14C]glucose incorporation into glycogen to characterize debranching-enzyme deficiency in leukocytes and fibroblasts, distinguishing incorporation into alpha-1,4 versus alpha-1,6 linkages."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1203/00006450-198501000-00009"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/1985_A Gutman_3918291.pdf"
+fulltext_url: "https://drive.google.com/file/d/15rs9_HEP4a_baQVVF3NA917CzxPG1lnb/view"
+fulltext_sha256: "421ced8c818036a6061ee296aa783e335aeee68ea46ea5f2da6d9df423ccbbb3"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "open-access"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[GSD-III-Functional-And-Enzymatic-Testing]]"

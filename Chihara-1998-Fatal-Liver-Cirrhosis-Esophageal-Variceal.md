@@ -4,6 +4,12 @@ title: "Chihara 1998 — Fatal Variceal Hemorrhage From Cirrhosis in a 45-Year-O
 description: "A 45-year-old GSD-IIIa woman died of esophageal variceal hemorrhage secondary to liver cirrhosis, with postmortem exam confirming glycogen excess in liver, heart, and skeletal muscle — evidence that GSD-IIIa liver disease can be fatal in adulthood."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.2169/internalmedicine.37.1055"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/1999_S Okuda_9932641.pdf"
+fulltext_url: "https://drive.google.com/file/d/1UPfNlASL1qsRaNNJw7vD2uIorNBbX1p-/view"
+fulltext_sha256: "da2648a7d9ad623c71a2805f0e2dfa6a97789c83cf4657219c552c7e79e26ec9"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "open-access"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: ["[[GSD-III-Hepatic-Adenoma-And-HCC-Risk]]", "[[Cirrhosis-And-Portal-Hypertension-In-GSD-III]]"]

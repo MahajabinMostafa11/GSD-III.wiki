@@ -4,6 +4,12 @@ title: "Fateen 2009 — Six Novel Egyptian AGL Mutations Include a 1.5kb Deletio
 description: "Five Egyptian GSD-III patients yield six novel AGL mutations, including a large 1525bp deletion (the second such large deletion ever described) and the missense mutation p.L620P, found in a patient with the rare transferase-deficient IIId subtype."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1515/CCLM.2009.281"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/2009_Yoriko Endo_NoPMID.pdf"
+fulltext_url: "https://drive.google.com/file/d/1sjip3rA-LS2KcfTt7QYgrwpo932Rr1ig/view"
+fulltext_sha256: "9d91301ba776ed82ae8dc41556476c8037700b9cd25a0895bc901a5d6cc6a37a"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "open-access"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: ["[[AGL-Genotype-Phenotype-Correlation]]", "[[Mutation-L620P]]", "[[Mutation-R1147G]]"]
