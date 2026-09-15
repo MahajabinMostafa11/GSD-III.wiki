@@ -9,7 +9,7 @@ evidence: D
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-14
+updated: 2026-09-15
 ---
 
 # GSD-III Atypical Presentations
@@ -31,6 +31,7 @@ Several documented cases fall outside GSD-III's typical presentation pattern, ex
 ## See also
 
 - [GSD-III Neuropathy Dispute](GSD-III-Neuropathy-Dispute)
+- [Hattori 1995 — Distal Dominant Myopathy Diagnosed as GSD-III](Hattori-1995-Distal-Myopathy-GSD-III-Differential)
 - [GSD-III Cardiomyopathy Prevalence And Progression](GSD-III-Cardiomyopathy-Prevalence-And-Progression)
 - [GSD-III](GSD-III)
 - [Okamoto 1986](Okamoto-1986-Adult-Type-III-Glycogenosis-Lobulated-Fibers)

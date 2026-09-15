@@ -23,7 +23,7 @@ Cardiac involvement in GSD-III consistently tracks with the GSD-IIIa/IIId (both-
 - **Brooks, Alleyne & Miller 1972** (PMID 4262699, *British Heart Journal*): one of the earliest reports in this corpus to document substantial cardiac involvement in GSD-III specifically, predating the Ben-David 1986 cohort below by over a decade; no abstract survives in this corpus, so no further clinical detail is recorded here.
 - **Ben-David, Moses & Wanderman 1986**: 16 patients, 15/16 had ECG or echo cardiomyopathy evidence.
 - **Moses, Wanderman & Frydman 1989**: 20 patients, 17/20 had subclinical cardiac involvement by ECG, but only 2/20 had cardiomegaly visible on plain X-ray — echo/ECG, not chest film, is the necessary screening tool.
-- **Odièvre & Labrune 1991**: in 18 patients, only echocardiography (not exam/ECG/enzymes) found cardiomyopathy, in 5/16 tested.
+- **[Odièvre & Labrune 1991](Odievre-1991-Cardiomyopathy-18-Patients-Echographic)**: in 18 patients, only echocardiography (not exam/ECG/enzymes) found cardiomyopathy, in 5/16 tested.
 - **Moses, Smit & Fernandes 1990**: a 5-center, 139-patient study found growth/liver size/hyperlipidemia improved with age while myopathy/cardiomyopathy incidence remained high — an early (1990), large-scale confirmation of the "hepatic improves, muscle/cardiac does not" pattern.
 - **[Wolf 1992](Wolf-1992-GSDIII-Biochemical-Myopathy-Cardiomyopathy)**: cardiomyopathy tracked precisely with tissue enzyme status — GSD-IIIb (n=3) none, GSD-IIIa/IIId (n=10) 6/10. **[Bao 1996](Bao-1996-AGL-Exon3-Mutations-GSDIIIb)** supplies the molecular basis for exactly this split: exon-3, codon-6 mutations (17delAG in 8/12, Q6X in 1/12 GSD-IIIb patients tested) mapped specifically to the muscle-sparing GSD-IIIb subtype and turned up in none of 31 GSD-IIIa patients, 2 GSD-IIId patients, or 28 controls — the genetic reason IIIb patients in Wolf's cohort had no cardiac disease at all.
 - **Matthews, Leonard & Carvalho 1993**: LV wall thickness abnormalities more common over age 20 — early confirmation of age-progression. CK levels showed **no** association with cardiac abnormalities in this cohort — an early dissociation between the muscle-enzyme biomarker and cardiac structural involvement that later, larger cohorts do not resolve.
@@ -46,6 +46,7 @@ This page is marked `hub: true`: several treatment, comorbidity, and case pages 
 ## See also
 
 - [Kobayashi 1992 — Myocardial Fibrosis and Cardiac Failure Case](Kobayashi-1992-Myocardial-Fibrosis-Cardiac-Failure-Case)
+- [Odièvre 1991 — Echocardiographic Study of 18 Patients](Odievre-1991-Cardiomyopathy-18-Patients-Echographic)
 - [Tsurui 1996 — Nine Cases of Debrancher Deficiency With Muscle Weakness](Tsurui-1996-Nine-Cases-Muscle-Weakness-Clinicobiochemical)
 - [GSD-III Cardiac Imaging And Arrhythmia Risk](GSD-III-Cardiac-Imaging-And-Arrhythmia-Risk)
 - [Cornstarch Therapy For GSD-III](Cornstarch-Therapy-For-GSD-III)

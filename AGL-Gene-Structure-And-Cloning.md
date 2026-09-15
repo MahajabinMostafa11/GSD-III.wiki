@@ -10,7 +10,7 @@ evidence: C
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-14
+updated: 2026-09-15
 ---
 
 # AGL Gene Structure And Cloning
@@ -55,6 +55,7 @@ This is the molecular-mechanism substrate for [Cardiac And Muscle Involvement In
 ## See also
 
 - [Elpeleg 1999 — Molecular Background of Glycogen Metabolism Disorders](Elpeleg-1999-Molecular-Background-Glycogen-Metabolism-Disorders)
+- [Yang-Feng 1992 — AGL Gene Assigned to Chromosome 1p21](Yang-Feng-1992-AGL-Chromosome-1p21-Assignment)
 - [Cheng 2007 — AGL Ubiquitination Links Cori Disease and Lafora Disease](Cheng-2007-AGL-Ubiquitination-Cori-Lafora)
 - [Enghild 1992](Enghild-1992-AGL-cDNA-Cloning)
 - [Dawson 1996](Dawson-1996-AGL-Gene-Structure)

@@ -10,7 +10,7 @@ evidence: C
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-14
+updated: 2026-09-15
 ---
 
 # AGL Genotype-Phenotype Correlation
@@ -52,6 +52,8 @@ This page is marked `hub: true`: all 17 named-mutation entity pages carry `up:` 
 ## See also
 
 - [Nonaka 2001 — Exon 11 Skipping Mutation, Fatal GSD-IIId](Nonaka-2001-Exon-11-Skipping-Mutation-GSDIIId-Fatal)
+- [Parini 2003 — Five Novel AGL Mutations in GSD-III Patients](Parini-2003-Five-Novel-AGL-Mutations)
+- [Yamanaka 1992 — Muscle Involvement in 19 Japanese Patients](Yamanaka-1992-Muscle-Involvement-19-Japanese-Patients)
 - [Al-Jbali 2011 — Consanguineous SNP Annotation (AGL/COL6A2)](Al-Jbali-2011-Consanguineous-SNP-Annotation-AGL-COL6A2)
 - [AGL Recurrent Mutations](AGL-Recurrent-Mutations)
 - [AGL Mutation Surveys By Region](AGL-Mutation-Surveys-By-Region)

@@ -8,7 +8,7 @@ tags: [AGL, mutation, genotype-phenotype, batch/2026-09-11-kg-rebuild]
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-13
+updated: 2026-09-15
 ---
 
 # IVS32-12A>G — Intron-32 Splice Variant AGL Mutation
@@ -36,6 +36,7 @@ A related citing page, [Hashimoto 1998 (gastric varix rupture case)](Hashimoto-1
 ## See also
 
 - [AGL Recurrent Mutations](AGL-Recurrent-Mutations)
+- [Chen 1999 — IVS32 Splice Mutation Without Exon-3 Mutation, GSD-IIIb](Chen-1999-IVS32-Splice-Site-No-Exon3-GSDIIIb)
 - [3964delT — Severe Early-Onset AGL Frameshift Mutation](Mutation-3964delT)
 - [R285X — AGL Mutation Recurrent Across Italy, Japan, and Korea](Mutation-R285X)
 - [Mutation Exon3 17delAG Q6X](Mutation-Exon3-17delAG-Q6X)

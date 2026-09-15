@@ -28,6 +28,8 @@ GSD-III's hyperlipidemia is not a single uniform phenomenon across hepatic GSD s
 
 **Li, Liao & Yu 2015**: transcriptome analysis in 2 siblings with compound heterozygous AGL mutations found altered expression of PPAR-signaling and fatty-acid-biosynthesis genes — direct molecular evidence that hyperlipidemia is an *intrinsic* consequence of AGL loss at the gene-expression level, not solely a downstream metabolic effect of impaired glycogenolysis.
 
+**Therond, Legrand & Motta 1996** (PMID 8611649, "Alterations in erythrocyte membrane fluidity and fatty acid composition in glycogen storage disease," *Biochimica et Biophysica Acta*): hepatic GSDs' severe dyslipidaemia is associated with reduced erythrocyte membrane fluidity — a cell-membrane-level consequence of GSD dyslipidemia distinct from the serum-lipoprotein signatures documented above, and notable because reduced erythrocyte membrane fluidity is independently associated with ischaemic cardiovascular disease, relevant to the cardiovascular-risk question this page already raises via Bernier 2008.
+
 ## See also
 
 - [Li 2014 — Inherent Lipid Metabolic Dysfunction in GSD-IIIa](Li-2014-Inherent-Lipid-Metabolic-Dysfunction-GSDIIIa)

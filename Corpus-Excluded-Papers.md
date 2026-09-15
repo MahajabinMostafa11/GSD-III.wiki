@@ -13,13 +13,13 @@ updated: 2026-09-15
 
 # Corpus Excluded Papers
 
-This page catalogs every corpus paper reviewed while backfilling this wiki's `source-summary` coverage and found **not** to warrant a dedicated page — 234 papers across three distinct exclusion reasons. It is the detail page behind [Corpus Curation Pipeline](Corpus-Curation-Pipeline)'s narrative discussion of the same material; that page keeps the methodology (why these categories exist, how they differ from `needs_review`/`corpus_excluded`), this page keeps the per-paper catalog.
+This page catalogs every corpus paper reviewed while backfilling this wiki's `source-summary` coverage and found **not** to warrant a dedicated page — 239 papers across three distinct exclusion reasons. It is the detail page behind [Corpus Curation Pipeline](Corpus-Curation-Pipeline)'s narrative discussion of the same material; that page keeps the methodology (why these categories exist, how they differ from `needs_review`/`corpus_excluded`), this page keeps the per-paper catalog.
 
 **No `evidence:` grade on this page**, for the same reason as its parent: this is a record of what was excluded and why, not a clinical or mechanistic claim about GSD-III.
 
 **Identification caveat.** Most entries below were triaged by author/year and title during narrative review, before this wiki began routinely recording PMIDs for excluded records — a PMID is given only where it was captured at triage time (mostly the entries added during the 2026-09-14 Group B filtered-subset pass). Absence of a PMID here does not mean the record is unidentifiable, only that this page does not assert one without having actually recorded it — treat the author/year/title as the citation of record for those rows. Rows whose reason ends "(reason shared with the grouped entries around it in the source discussion)" were originally discussed as a named group sharing one collective reason on Corpus Curation Pipeline; each member is listed separately here for lookup but the reason text is the group's, not independently re-derived per paper.
 
-## Disease or subtype mismatch (67 papers)
+## Disease or subtype mismatch (68 papers)
 
 The record is not about GSD-III at all — a different GSD subtype, an unrelated disease, or a keyword/acronym collision (e.g. "GSD" meaning grain-size distribution or gallstone disease) pulled it into a keyword-driven search.
 
@@ -27,7 +27,7 @@ The record is not about GSD-III at all — a different GSD subtype, an unrelated
 |---|---|---|
 | Nelson 1984 | 16663417 | a maize/plant-biology paper about a homologous debranching-enzyme deficiency in corn, matched on "debranching enzyme deficiency" with no connection to the human disease |
 | Lange 1980 | 6251055 | a GSD type Ib mechanism paper that used a GSD-III patient's tissue only as one of three comparison specimens |
-| Cocjin 1994 | — | about GSD type IV, not III |
+| Cocjin 1994 | 8285839 | about GSD type IV, not III |
 | Terribile et al. 2013 | — | a soil-science paper about mountain-ecosystem geochemistry — "GSD" here means "grain-size distribution," an acronym collision with no relation whatsoever to glycogen storage disease |
 | Sasse, Dietl & Riede 1977 | 200216 | a toxicology paper inducing reactive glycogen accumulation in *normal* mouse liver via fructose overload — matched on "glycogenosis" but about a diet-induced phenomenon in healthy animals, not the AGL-deficiency disease |
 | Miao et al. 2022 | — | a cucumber genome-wide association study whose stem-diameter gene loci are labeled "gSD1.1" etc. — another acronym collision, like Terribile 2013 |
@@ -80,17 +80,18 @@ The record is not about GSD-III at all — a different GSD subtype, an unrelated
 | Taylor, Chinnery & Turnbull | — | a general metabolic-myopathies handbook chapter |
 | Shin | — | a general GSD classification review |
 | Mundy & Lee | — | a general GSD-I/III/V review, redundant with GeneReviews-level content already cited |
-| Boes, Lynch & Chapin | — | adult polyglucosan body disease/GBE deficiency, despite a "Glycogen Storage Disease Type III" keyword tag |
+| Boes, Lynch & Chapin | 14755501 | adult polyglucosan body disease/GBE deficiency, despite a "Glycogen Storage Disease Type III" keyword tag |
 | Giuffrè, Parini & Rizzuti | — | GSD **type IV**, not III |
 | Ozer, Aksu & Uclar | — | Fanconi-Bickel syndrome, GSD type XI/SLC2A2 |
 | Raben, Plotz & Byrne | — | Pompe disease, GSD type II |
 | Moses, S.W. | — | a GSD type 1 historical review |
-| Ward, Kinde & Rush | — | glycogen branching-enzyme deficiency in Quarter Horse foals — a different enzyme, gene, and species entirely |
+| Ward, Kinde & Rush | 11817063 | glycogen branching-enzyme deficiency in Quarter Horse foals — a different enzyme, gene, and species entirely |
 | Toda, Yoshimuta & Kawano | — | an elderly patient with a cardiac glycogen-storage phenotype whose own debranching-enzyme activity from skeletal muscle was measured as *normal*, while acid maltase — the GSD-II enzyme — was slightly low; the paper's own authors state "the GSD type remains unknown," so this wiki does not classify this case as GSD-III… |
 | Lacson, Spriggs & Dilling 1999 | 10563485 | PMID 10563485, "Long-term survival and normal cognitive development in infantile phosphofructokinase-1 deficiency" — PFK-1 deficiency is GSD **type VII**, a different enzyme and gene from AGL-deficient GSD-III entirely |
 | Landolt 1975 | 173142 | PMID 173142, "Ultrastructure of human sella tumors" — a pituitary-tumor histopathology paper with no textual connection whatsoever to glycogen storage disease; an acronym or corpus-assembly collision like Terribile 2013, not a GSD-III paper at all |
 | Kalbitzer & Rossler 1978 | 213672 | PMID 213672, "Special problems in hypophyseal tumors. 7 selected observations II" — another pituitary/sella-tumor paper with no textual connection to glycogen storage disease, the same collision pattern as Landolt 1975, and coincidentally on the identical anatomical subject |
 | Li, Sun & Li 2022 | 35462462 | PMID 35462462, "Cut-off values of neonatal lysosomal storage disease-related enzymes detected by tandem mass spectrometry" — a neonatal screening panel for **lysosomal** storage diseases (GSD **type II**/Pompe, Fabry, MPS-I, Krabbe, Niemann-Pick, Gaucher); AGL-deficient GSD-III is not a lysosomal disorder and has no… |
+| Willemsen, Van Noorden & Zondervan 1993 | 8256296 | "Synthesis and in situ localization of lysosomal alpha-glucosidase in muscle of an unusual variant of glycogen storage disease type II" — entirely about an unusual low-residual-activity GSD-**II** (Pompe) variant; no AGL/debranching-enzyme content, matched only on the shared "glycogen storage disease" phrase |
 | American Association of Neuromuscular & Electrodiagnostic Medicine | — | Late-onset Pompe disease diagnostic criteria (GSD-II, not GSD-III) |
 
 ## Unusable abstract (contamination, truncation, or duplicate) (44 papers)
@@ -100,8 +101,8 @@ The record is genuinely indexed as GSD-III, but its stored `abstract` field is c
 | Paper | PMID | What it is / why excluded |
 |---|---|---|
 | Kuroda, Akazawa & Kojo 1997 | 9076400 | "Specific heart muscle disease associated with glycogen storage disease type III," *European Heart Journal*, PMID 9076400 |
-| Kurita, Yamada & Osawa 1995 | — | "Markedly elevated serum transaminases in glycogen storage disease type III," *Journal of Pediatric Gastroenterology and Nutrition*, PMID 21464753 (reason shared with the grouped entries around it in the source discussion) |
-| Bhatti & Parry 2006 | — | "Markedly elevated serum transaminases in glycogen storage disease type III," *Journal of Pediatric Gastroenterology and Nutrition*, PMID 21464753 (reason shared with the grouped entries around it in the source discussion) |
+| Kurita, Yamada & Osawa 1995 | 7572606 | "Markedly elevated serum transaminases in glycogen storage disease type III," *Journal of Pediatric Gastroenterology and Nutrition*, PMID 21464753 (reason shared with the grouped entries around it in the source discussion) |
+| Bhatti & Parry 2006 | 16638043 | "Markedly elevated serum transaminases in glycogen storage disease type III," *Journal of Pediatric Gastroenterology and Nutrition*, PMID 21464753 (reason shared with the grouped entries around it in the source discussion) |
 | Finegold, Galambos & Karwowski 2011 | 21464753 | "Markedly elevated serum transaminases in glycogen storage disease type III," *Journal of Pediatric Gastroenterology and Nutrition*, PMID 21464753 |
 | Huijmans, Van Diggelen & Huijmans 1998 | 9700608 | "Glycogen storage disease type III with diagnosis complicated by gluten-sensitive enteropathy," *Journal of Inherited Metabolic Disease*, PMID 9700608 |
 | Maggiore, Minen & Martelossi 2012 | 21691223 | "Delayed diagnosis of glycogen storage disease type III," *Journal of Pediatric Gastroenterology and Nutrition*, PMID 21691223 |
@@ -129,7 +130,7 @@ The record is genuinely indexed as GSD-III, but its stored `abstract` field is c
 | record [412] | — | ("Hepatic and neuromuscular forms of glycogenosis type III: nine mutations in AGL," authors truncated to Lucchiari/Filocamo) is now confirmed identical to the complete |
 | record [491] | 16705713 | (Toscano, Melis & Salani 2006, *Human Mutation*, PMID 16705713, cited on [AGL Genotype-Phenotype Correlation](AGL-Genotype-Phenotype-Correlation)) |
 | record [493] | — | (Vorgerd, Endo & Horinishi, "Molecular analysis of the AGL gene... from Germany, Canada, Afghanistan, Iran, and...") is the identical study to the already-cited Odawara, Endo & Aoyama 2006 on that same page — same 9 patients, same 5 countries, same 6 novel plus 3 known mutations, indexed under a different author-name… |
-| records [585] and [586] | — | ("Myogenic hyperuricemia," *New England Journal of Medicine*, 1987, vol 317 pp75-80) are the identical study — same 2 GSD-III/1 GSD-V/1 GSD-VII patient design, same exact exercise/bed-rest purine-metabolite findings, word-for-word matching abstracts — indexed under two entirely different author lists… |
+| records [585] and [586] | 3473284 | ("Myogenic hyperuricemia," *New England Journal of Medicine*, 1987, vol 317 pp75-80) are the identical study — same 2 GSD-III/1 GSD-V/1 GSD-VII patient design, same exact exercise/bed-rest purine-metabolite findings, word-for-word matching abstracts — indexed under two entirely different author lists… |
 | record [664] | — | (Williams & Field, "Studies in glycogen storage disease: III. Limit dextrinosis: a genetic study," *Journal of Pediatrics*) describes the same tissue-variable heterozygote-expression finding, in the same journal, as the already-cited Field & Williams 1968 on [AGL Gene Structure And… |
 | Record [666] | — | (Amiri, Özand & Tokatli, "Biochemical investigation of an unusual case of glycogenosis") describes the same unusual combined muscle-limit-dextrinosis-plus-liver-G6Pase-defect case, with the same three authors reordered, as the already-cited Tokatli, Ozand & Amiri 1967 on that same page |
 | Record [583] | — | (Ullrich, Schmidt & Van Teeffelen-Heithoff, "GSD type I and III and pyruvate carboxylase deficiency: results of long-term treatment with uncooked cornstarch") is the same underlying study as the already-cited Van Teeffelen-Heithoff, Schmidt & Ullrich 1988 on [High-Protein And Ketogenic Diets For… |
@@ -144,7 +145,7 @@ The record is genuinely indexed as GSD-III, but its stored `abstract` field is c
 | record [533] ("Silver-Russell syndrome and ring chromosome 7") | — | Carries identical stored abstract text beginning "EDITOR—Deficiency of phosphorylase kinase (Phk)...", verbatim, unrelated to this record's actual title/subject — a batch-scraping error affecting 8 Journal of Medical Genetics letters-to-the-editor from the same era; not usable as evidence for anything |
 | record [534] ("...STAT6... atopic asthma") | — | Carries identical stored abstract text beginning "EDITOR—Deficiency of phosphorylase kinase (Phk)...", verbatim, unrelated to this record's actual title/subject — a batch-scraping error affecting 8 Journal of Medical Genetics letters-to-the-editor from the same era; not usable as evidence for anything |
 
-## Too thin to synthesize (123 papers)
+## Too thin to synthesize (127 papers)
 
 The record is genuinely, correctly about GSD-III, but GSD-III is such a minor or incidental part of the paper (a single comparator patient, a passing mention in a multi-disease review, or an abstract truncated before any GSD-III-specific content) that no single-paper claim can honestly be extracted.
 
@@ -155,7 +156,7 @@ The record is genuinely, correctly about GSD-III, but GSD-III is such a minor or
 | Boudjemline et al. 2008 | — | a short French-language editorial on the general need for pediatric-adult collaboration in managing hepatic GSDs, with no GSD-III-specific data |
 | Labrune et al. 2003 | — | hemostatic-protein hyperproteinemia in GSD-Ia, with 1 of 15 hepatic-adenoma patients having GSD-III, used only as part of a comparison group |
 | Benke, Gold & Benke 1978 | 273863 | uric acid metabolism in GSD-I therapy, where the single GSD-III patient served only as a control comparator, not a subject of the study's own findings |
-| Van Gennip, Yilmazer & Van Gennip 2002 | — | a Turkish consanguineous family with phenylketonuria co-occurring with GSD-III in different siblings — a coincidental double-diagnosis case, not a mechanistic link between the two conditions |
+| Van Gennip, Yilmazer & Van Gennip 2002 | 11859869 | a Turkish consanguineous family with phenylketonuria co-occurring with GSD-III in different siblings — a coincidental double-diagnosis case, not a mechanistic link between the two conditions |
 | Hoek, Potgieter & Oosthuysen 1984 | 6320474 | a single South African pediatric case with standard enzymatic confirmation, no novel finding |
 | Levin, Chayoth & Moses 1968 | 5236010 | 30 cases in Israel with the one-sentence finding that none had muscular involvement — thin, and this wiki cannot verify whether "type 3" in this 1968 paper maps cleanly to the modern IIIa/IIIb/IIId nomenclature |
 | Nada, Rashed & Fahmy 2025 | — | an Egyptian metabolic-myopathy cohort of 125 patients in which only 1 had confirmed debrancher-enzyme deficiency, the rest being Pompe disease or other conditions |
@@ -193,23 +194,23 @@ The record is genuinely, correctly about GSD-III, but GSD-III is such a minor or
 | Chen, M. | — | a general glycogen-biology book chapter, truncated |
 | Koshy, Ramaswamy & Correa | — | a 17-patient Indian GSD cohort, truncated before its subtype-specific breakdown |
 | Walsh | — | a general metabolic-myopathies review, truncated |
-| Kamolsilp | — | a 3-case Thai hospital experience without a clear GSD-III-specific breakdown |
-| Abdel-Ghaffar, Abdel-Rasheed & Amin | — | an essential-fatty-acid-status study across several chronic liver diseases in which GSD-III is one unbroken-out condition among many |
+| Kamolsilp | 16858972 | a 3-case Thai hospital experience without a clear GSD-III-specific breakdown |
+| Abdel-Ghaffar, Abdel-Rasheed & Amin | 15562734 | an essential-fatty-acid-status study across several chronic liver diseases in which GSD-III is one unbroken-out condition among many |
 | Saraiva | — | a progressive-diaphyseal-dysplasia editorial, unrelated to its stored PHK-deficiency abstract text — see the eight-record contamination cluster above |
 | Sahin, Güngör & Rettwitz-Volk | — | infantile PHK deficiency, GSD type IX, a fatal case unrelated to GSD-III |
 | Darras & Friedman | — | a general metabolic-myopathies review |
-| Kondo, Sato & Mori | — | a Japanese case ultimately diagnosed as nemaline myopathy, not GSD-III, after GSD-III was considered and excluded in differential diagnosis |
+| Kondo, Sato & Mori | 8797213 | a Japanese case ultimately diagnosed as nemaline myopathy, not GSD-III, after GSD-III was considered and excluded in differential diagnosis |
 | Kırış, Özdoğan & Avsar | — | a Turkish case report, truncated before its diagnostic details |
 | Kasturi, Amin & Ajmera | — | an Indian case report of predominantly hepatic GSD-III, with no data beyond the presenting complaint |
-| De Barsy | — | a general metabolic-myopathies review |
+| De Barsy | 1303789 | a general metabolic-myopathies review |
 | Syrota, Jehenson & Labrune | — | a 13C-NMR case ultimately diagnosed as GSD **type VI**, not III |
 | Lewis, Vora & Haller | — | a muscle phosphofructokinase-deficiency, GSD type VII, oxidative-metabolism study |
 | Chen, Y.T. | — | a GSD type I kidney-involvement review |
-| Kono & Tarui | — | a general muscle-glycogenosis review focused on GSD type V |
-| Kurnit, Neve & Ignacio | — | a phosphorylase-gene cloning study primarily about GSD type VI |
+| Kono & Tarui | 2402067 | a general muscle-glycogenosis review focused on GSD type V |
+| Kurnit, Neve & Ignacio | 3509980 | a phosphorylase-gene cloning study primarily about GSD type VI |
 | Fernandes, Willems & Berger | — | a phosphorylase-kinase-deficiency, GSD type IX, natural-history study |
-| Buhrdel, Bohme & Stach | — | a general childhood-hypoglycemia study spanning several GSD types with no GSD-III-specific breakdown |
-| Babiker, Karrar & Hawass | — | a Saudi pediatric liver-ultrasound study in which GSD-III is one of several conditions, not individually analyzed |
+| Buhrdel, Bohme & Stach | 2287156 | a general childhood-hypoglycemia study spanning several GSD types with no GSD-III-specific breakdown |
+| Babiker, Karrar & Hawass | 3322832 | a Saudi pediatric liver-ultrasound study in which GSD-III is one of several conditions, not individually analyzed |
 | Kohlschütter & Hausdorf | — | a general infant-cardiomyopathy-genetics survey |
 | De Vivo & Dimauro | — | a general CNS-glycogen-biology chapter |
 | Miranda, Mongini & Dimauro | — | a general hereditary-metabolic-myopathies chapter |
@@ -223,7 +224,7 @@ The record is genuinely, correctly about GSD-III, but GSD-III is such a minor or
 | Le Roux, Chung & Sim | — | an acupuncture paper — see the contamination note above |
 | Hains, Pannall & Bourne | — | McArdle disease, GSD type V |
 | Schaub 1975/1979 | 392211 (1979 only; the 1975 record's PMID was not captured at triage time) | two general metabolic-myopathy/liver-storage-disease reviews |
-| Hubner & Pongratz | — | a general metabolic-myopathy morphology review |
+| Hubner & Pongratz | 6384764 | a general metabolic-myopathy morphology review |
 | Farmer | 6817693 | a general neuromuscular-GSD laboratory-diagnosis review |
 | Impero, Harrison & Nelson | — | a cystic fibrosis salivary-factor study that uses glycogen debranching enzyme only as an assay reagent, with no connection to GSD-III as a disease |
 | Rozenfel'd & Popova | 7011274 | a general glycogenoses differential-diagnosis review |
@@ -273,6 +274,10 @@ The record is genuinely, correctly about GSD-III, but GSD-III is such a minor or
 | Greene 1982 | 6763342 | PMID 6763342, "Glycogen storage disease," *Seminars in Liver Disease* — no abstract, single-author, maximally generic title indicating a broad review chapter rather than novel findings |
 | Dimauro & Rowland 1983 | 6337394 | PMID 6337394, "Glycogen-storage diseases of muscle: genetic problems," *Research Publications - Association for Research in Nervous and Mental Disease* — no abstract; a broad muscle-GSD review chapter spanning genetic problems generally, not GSD-III-specific by title |
 | Schaub 1984 | 6090889 | PMID 6090889, "[Metabolic myopathies in childhood. A review in summarized form]," *Monatsschrift Kinderheilkunde* — a third, distinct Schaub general-review record beyond the already-catalogued "Schaub 1975/1979" pair; summarizes glycogen, glycolysis, carnitine, and respiratory-chain myopathies broadly with no GSD-III-specific breakdown |
+| Wilson & Hobbs 1993 | 8273352 | PMID 8273352, "Cocaine toxicity in glycogen storage disease," *The Western Journal of Medicine* — no abstract; the title suggests a single interaction/complication case, but with no body text to verify the finding or confirm the specific GSD subtype involved |
+| Isogai & Shimizu 1993 | 8331805 | PMID 8331805, "[Heart failure due to metabolic heart disorders]," *Nihon Rinsho* — a general specific-heart-muscle-disease review classifying myocardial disorders into four broad metabolic categories, with no GSD-III-specific breakdown evident |
+| Phillip, Bashan & Moses 1987 | 3121476 | PMID 3121476, "[Nutritional therapy of glycogen storage disease types I and III]," *Harefuah* — no abstract; a general nutritional-therapy discussion spanning both GSD-I and GSD-III with no GSD-III-specific data isolated in the title |
+| Hubald, Buhrdel & Bohme 1987 | 3481641 | PMID 3481641, "[Metabolic adaptation in the fasting test in children with glycogenoses types III and IV]," *Kinderarztliche Praxis* — no abstract; same Buhrdel/Bohme research group as the already-excluded general childhood-hypoglycemia study, this one spanning both GSD-III and GSD-IV with no subtype-specific data isolated in the title |
 
 ## See also
 

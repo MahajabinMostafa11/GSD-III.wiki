@@ -9,7 +9,7 @@ evidence: D
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-13
+updated: 2026-09-15
 ---
 
 # Cirrhosis And Portal Hypertension In GSD-III
@@ -37,6 +37,7 @@ A separate molecular case report, [Hashimoto 1998's IVS32 splice-site paper](Has
 ## See also
 
 - [GSD-III Hepatic Adenoma And HCC Risk](GSD-III-Hepatic-Adenoma-And-HCC-Risk)
+- [Markowitz 1993 — Cirrhosis and Portal Hypertension Case](Markowitz-1993-Cirrhosis-Portal-Hypertension-Case)
 - [Liver Transplantation In GSD-III](Liver-Transplantation-In-GSD-III)
 - [GSD-III](GSD-III)
 - [Fellows 1983](Fellows-1983-Glycogenosis-Presenting-Liver-Adults-Atypical)

@@ -47,4 +47,5 @@ DOI: [10.1111/j.1399-3046.2007.00803.x](https://doi.org/10.1111/j.1399-3046.2007
 - [GSD-I](GSD-I)
 - [GSD-IV](GSD-IV)
 - [GSD-III](GSD-III)
+- [Wolfsdorf 2003 — Liver Size Decreases During Puberty in GSD III](Wolfsdorf-2003-Glycogen-Storage-Diseases-Puberty-Liver)
 - [GSD-III Hepatic Adenoma And HCC Risk](GSD-III-Hepatic-Adenoma-And-HCC-Risk)

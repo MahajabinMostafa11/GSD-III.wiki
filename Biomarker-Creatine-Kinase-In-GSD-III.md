@@ -8,7 +8,7 @@ tags: [diagnosis, biomarker, creatine-kinase]
 evidence: C
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-11
+updated: 2026-09-15
 ---
 
 # Creatine Kinase As A GSD-III Biomarker
@@ -19,6 +19,7 @@ Serum creatine kinase (CK) elevation is specifically associated with GSD-III amo
 
 - **Hennion, Odievre & Labrune 1989** (*Annales de Pédiatrie*): in 36 patients across GSD types Ia/Ib/III/VI/IX, serum CK was elevated **only in type III**.
 - **Ozand, Bhuiyan & Al Odaib 2003** (*Clinica Chimica Acta*): in 26 patients presenting with hepatosplenomegaly, CK specifically (not ALT/AST) was a "pathognomonic" indicator for GSD-III — the same specificity Hennion 1989 found 14 years earlier, from a different research group entirely.
+- **Lee, Leonard & Burch 1995** (PMID 8750616, "Plasma creatine kinase and cardiomyopathy in glycogen storage disease type III," *Journal of Inherited Metabolic Disease*): a third, independent group specifically studying the CK/cardiomyopathy relationship in GSD-III — no abstract survives in this corpus, so the specific correlation reported isn't recorded here, but the title itself sits squarely between this page's CK-specificity finding and the cardiomyopathy hub's own evidence base.
 
 ## Where this intersects with the project
 

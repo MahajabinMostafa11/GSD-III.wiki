@@ -8,7 +8,7 @@ tags: [liver-transplantation, hepatic]
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-14
+updated: 2026-09-15
 ---
 
 # Liver Transplantation In GSD-III
@@ -31,7 +31,7 @@ This corpus documents at least 7 liver transplants for GSD-III complications, ev
 
 - **[Pfeiffenberger, Rauber & Mehrabi 2024](Pfeiffenberger-2024-Myopathy-Exacerbation-After-Transplant)**: a patient's myopathy **worsened** after liver transplant, with a proposed mechanism — restored liver glycogen metabolism increases circulating glucose available for uptake by the still-AGL-deficient muscle, worsening glucose/glycogen accumulation there. A high-protein ketogenic diet did not significantly improve the myalgia.
 - **[Liu, Qu & Zhang 2025](Liu-2025-Recurrence-Myopathy-After-Transplant)**: a patient whose cirrhosis was cured by transplant developed elevated CK and exertional leg weakness **six years post-transplant**, muscle biopsy confirming vacuolar myopathy — direct evidence curing the liver disease does not touch the muscle disease, since the AGL defect persists in muscle regardless of liver status.
-- **Schreuder, Rossi & Grünert [GeneReviews]**: a comprehensive GSD-III clinical-management reference states plainly that "liver transplantation may exacerbate myopathy and cardiomyopathy" — independent corroboration, from a field-standard reference source, of the case-level finding above.
+- **[Schreuder, Rossi & Grünert [GeneReviews]](Schreuder-GeneReviews-GSD-III-Clinical-Management)**: a comprehensive GSD-III clinical-management reference states plainly that "liver transplantation may exacerbate myopathy and cardiomyopathy" — independent corroboration, from a field-standard reference source, of the case-level finding above.
 
 ## See also
 
@@ -40,3 +40,4 @@ This corpus documents at least 7 liver transplants for GSD-III complications, ev
 - [GSD-III Perioperative Management](GSD-III-Perioperative-Management)
 - [GSD-III](GSD-III)
 - [Porter 1977](Porter-1977-Portacaval-Shunt-Glycogen-Storage-Disease)
+- [Schreuder, Rossi & Grünert [GeneReviews]](Schreuder-GeneReviews-GSD-III-Clinical-Management)

@@ -35,6 +35,8 @@ Genetic testing — targeted at first, exome-wide more recently — is now the p
 - **Mathieu & Maire 1986**: the first prenatal diagnosis using a reliable amylo-1,6-glucosidase assay in cultured amniotic fluid cells.
 - **Ding, Brown & Yang 1990**: a larger prenatal series (12 pregnancies) via immunoblot plus enzyme assay, all predictions confirmed postnatally except one spontaneous abortion.
 - **[Sujatha, Lathaa & Amithkumar 2010](Sujatha-2010-Prenatal-Diagnosis-Indian-Family)**: a further successful second-trimester diagnosis using a novel familial mutation, extending this lineage to an Indian family.
+- **[McConkie-Rosell 1998](Mcconkie-Rosell-1998-Prenatal-Diagnosis-DNA-Markers)**: applied AGL-linked polymorphic DNA markers to prenatal diagnosis and carrier detection, addressing enzymatic testing's difficulty reliably distinguishing a heterozygous carrier from an affected patient.
+- **[Tausenfreund 1989](Tausenfreund-1989-First-Trimester-Diagnosis-GSD-II-III)** and **Mandon, Maire & Mathieu 1989** (PMID 2512429, no abstract survives beyond the title "First trimester prenatal diagnosis of glycogen storage disease type III"): two independent groups published first-trimester GSD-II/III prenatal-diagnosis series in the same year — Tausenfreund's group extended chorionic-villus-based enzyme assay to about 30 at-risk pregnancies.
 
 ## Where this intersects with the project
 
@@ -57,3 +59,5 @@ Draws on the same subtype-genotype link documented in [AGL Genotype-Phenotype Co
 - [Brown 1990](Brown-1990-Immunoblot-Analyses-Debranching-Enzyme-Different)
 - [Bao 1997 — 4529insA/Y1510X](Bao-1997-Nonsense-Mutation-Due-Single-Base)
 - [Bao 1997 — Polymorphic Markers](Bao-1997-Polymorphic-Markers-Debranching-Enzyme-Gene)
+- [McConkie-Rosell 1998](Mcconkie-Rosell-1998-Prenatal-Diagnosis-DNA-Markers)
+- [Tausenfreund 1989](Tausenfreund-1989-First-Trimester-Diagnosis-GSD-II-III)

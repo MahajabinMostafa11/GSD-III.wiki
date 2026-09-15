@@ -572,10 +572,33 @@ The remaining 138 Group B papers (254 minus the 116-paper filtered subset above)
 - [Olarte 1979](Olarte-1979-Debrancher-Deficiency-Neuromuscular-Disorder-Five-Adults) — 5-adult cohort argues debrancher-deficiency myopathy is under-recognized, not rare
 - [Hernández-Pando 1983](Hernandez-Pando-1983-Amylo-Glucosidase-Deficiency-Functional-Histologic) — Mexican case with functional and histologic enzyme studies
 
+### Group B correction batch 2 of 3 (1984–2006, 20 pages) — heuristic-exclusion re-review
+Second of three corrective batches (see batch 1's note above for the full methodology and root-cause account). Of this batch's 46 candidates (1984-2006): 20 got a dedicated page, 3 were folded into an existing hub page's body as additional cited evidence (a title-only creatine-kinase/cardiomyopathy record onto [Creatine Kinase As A GSD-III Biomarker](Biomarker-Creatine-Kinase-In-GSD-III), a title-only oligosaccharide-pattern record onto [Glc4 As A GSD-III Biomarker](Biomarker-Glc4-In-GSD-III), and an erythrocyte-membrane-fluidity study onto [Lipid Metabolism In GSD-III](Lipid-Metabolism-In-GSD-III)), 5 were confirmed genuine exclusions not previously catalogued (2 disease/subtype mismatches, 3 too-thin — added to [Corpus Excluded Papers](Corpus-Excluded-Papers)), and 16 were confirmed as already-catalogued genuine exclusions (including one duplicate-record pair) whose PMID had simply never been recorded. Two papers — the GeneReviews GSD-III chapter and a paper on GSD-III's puberty-related liver-size decrease — were already cited by author/year elsewhere in this wiki without a literal PMID string, the same "missed by the original Group A/B split" pattern found in the original filtered-subset project's batch 3; the existing inline citations are now linked to their new pages.
+- [Yang-Feng 1992](Yang-Feng-1992-AGL-Chromosome-1p21-Assignment) — somatic-cell hybrid mapping assigns the human AGL gene to chromosome 1p21
+- [Hershkovitz 1998](Hershkovitz-1998-Two-New-AGL-Mutations-Ashkenazi) — two novel 3'-coding-region AGL mutations in a GSD-IIIa Ashkenazi Jewish patient
+- [Chen 1999](Chen-1999-IVS32-Splice-Site-No-Exon3-GSDIIIb) — a homozygous IVS32 acceptor-splice mutation producing GSD-IIIb without the usual exon-3 mutation
+- [Fortunato 1999](Fortunato-1999-Novel-Donor-Splice-Mutations-GSDIIIa) — novel AGL donor splice-site mutations in GSD-IIIa patients
+- [Parini 2003](Parini-2003-Five-Novel-AGL-Mutations) — five novel AGL mutations identified in a GSD-III patient cohort
+- [McConkie-Rosell 1998](Mcconkie-Rosell-1998-Prenatal-Diagnosis-DNA-Markers) — polymorphic-DNA-marker linkage analysis for prenatal diagnosis and carrier detection
+- [Odièvre 1991](Odievre-1991-Cardiomyopathy-18-Patients-Echographic) — 18-patient echo study: only echocardiography, not exam or enzymes, detects GSD-III cardiomyopathy
+- [Markowitz 1993](Markowitz-1993-Cirrhosis-Portal-Hypertension-Case) — adult GSD-IIIa case with cirrhosis and portal hypertension, an infrequently-reported complication
+- [Saha 1991](Saha-1991-GSD-III-Case-Report) — 2-year-old case with progressive abdominal distension and a hypoglycemic convulsion
+- [Kapoor 1994](Kapoor-1994-GSD-III-Hepatic-Case) — predominantly hepatic GSD-III case, second such case at the reporting center
+- [Roe 1994](Roe-1994-Glycogen-Storage-Disease-Adults-Multicenter) — multi-center US/Canada case series identifying preventable complications in adult GSD-Ia/Ib/III
+- [Kasturi 2000](Kasturi-2000-GSD-III-Hepatic-Case) — predominantly hepatic GSD-III case
+- [Yamanaka 1992](Yamanaka-1992-Muscle-Involvement-19-Japanese-Patients) — 19-patient Japanese cohort identifies four subgroups of GSD-III muscle involvement
+- [Hattori 1995](Hattori-1995-Distal-Myopathy-GSD-III-Differential) — distal-dominant myopathy case-conference diagnosis of GSD-III despite an atypical exercise-lactate finding
+- [Schreuder GeneReviews](Schreuder-GeneReviews-GSD-III-Clinical-Management) — the field-standard GSD-III clinical-management chapter, already cited by name elsewhere in this wiki
+- [Slonim 1993](Slonim-1993-Nutrition-Therapy-Hepatic-GSD) — nutrition-therapy review for hepatic glycogen storage diseases
+- [Wolfsdorf 2003](Wolfsdorf-2003-Glycogen-Storage-Diseases-Puberty-Liver) — GSD-III liver size characteristically decreases during puberty; adults uncommonly develop cirrhosis
+- [Odièvre 1988](Odievre-1988-Treatment-Recommendations-Workshop) — European Communities consensus workshop on hepatic glycogen storage disease treatment
+- [Tausenfreund 1989](Tausenfreund-1989-First-Trimester-Diagnosis-GSD-II-III) — first-trimester prenatal diagnosis of GSD-II/III across ~30 at-risk pregnancies
+- [Yudkoff 1984](Yudkoff-1984-Glycine-Kinetics-Glucose-Infusion) — glucose infusion alters glycine-pool kinetics and nitrogen metabolism in GSD-I/III children
+
 ## Corpus & Methodology
 - [Publications GSD Corpus](Publications-GSD-Corpus) — 811-record bibliographic corpus of GSD-III literature (Google Scholar/PubMed/Web of Science, 1959–2026)
 - [Corpus Curation Pipeline](Corpus-Curation-Pipeline) — three-source triangulation, needs_review/corpus_excluded quality flags, LLM-based enrichment methodology
-- [Corpus Excluded Papers](Corpus-Excluded-Papers) — the 224-paper catalog of records reviewed and found not to warrant a dedicated page (disease/subtype mismatch, unusable abstract, or too thin to synthesize), with what each one is and why
+- [Corpus Excluded Papers](Corpus-Excluded-Papers) — the 239-paper catalog of records reviewed and found not to warrant a dedicated page (disease/subtype mismatch, unusable abstract, or too thin to synthesize), with what each one is and why
 
 ## Reference
 - [SCHEMA](SCHEMA_GSD-III) — wiki conventions, frontmatter, and maintenance operations

@@ -39,6 +39,9 @@ Complements [Clinical Trials In GSD-III](Clinical-Trials-In-GSD-III) (GLYDE is o
 ## See also
 
 - [Antillon Klussmann 1991 — New Aspects in Nutritional Management](Antillon-Klussmann-1991-Nutritional-Management-New-Aspects)
+- [Odièvre 1988 — European Consensus Workshop on GSD Treatment](Odievre-1988-Treatment-Recommendations-Workshop)
+- [Slonim 1993 — Nutrition Therapy for Hepatic GSDs](Slonim-1993-Nutrition-Therapy-Hepatic-GSD)
+- [Yudkoff 1984 — Glucose Infusion Effects on Glycine Kinetics](Yudkoff-1984-Glycine-Kinetics-Glucose-Infusion)
 - [Constantine 1998 — Successful Pregnancy Managed With Cornstarch](Constantine-1998-Successful-Pregnancy-Cornstarch-Supplements)
 - [Creatine Kinase As A GSD-III Biomarker](Biomarker-Creatine-Kinase-In-GSD-III)
 - [GSD-III Dietary Guidelines, Consensus, And Decompensation Triggers](GSD-III-Dietary-Guidelines-And-Consensus)
