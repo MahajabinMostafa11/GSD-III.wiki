@@ -49,6 +49,12 @@ Korea: **[Choi, Kim & Eun 2008](Choi-2008-First-Adult-GSD-IIIa-Korea)** (first a
 
 ## See also
 
+- [Endo 2010 — Novel AGL Frameshift Mutation, Turkish Patient](Endo-2010-Turkish-AGL-Mutation)
+- [Mol 2013 — Mutation Analysis, Dutch GSD-III Patients](Mol-2013-Netherlands-AGL-Mutation-Analysis)
+- [Pan 2013 — AGL Gene Analysis of a Pedigree, Novel Mutation](Pan-2013-AGL-Gene-Pedigree-Novel-Mutation)
+- [Zhang 2018 — Four GSD-IIIa Patients in China](Zhang-2018-Four-Patients-China-Genetic-Clinical)
+- [Liu 2020 — Adult Late-Onset GSD-IIIa, Chinese Family](Liu-2020-Adult-Late-Onset-Compound-Heterozygous)
+- [Zhi 2022 — Biallelic Novel Variants, Chinese Patient](Zhi-2022-Biallelic-Novel-Variants-Chinese-Patient)
 - [Jinno 2000 — 5' Splice-Junction Mutation, Japanese GSD-IIIa](Jinno-2000-Splice-Junction-Mutation-Japanese-GSDIIIa)
 - [Hershkovitz 1998 — Two New AGL Mutations, Ashkenazi Jewish Patient](Hershkovitz-1998-Two-New-AGL-Mutations-Ashkenazi)
 - [Fortunato 1999 — Novel Donor Splice-Site Mutations, GSD-IIIa](Fortunato-1999-Novel-Donor-Splice-Mutations-GSDIIIa)

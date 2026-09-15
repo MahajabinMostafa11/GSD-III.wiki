@@ -9,7 +9,7 @@ evidence: C
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-14
+updated: 2026-09-15
 ---
 
 # AGL Recurrent Mutations
@@ -34,6 +34,7 @@ Complements [Research Groups And Cohorts](Research-Groups-And-Cohorts)' populati
 
 ## See also
 
+- [Fateen 2011 — Phenotypical Variability, Recurrent Mutation c.750-753delAGAC](Fateen-2011-Recurrent-Mutation-c750-753delAGAC)
 - [AGL Mutation Surveys By Region](AGL-Mutation-Surveys-By-Region)
 - [AGL Genotype-Phenotype Correlation](AGL-Genotype-Phenotype-Correlation)
 - [Research Groups And Cohorts](Research-Groups-And-Cohorts)

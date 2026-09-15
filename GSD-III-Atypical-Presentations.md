@@ -30,6 +30,8 @@ Several documented cases fall outside GSD-III's typical presentation pattern, ex
 
 ## See also
 
+- [Hillman 2008 — Non-Ketotic Hypoglycemia Presentation](Hillman-2008-Non-Ketotic-Hypoglycemia-Mutation-Analysis)
+- [Yeste 2010 — Hypoketosis During Fasting Challenge](Yeste-2010-Hypoketosis-Case)
 - [GSD-III Neuropathy Dispute](GSD-III-Neuropathy-Dispute)
 - [Hattori 1995 — Distal Dominant Myopathy Diagnosed as GSD-III](Hattori-1995-Distal-Myopathy-GSD-III-Differential)
 - [GSD-III Cardiomyopathy Prevalence And Progression](GSD-III-Cardiomyopathy-Prevalence-And-Progression)

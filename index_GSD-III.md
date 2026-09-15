@@ -595,6 +595,36 @@ Second of three corrective batches (see batch 1's note above for the full method
 - [Tausenfreund 1989](Tausenfreund-1989-First-Trimester-Diagnosis-GSD-II-III) — first-trimester prenatal diagnosis of GSD-II/III across ~30 at-risk pregnancies
 - [Yudkoff 1984](Yudkoff-1984-Glycine-Kinetics-Glucose-Infusion) — glucose infusion alters glycine-pool kinetics and nitrogen metabolism in GSD-I/III children
 
+### Group B correction batch 3 of 3 (2006–2026, 27 pages) — final batch, heuristic-exclusion re-review complete
+Final of three corrective batches (see batch 1's note above for the full methodology and root-cause account). Of this batch's 46 candidates (2006-2026): 27 got a dedicated page (including 4 title-only records, following the precedent already established in earlier batches — see e.g. Popova 1976), 15 were confirmed as already-catalogued genuine exclusions whose PMID had simply never been recorded, 3 were confirmed genuine exclusions not previously catalogued (2 disease/subtype mismatches — GBE/branching-enzyme deficiency is GSD-IV, not III; a national GSD-II consensus guideline — plus a too-general "brain glycogen" review), and 1 (a 2010 letter response with no abstract) had been named in `Corpus-Curation-Pipeline.md`'s prose but was missing from the `Corpus-Excluded-Papers.md` table entirely — added to sync the two. Three papers — Wechsler 2012 (cardiac pathology), Hu 2025 (cardiac MRI), and Miadi-Messaoud 2011 (fluorimetric assay) — were already cited by author/year on existing hub pages without a literal PMID string, the same pattern found in every prior batch; those citations are now linked to their new pages. This closes the Group-B correction project: across all 3 batches, **58 new pages** (11 + 20 + 27) and **9 papers folded** into existing hub bodies (6 + 3 + 0) — 67 of the 138 papers a flawed heuristic had originally left unreviewed turned out to genuinely warrant use as evidence; the remainder were confirmed, individually-verified exclusions, either newly catalogued or PMID-backfilled onto an existing catalog entry. Combined with the original filtered-subset project (103 pages), Group B (254 papers, originally "never mentioned anywhere" in this wiki) now has **161 dedicated source-summary pages** plus **15 papers** (9 here + 6 from the filtered-subset project) cited as real evidence on existing hub pages without a page of their own — the remainder are catalogued, individually-verified exclusions on [Corpus Excluded Papers](Corpus-Excluded-Papers).
+- [Lee 2008](Lee-2008-Bone-Density-Mixed-Muscle-Bone-Deficit) — low bone mass at all skeletal sites in 15 patients, attributed to a mixed muscle-and-bone deficit
+- [Hillman 2008](Hillman-2008-Non-Ketotic-Hypoglycemia-Mutation-Analysis) — atypical non-ketotic hypoglycemia presentation, confirmed by early commercial AGL mutation panel
+- [Manta 2009](Manta-2009-Diabetes-Mellitus-Associated) — diabetes mellitus associated with GSD-III (title-only record)
+- [Lu 2009](Lu-2009-Debranching-Enzyme-Activity-Chinese-Diagnostic-Method) — first Chinese enzymologic diagnostic method for GSD-IIIA via muscle debranching-enzyme activity
+- [Endo 2010](Endo-2010-Turkish-AGL-Mutation) — novel AGL frameshift mutation, Turkish GSD-IIIa patient
+- [Yeste 2010](Yeste-2010-Hypoketosis-Case) — unusually absent ketogenesis during hypoglycemia despite adequate lipolysis
+- [Fateen 2011](Fateen-2011-Recurrent-Mutation-c750-753delAGAC) — phenotypic variability with recurrent AGL mutation c.750-753delAGAC (title-only record)
+- [Miadi-Messaoud 2011](Miadi-Messaoud-2011-Fluorimetric-Leukocyte-Assay) — fluorimetric leukocyte assay, 100% sensitivity/96.1% specificity in 18 patients
+- [Slonim 2011](Slonim-2011-Pulmonary-Hypertension-Two-Cases) — two cases extending the GSD-I pulmonary-hypertension association to GSD-III, one fatal
+- [Wechsler 2012](Wechsler-2012-Cardiac-Pathology-Three-Patients) — direct cardiac tissue exam finds glycogen in the atrioventricular node in all 3 patients
+- [Mol 2013](Mol-2013-Netherlands-AGL-Mutation-Analysis) — five novel AGL mutations in a 14-patient Dutch cohort, full genotype resolution
+- [Pan 2013](Pan-2013-AGL-Gene-Pedigree-Novel-Mutation) — novel AGL mutation in a Chinese pedigree, cross-species conservation and structural analysis
+- [El-Raziky 2014](El-Raziky-2014-Egyptian-Children-Clinico-Laboratory) — 31-patient Egyptian cohort, doll-like facies in 90%, convulsions often misdiagnosed as epilepsy
+- [Parini 2014](Parini-2014-High-Fat-Diet-Two-Siblings-Cardiomyopathy) — high-fat diet reverses worsening LVH in two GSD-IIIa siblings
+- [Hahn-Barma 2015](Hahn-Barma-2015-Cognitive-Profile-Seven-Cases) — first formal neuropsychological assessment of GSD-III, attention/cognitive-efficiency impairment in all 7 cases
+- [El-Karaksy 2015](El-Karaksy-2015-Skeletal-Cardiac-Muscle-Involvement-Children) — 61% EMG-confirmed myopathy in 28 children, 3 with mixed neuropathic changes
+- [Xu 2018](Xu-2018-CRISPR-GDE-Heterozygous-ESC-Line) — CRISPR/Cas9-edited GDE-heterozygous human embryonic stem cell line, a new research resource
+- [Zhang 2018](Zhang-2018-Four-Patients-China-Genetic-Clinical) — 4-patient Chinese cohort, three AGL mutations identified
+- [Focardi 2020](Focardi-2020-Sudden-Cardiac-Death-Holter-ECG) — forensic sudden-cardiac-death case captured in real time by dynamic Holter ECG (title-only record)
+- [Liu 2020](Liu-2020-Adult-Late-Onset-Compound-Heterozygous) — adult late-onset GSD-IIIa, 15-year subclinical CK elevation before overt weakness
+- [Michot 2022](Michot-2022-Cognitive-Impairment-Severe-Heart-Failure) — cognitive impairment co-occurring with severe heart failure (title-only record)
+- [Zhi 2022](Zhi-2022-Biallelic-Novel-Variants-Chinese-Patient) — novel frameshift AGL mutation resolved by whole-exome trio sequencing
+- [Feng 2024](Feng-2024-26-Cases-Genetic-Clinical-Characteristics) — 26-case cohort, non-missense AGL variants correlate with higher CK/ALT than missense
+- [Zhang 2025](Zhang-2025-Modified-Atkins-Diet-Treatment) — Modified Atkins Diet treatment case (title-only record)
+- [Hu 2025](Hu-2025-Cardiac-MRI-Insidious-Progression) — cardiac MRI detects insidious myocardial progression over 2-year follow-up
+- [Wu 2025](Wu-2025-Growth-Impairment-GSD-I-vs-III-VI-IX) — growth impairment less severe in GSD III/VI/IX than GSD-I, hyperlactatemia the key predictor
+- [Habes 2026](Habes-2026-Gait-Analysis-French-Registry) — French registry gait analysis, identifying clinical-trial-ready outcome measures
+
 ## Corpus & Methodology
 - [Publications GSD Corpus](Publications-GSD-Corpus) — 811-record bibliographic corpus of GSD-III literature (Google Scholar/PubMed/Web of Science, 1959–2026)
 - [Corpus Curation Pipeline](Corpus-Curation-Pipeline) — three-source triangulation, needs_review/corpus_excluded quality flags, LLM-based enrichment methodology

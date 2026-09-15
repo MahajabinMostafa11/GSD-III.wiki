@@ -9,7 +9,7 @@ evidence: C
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-13
+updated: 2026-09-15
 ---
 
 # GSD-III Cardiac Imaging And Arrhythmia Risk
@@ -26,18 +26,19 @@ GSD-III's cardiac phenotype looks similar to hypertrophic cardiomyopathy (HCM) o
 
 ## Anatomical substrate for arrhythmia
 
-**Wechsler, Austin & Butany 2013**: direct macro/microscopic examination of cardiac tissue from 3 patients who died or underwent transplant found glycogen accumulation specifically in the **atrioventricular node** in all 3 — the most direct anatomical evidence for *why* GSD-III carries arrhythmia risk, plus a novel vascular-wall finding (glycogen-laden smooth muscle in intramyocardial arteries) in one.
+**[Wechsler, Austin & Butany 2012](Wechsler-2012-Cardiac-Pathology-Three-Patients)**: direct macro/microscopic examination of cardiac tissue from 3 patients who died or underwent transplant found glycogen accumulation specifically in the **atrioventricular node** in all 3 — the most direct anatomical evidence for *why* GSD-III carries arrhythmia risk, plus a novel vascular-wall finding (glycogen-laden smooth muscle in intramyocardial arteries) in one.
 
 ## Imaging findings and monitoring recommendations
 
 - **Moon, Mundy & Lee 2003**: an early (2003) demonstration of myocardial fibrosis by late gadolinium enhancement (LGE) on cardiac MRI.
-- **Hu, Ma & Xu 2025**: cardiac MRI's value for detecting **insidious** myocardial progression over 2-year follow-up, identifying two novel AGL mutations in the process.
+- **[Hu, Ma & Xu 2025](Hu-2025-Cardiac-MRI-Insidious-Progression)**: cardiac MRI's value for detecting **insidious** myocardial progression over 2-year follow-up, identifying two novel AGL mutations in the process.
 - **Amano, Ishige & Amano 2025**: a pictorial MRI review stating LGE-detected myocardial scarring predicts GSD-IIIa prognosis similarly to HCM, recommending annual cardiac MRI in patients with hepatic tumors or myocardial scarring.
 - **Hu, Luo & Zhang 2020**: in 11 Chinese GSD-IIIa children, lactate dehydrogenase/lactate/pyruvate were all significantly higher in the 6 who developed ventricular hypertrophy — a biochemical panel to flag cardiac-hypertrophy risk during monitoring, complementing imaging surveillance.
 - **Wei, Gao & Liu 2015**: 99mTc-MIBI myocardial perfusion imaging found abnormalities in 7 of 9 GSD patients — a nuclear-medicine modality otherwise unused in this corpus.
 
 ## See also
 
+- [Focardi 2020 — Forensic Sudden Cardiac Death, Dynamic Holter ECG](Focardi-2020-Sudden-Cardiac-Death-Holter-ECG)
 - [GSD-III Cardiomyopathy Prevalence And Progression](GSD-III-Cardiomyopathy-Prevalence-And-Progression)
 - [Cirrhosis And Portal Hypertension In GSD-III](Cirrhosis-And-Portal-Hypertension-In-GSD-III)
 - [GSD-III](GSD-III)

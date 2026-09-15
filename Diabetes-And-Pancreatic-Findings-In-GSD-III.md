@@ -9,7 +9,7 @@ evidence: D
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-14
+updated: 2026-09-15
 ---
 
 # Diabetes And Pancreatic Findings In GSD-III
@@ -37,6 +37,7 @@ Three further single-cohort or single-case findings, of the same evidentiary wei
 
 ## See also
 
+- [Manta 2009 — Diabetes Mellitus Associated with GSD-III](Manta-2009-Diabetes-Mellitus-Associated)
 - [Ferguson 1997 — Hyperinsulinism Reversed by Dietary Manipulation](Ferguson-1997-Hyperinsulinism-Reversed-Dietary-Manipulation)
 - [Wemeau 2012 — Adult Hypoglycemia From Inherited Metabolic Disease](Wemeau-2012-Adult-Hypoglycemia-Inherited-Metabolic-Disease-Review)
 - [Reproductive Endocrinology In GSD-III](Reproductive-Endocrinology-In-GSD-III)

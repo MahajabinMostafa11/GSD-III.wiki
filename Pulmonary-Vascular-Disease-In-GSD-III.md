@@ -8,7 +8,7 @@ tags: [pulmonary, pulmonary-hypertension]
 evidence: D
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-11
+updated: 2026-09-15
 ---
 
 # Pulmonary Vascular Disease In GSD-III
@@ -25,6 +25,7 @@ Pulmonary hypertension in GSD-III, of at least two distinct forms, is a rare but
 This wiki previously described Takeda 2023 as the "first and only pulmonary-system involvement" documented in this corpus, before Slonim 2012 (predating it by over a decade) was later found — that broader claim was wrong, and is corrected here rather than left standing. Pulmonary hypertension in GSD-III is now a three-case pattern across two independent reports, still rare but no longer a true one-off.
 
 ## See also
+- [Slonim 2011 — Two Cases of Pulmonary Hypertension in GSD-III](Slonim-2011-Pulmonary-Hypertension-Two-Cases)
 - [Takeda 2023 — Novel AGL Variants Co-Occur With Pulmonary Veno-Occlusive Disease in GSD-IIIb](Takeda-2023-Pulmonary-Veno-Occlusive-Disease)
 - [Mutation Exon3 17delAG Q6X](Mutation-Exon3-17delAG-Q6X)
 - [Ocular And CNS Findings In GSD-III](Ocular-And-CNS-Findings-In-GSD-III)

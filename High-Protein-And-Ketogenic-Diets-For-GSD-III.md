@@ -10,7 +10,7 @@ evidence: C
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-14
+updated: 2026-09-15
 ---
 
 # High-Protein And Ketogenic Diets For GSD-III
@@ -59,6 +59,8 @@ Across case reports, small series, two randomized trials, a national guideline, 
 
 ## See also
 
+- [Parini 2014 — High-Fat Diet Improves Cardiomyopathy, Two Siblings](Parini-2014-High-Fat-Diet-Two-Siblings-Cardiomyopathy)
+- [Zhang 2025 — Modified Atkins Diet Treatment](Zhang-2025-Modified-Atkins-Diet-Treatment)
 - [Burda 2015 — Recent Advances in Hepatic GSD](Burda-2015-Hepatic-Glycogen-Storage-Disorders-Recent-Advances-Review)
 - [Hoeller 2015 — Ketogenic Diets Across Inherited Metabolic Disorders](Hoeller-2015-Ketogenic-Diets-Inherited-Metabolic-Disorders-Review)
 - [Biotinidase Activity As A GSD-III Biomarker](Biomarker-Biotinidase-In-GSD-III)

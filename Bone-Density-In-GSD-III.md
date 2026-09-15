@@ -9,7 +9,7 @@ evidence: C
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-13
+updated: 2026-09-15
 ---
 
 # Bone Density In GSD-III
@@ -26,6 +26,7 @@ Reduced bone mineral density (BMD) is real in GSD-III, but its cause is not sett
 
 ## See also
 
+- [Lee 2008 — Reduced BMD May Reflect a Mixed Muscle-and-Bone Deficit](Lee-2008-Bone-Density-Mixed-Muscle-Bone-Deficit)
 - [Growth And Growth Hormone In GSD-III](Growth-And-Growth-Hormone-In-GSD-III)
 - [Lipid Metabolism In GSD-III](Lipid-Metabolism-In-GSD-III)
 - [Mogahed](Mogahed-Low-BMD-GSDIII)

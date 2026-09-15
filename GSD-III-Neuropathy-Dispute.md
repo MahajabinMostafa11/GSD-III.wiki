@@ -9,7 +9,7 @@ evidence: D
 hub: true
 lifecycle: contested
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-14
+updated: 2026-09-15
 ---
 
 # The GSD-III Neuropathy Dispute
@@ -40,6 +40,7 @@ Whether peripheral neuropathy is a real feature of GSD-III is actively disputed 
 
 ## See also
 
+- [El-Karaksy 2015 — Skeletal And Cardiac Muscle Involvement, 28 Children](El-Karaksy-2015-Skeletal-Cardiac-Muscle-Involvement-Children)
 - [Alaejos Fuentes 1997 — Normal Central Motor Conduction Despite Distal Weakness](Alaejos-Fuentes-1997-Central-Motor-Conduction-Distal-Weakness)
 - [Biedron 2014 — Epilepsy in GSD-IIIb Twins](Biedron-2014-Polish-Twins-Epilepsy-GSDIIIb)
 - [GSD-III Atypical Presentations](GSD-III-Atypical-Presentations)

@@ -13,13 +13,13 @@ updated: 2026-09-15
 
 # Corpus Excluded Papers
 
-This page catalogs every corpus paper reviewed while backfilling this wiki's `source-summary` coverage and found **not** to warrant a dedicated page — 239 papers across three distinct exclusion reasons. It is the detail page behind [Corpus Curation Pipeline](Corpus-Curation-Pipeline)'s narrative discussion of the same material; that page keeps the methodology (why these categories exist, how they differ from `needs_review`/`corpus_excluded`), this page keeps the per-paper catalog.
+This page catalogs every corpus paper reviewed while backfilling this wiki's `source-summary` coverage and found **not** to warrant a dedicated page — 243 papers across three distinct exclusion reasons. It is the detail page behind [Corpus Curation Pipeline](Corpus-Curation-Pipeline)'s narrative discussion of the same material; that page keeps the methodology (why these categories exist, how they differ from `needs_review`/`corpus_excluded`), this page keeps the per-paper catalog.
 
 **No `evidence:` grade on this page**, for the same reason as its parent: this is a record of what was excluded and why, not a clinical or mechanistic claim about GSD-III.
 
 **Identification caveat.** Most entries below were triaged by author/year and title during narrative review, before this wiki began routinely recording PMIDs for excluded records — a PMID is given only where it was captured at triage time (mostly the entries added during the 2026-09-14 Group B filtered-subset pass). Absence of a PMID here does not mean the record is unidentifiable, only that this page does not assert one without having actually recorded it — treat the author/year/title as the citation of record for those rows. Rows whose reason ends "(reason shared with the grouped entries around it in the source discussion)" were originally discussed as a named group sharing one collective reason on Corpus Curation Pipeline; each member is listed separately here for lookup but the reason text is the group's, not independently re-derived per paper.
 
-## Disease or subtype mismatch (68 papers)
+## Disease or subtype mismatch (70 papers)
 
 The record is not about GSD-III at all — a different GSD subtype, an unrelated disease, or a keyword/acronym collision (e.g. "GSD" meaning grain-size distribution or gallstone disease) pulled it into a keyword-driven search.
 
@@ -30,8 +30,8 @@ The record is not about GSD-III at all — a different GSD subtype, an unrelated
 | Cocjin 1994 | 8285839 | about GSD type IV, not III |
 | Terribile et al. 2013 | — | a soil-science paper about mountain-ecosystem geochemistry — "GSD" here means "grain-size distribution," an acronym collision with no relation whatsoever to glycogen storage disease |
 | Sasse, Dietl & Riede 1977 | 200216 | a toxicology paper inducing reactive glycogen accumulation in *normal* mouse liver via fructose overload — matched on "glycogenosis" but about a diet-induced phenomenon in healthy animals, not the AGL-deficiency disease |
-| Miao et al. 2022 | — | a cucumber genome-wide association study whose stem-diameter gene loci are labeled "gSD1.1" etc. — another acronym collision, like Terribile 2013 |
-| Barah et al. 2022 | — | a gallbladder-cancer paper where "GSD" means "gallstone disease" — yet another acronym collision, unrelated to glycogen metabolism entirely |
+| Miao et al. 2022 | 35741858 | a cucumber genome-wide association study whose stem-diameter gene loci are labeled "gSD1.1" etc. — another acronym collision, like Terribile 2013 |
+| Barah et al. 2022 | 36222131 | a gallbladder-cancer paper where "GSD" means "gallstone disease" — yet another acronym collision, unrelated to glycogen metabolism entirely |
 | Harh, Shahoud & Daher 2025 | — | a Syrian case report of GSD **type IXc** — phosphorylase kinase deficiency, PHKG2, not AGL — matched on the shared "glycogen storage disease" search term despite being a genetically distinct subtype |
 | Serratosa et al. 2026 | — | a Lafora-disease symposium report — EPM2A/EPM2B mutations, a mechanistically distinct glycogen storage disorder from AGL-deficient GSD-III |
 | Zhang et al. 2025 | — | a Pompe-disease, i.e. GSD-II, lysosomal-glycophagy mechanism paper |
@@ -40,17 +40,17 @@ The record is not about GSD-III at all — a different GSD subtype, an unrelated
 | Noorian, Moravej & Afshar 2025 | — | a GSD type IX case report |
 | Jackson, Koch & Pendyal 2025 | — | a GSD type Ia growth-hormone/hepatic-adenoma case |
 | Lin, Tsai & Wang 2025 | — | a GSD type IXa case, Taiwan |
-| Elango, Sirrs & Turki 2025 | — | a GSD type Ib case |
+| Elango, Sirrs & Turki 2025 | 36632325 | a GSD type Ib case |
 | De Rezende Pinto et al. 2026 | — | a systemic primary carnitine deficiency chapter mentioning Cori-Forbes disease only in a differential-diagnosis list |
 | Li, Sun & Li 2025 | — | a newborn-screening cut-off study for GSD **type II**/Fabry/Krabbe/Gaucher/mucopolysaccharidosis, not III |
-| Tumer, Inci & Cengiz Ergin 2025 | — | a GSD type IX study whose corpus keyword list incorrectly includes "Glycogen Storage Disease Type III" despite the paper being entirely about IX |
+| Tumer, Inci & Cengiz Ergin 2025 | 35038814 | a GSD type IX study whose corpus keyword list incorrectly includes "Glycogen Storage Disease Type III" despite the paper being entirely about IX |
 | Zsoldos, Khayatzadeh & Soelkner 2025 | — | equine polysaccharide storage myopathy, caused by a GYS1/glycogen-*synthase* mutation — a different gene and different disease process from AGL-deficient GSD-III entirely |
 | Degrassi, Deheragoda & Creegen 2025 | — | a GSD type VI/IX liver-histology study explicitly excluding GSD-III |
 | Korlimarla, Lim & Mcintosh 2025 | — | a Pompe-disease GI-manifestations paper whose corpus abstract is actually an author biography blurb mentioning GSD-III only as one of several research interests |
 | Tchan, Henderson & Kornberg 2025 | — | Australian Pompe-disease diagnostic guidelines |
 | Schrank & Schoser 2025 | — | a German-language late-onset Pompe-disease chapter mentioning GSD-IIIa only in a differential list |
 | Zapata-Aldana et al. 2025 | — | juvenile Pompe-disease muscle problems |
-| Fernandez-Franzon, Berrada & Carballo 2025 | — | a fruit-juice mycotoxin food-safety study where "Glycogen Storage Disease Type III" appears only as an unexplained corpus keyword tag, with zero connection to the study's actual content — an acronym/keyword collision with no textual basis at all, the most extreme version of this pattern yet |
+| Fernandez-Franzon, Berrada & Carballo 2025 | 31766649 | a fruit-juice mycotoxin food-safety study where "Glycogen Storage Disease Type III" appears only as an unexplained corpus keyword tag, with zero connection to the study's actual content — an acronym/keyword collision with no textual basis at all, the most extreme version of this pattern yet |
 | Bollig 2025 | — | a McArdle-disease, i.e. GSD-**V**, sports-medicine chapter |
 | Yokoi, Nakajima & Ohye 2025 | — | a phosphoglucomutase-1 deficiency case, a different glycogen-metabolism gene entirely |
 | Szymańska, Szymańska & Truszkowska 2025 | — | a GSD **type IV** review |
@@ -64,13 +64,13 @@ The record is not about GSD-III at all — a different GSD subtype, an unrelated
 | Noori, Aliabad & Khajeh | — | infantile-onset Pompe disease natural history |
 | Zeman, Vondrackova & Hansikova | — | a PGM1-CDG case, a different glycosylation-pathway gene entirely |
 | Bali, Goldstein & Fredrickson | — | PHKG2/GSD-IX liver phosphorylase kinase deficiency |
-| Akman, Mochel & Laforet | — | adult polyglucosan body disease/GBE1 deficiency, despite a corpus keyword tag incorrectly listing "Glycogen Storage Disease Type III" |
+| Akman, Mochel & Laforet | 23146612 | adult polyglucosan body disease/GBE1 deficiency, despite a corpus keyword tag incorrectly listing "Glycogen Storage Disease Type III" |
 | Corderi, Taratuto & Karasarides | — | Pompe disease diagnosis |
-| Sommerer, Verbaere & Meudec | — | a wine-chemistry glutathione/hydroxycinnamic-acid quantification method, matched only via a "Glycogen Storage Disease Type III" keyword tag with zero textual connection to the study — the same extreme keyword-collision pattern already seen with the mycotoxin/fruit-juice paper |
-| Altimira, Castejon & Ormazabal | — | a broad oligosaccharidosis capillary-electrophoresis screening method in which GSD-III is one of eight tested diseases, not a subject of any GSD-III-specific finding |
+| Sommerer, Verbaere & Meudec | 25457918 | a wine-chemistry glutathione/hydroxycinnamic-acid quantification method, matched only via a "Glycogen Storage Disease Type III" keyword tag with zero textual connection to the study — the same extreme keyword-collision pattern already seen with the mycotoxin/fruit-juice paper |
+| Altimira, Castejon & Ormazabal | 24788891 | a broad oligosaccharidosis capillary-electrophoresis screening method in which GSD-III is one of eight tested diseases, not a subject of any GSD-III-specific finding |
 | Teener | — | late-onset Pompe disease |
 | Tamhankar, Boggula & Girisha | — | Von Gierke disease, GSD type Ia |
-| Beggs, Salajegheh & Krastins | — | inclusion body myositis, an inflammatory — not glycogen-storage — myopathy, in which glycogen debranching enzyme happens to be one of several proteins found reduced by proteomics |
+| Beggs, Salajegheh & Krastins | 19291799 | inclusion body myositis, an inflammatory — not glycogen-storage — myopathy, in which glycogen debranching enzyme happens to be one of several proteins found reduced by proteomics |
 | Ichida, Hosoyamada & Hosoya | — | a hyperuricemia book chapter about GSD types I and VII, not III |
 | Llerena, Horovitz & Marie | — | the Brazilian Pompe disease consensus |
 | Chen, Chen & Ni | — | X-linked liver glycogenosis, GSD type IXa |
@@ -78,7 +78,7 @@ The record is not about GSD-III at all — a different GSD subtype, an unrelated
 | Han, Shin & Lee | — | an AGL-gene polymorphism study in **pigs**, examining growth and carcass traits in a Korean breeding program — a genuinely non-human, non-disease use of the same gene symbol |
 | Cox | — | a general pediatric-cardiomyopathy-genetics review across all inborn errors of metabolism, not GSD-III-specific |
 | Taylor, Chinnery & Turnbull | — | a general metabolic-myopathies handbook chapter |
-| Shin | — | a general GSD classification review |
+| Shin | 17027861 | a general GSD classification review |
 | Mundy & Lee | — | a general GSD-I/III/V review, redundant with GeneReviews-level content already cited |
 | Boes, Lynch & Chapin | 14755501 | adult polyglucosan body disease/GBE deficiency, despite a "Glycogen Storage Disease Type III" keyword tag |
 | Giuffrè, Parini & Rizzuti | — | GSD **type IV**, not III |
@@ -93,6 +93,8 @@ The record is not about GSD-III at all — a different GSD subtype, an unrelated
 | Li, Sun & Li 2022 | 35462462 | PMID 35462462, "Cut-off values of neonatal lysosomal storage disease-related enzymes detected by tandem mass spectrometry" — a neonatal screening panel for **lysosomal** storage diseases (GSD **type II**/Pompe, Fabry, MPS-I, Krabbe, Niemann-Pick, Gaucher); AGL-deficient GSD-III is not a lysosomal disorder and has no… |
 | Willemsen, Van Noorden & Zondervan 1993 | 8256296 | "Synthesis and in situ localization of lysosomal alpha-glucosidase in muscle of an unusual variant of glycogen storage disease type II" — entirely about an unusual low-residual-activity GSD-**II** (Pompe) variant; no AGL/debranching-enzyme content, matched only on the shared "glycogen storage disease" phrase |
 | American Association of Neuromuscular & Electrodiagnostic Medicine | — | Late-onset Pompe disease diagnostic criteria (GSD-II, not GSD-III) |
+| Jimenez-Mallebrera et al. 2009 | 19438752 | "Glycogen branching enzyme deficiency in an infant with severe congenital hypotonia" — glycogen **branching** enzyme (GBE1) deficiency is GSD **type IV** (Andersen disease), the mechanistic opposite of AGL-deficient GSD-III's **de**branching enzyme; matched on the shared "glycogen" and enzyme-deficiency framing only |
+| Chinese Society consensus 2021 | 34102815 | "[Chinese experts consensus on diagnosis and treatment of glycogen storage disease type II in children]" — a national clinical-guideline consensus explicitly and entirely about GSD **type II** (Pompe disease), matched on the shared "glycogen storage disease" search term |
 
 ## Unusable abstract (contamination, truncation, or duplicate) (44 papers)
 
@@ -145,15 +147,17 @@ The record is genuinely indexed as GSD-III, but its stored `abstract` field is c
 | record [533] ("Silver-Russell syndrome and ring chromosome 7") | — | Carries identical stored abstract text beginning "EDITOR—Deficiency of phosphorylase kinase (Phk)...", verbatim, unrelated to this record's actual title/subject — a batch-scraping error affecting 8 Journal of Medical Genetics letters-to-the-editor from the same era; not usable as evidence for anything |
 | record [534] ("...STAT6... atopic asthma") | — | Carries identical stored abstract text beginning "EDITOR—Deficiency of phosphorylase kinase (Phk)...", verbatim, unrelated to this record's actual title/subject — a batch-scraping error affecting 8 Journal of Medical Genetics letters-to-the-editor from the same era; not usable as evidence for anything |
 
-## Too thin to synthesize (127 papers)
+## Too thin to synthesize (129 papers)
 
 The record is genuinely, correctly about GSD-III, but GSD-III is such a minor or incidental part of the paper (a single comparator patient, a passing mention in a multi-disease review, or an abstract truncated before any GSD-III-specific content) that no single-paper claim can honestly be extracted.
 
 | Paper | PMID | What it is / why excluded |
 |---|---|---|
-| Al-Bahlani et al. 2023 | — | domino liver transplantation for maple syrup urine disease, one of twelve domino recipients had GSD-III — cited briefly on [GSD-III Hepatic Adenoma And HCC Risk](GSD-III-Hepatic-Adenoma-And-HCC-Risk) for that reason |
-| Doederlein Schwartz et al. 2022 | — | gut microbiome metabolites in GSD-Ia, with 1 of 24 patients having GSD-III, not otherwise mentioned in this wiki |
-| Boudjemline et al. 2008 | — | a short French-language editorial on the general need for pediatric-adult collaboration in managing hepatic GSDs, with no GSD-III-specific data |
+| Schaefer 2010 | 21068577 | "Response to ACMG Practice Guidelines and ACMG Standards and Guidelines," *Genetics in Medicine* — a one-paragraph published response letter with no abstract/body text at all, too thin to synthesize any finding (this row was in the Corpus Curation Pipeline prose but had not yet been added to this table — added 2026-09-15 during the Group B correction batch 3/3) |
+| Byrne, Vander Kooi & Sun 2024 | 37554056 | "The multifaceted roles of the brain glycogen" — a broad review of glycogen's role across many diseases and organ systems generally; GSD-III is not named anywhere in the abstract despite matching the corpus's search terms |
+| Al-Bahlani et al. 2023 | 37658594 | domino liver transplantation for maple syrup urine disease, one of twelve domino recipients had GSD-III — cited briefly on [GSD-III Hepatic Adenoma And HCC Risk](GSD-III-Hepatic-Adenoma-And-HCC-Risk) for that reason |
+| Doederlein Schwartz et al. 2022 | 36144277 | gut microbiome metabolites in GSD-Ia, with 1 of 24 patients having GSD-III, not otherwise mentioned in this wiki |
+| Boudjemline et al. 2008 | 18313893 | a short French-language editorial on the general need for pediatric-adult collaboration in managing hepatic GSDs, with no GSD-III-specific data |
 | Labrune et al. 2003 | — | hemostatic-protein hyperproteinemia in GSD-Ia, with 1 of 15 hepatic-adenoma patients having GSD-III, used only as part of a comparison group |
 | Benke, Gold & Benke 1978 | 273863 | uric acid metabolism in GSD-I therapy, where the single GSD-III patient served only as a control comparator, not a subject of the study's own findings |
 | Van Gennip, Yilmazer & Van Gennip 2002 | 11859869 | a Turkish consanguineous family with phenylketonuria co-occurring with GSD-III in different siblings — a coincidental double-diagnosis case, not a mechanistic link between the two conditions |
@@ -162,7 +166,7 @@ The record is genuinely, correctly about GSD-III, but GSD-III is such a minor or
 | Nada, Rashed & Fahmy 2025 | — | an Egyptian metabolic-myopathy cohort of 125 patients in which only 1 had confirmed debrancher-enzyme deficiency, the rest being Pompe disease or other conditions |
 | Bozkurt, Kara & Bulut 2025 | — | an FGF21-biomarker study, abstract ends at "This study measured" |
 | Alkundi & Momoh 2025 | — | a hypoglycemic-unawareness case report, abstract ends before naming the patient's specific diagnosis |
-| Sahin et al. 2025 | — | a 72-patient pediatric liver-transplant series with a single incidental GSD-III indication, no GSD-III-specific data |
+| Sahin et al. 2025 | 40846611 | a 72-patient pediatric liver-transplant series with a single incidental GSD-III indication, no GSD-III-specific data |
 | Dera, Al Shahrani & Zaman 2025 | — | a general GSD review, abstract truncated before any specific content |
 | Palahuta, Fartushna & Trishchynska 2025 | — | a "late-onset case report" whose abstract is entirely generic disease background with no actual case details |
 | Çimen & Yilmaz 2025 | — | a cardiac case, abstract truncated after one sentence of background |
@@ -179,7 +183,7 @@ The record is genuinely, correctly about GSD-III, but GSD-III is such a minor or
 | Ramirez, Umaña & Wright 2025 | — | a general hepatic-GSD update, truncated to generic treatment principles |
 | Dambska, Ross & Dahlberg 2025 | — | a dietary-management review of hepatic GSDs, truncated before its GSD-III-specific content |
 | Nirmala 2025 | — | a dental-management overview, truncated |
-| Kumolu-Johnson, El-Guindi & El-Said 2019 | — | the first reported Nigerian GSD-IIIa case, but with no genetic or molecular data — biopsy-confirmed only |
+| Kumolu-Johnson, El-Guindi & El-Said 2019 | 31187755 | the first reported Nigerian GSD-IIIa case, but with no genetic or molecular data — biopsy-confirmed only |
 | Assiri, Almoghrabi & Bayan 2025 | — | an Egyptian pediatric GSD review, truncated before its methodology/results |
 | Al-Zeidaneen 2025 | — | a Jordanian case report, truncated mid-description |
 | Chakrapani & Gissen 2025 | — | a general metabolic-liver-disease book chapter with no GSD-III-specific data |

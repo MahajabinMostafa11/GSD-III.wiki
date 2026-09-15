@@ -8,7 +8,7 @@ tags: [treatment/dietary, clinical-trial]
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-14
+updated: 2026-09-15
 ---
 
 # Clinical Trials In GSD-III
@@ -29,6 +29,7 @@ An earlier pass of this wiki described Jeneson 2021 as this corpus's "only" rand
 
 ## See also
 
+- [Habes 2026 — Prospective Gait Analysis, French Registry](Habes-2026-Gait-Analysis-French-Registry)
 - [Cornstarch Therapy For GSD-III](Cornstarch-Therapy-For-GSD-III)
 - [High-Protein And Ketogenic Diets For GSD-III](High-Protein-And-Ketogenic-Diets-For-GSD-III)
 - [GSD-III Exercise Physiology](GSD-III-Exercise-Physiology)

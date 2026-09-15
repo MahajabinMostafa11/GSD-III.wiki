@@ -51,6 +51,7 @@ This page is marked `hub: true`: all 17 named-mutation entity pages carry `up:` 
 
 ## See also
 
+- [Feng 2024 — Non-Missense vs. Missense Genotype Groups, 26 Cases](Feng-2024-26-Cases-Genetic-Clinical-Characteristics)
 - [Nonaka 2001 — Exon 11 Skipping Mutation, Fatal GSD-IIId](Nonaka-2001-Exon-11-Skipping-Mutation-GSDIIId-Fatal)
 - [Parini 2003 — Five Novel AGL Mutations in GSD-III Patients](Parini-2003-Five-Novel-AGL-Mutations)
 - [Yamanaka 1992 — Muscle Involvement in 19 Japanese Patients](Yamanaka-1992-Muscle-Involvement-19-Japanese-Patients)

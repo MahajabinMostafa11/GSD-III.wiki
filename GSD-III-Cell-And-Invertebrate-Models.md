@@ -8,7 +8,7 @@ tags: [animal-model, cell-model, invertebrate-model]
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-14
+updated: 2026-09-15
 ---
 
 # GSD-III Cell And Invertebrate Models
@@ -31,6 +31,7 @@ Beyond mouse and dog, this corpus documents rat, human stem-cell, and nematode G
 
 ## See also
 
+- [Xu 2018 — CRISPR/Cas9 GDE-Heterozygous Human ESC Line](Xu-2018-CRISPR-GDE-Heterozygous-ESC-Line)
 - [Proposed Mechanisms For GSD-III Cirrhosis-To-HCC Progression](GSD-III-Hepatic-Adenoma-And-HCC-Mechanisms)
 - [Mouse Models Of GSD-III](Mouse-Models-Of-GSD-III)
 - [Canine Models Of GSD-III](Canine-Models-Of-GSD-III)

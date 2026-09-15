@@ -10,7 +10,7 @@ evidence: C
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-14
+updated: 2026-09-15
 ---
 
 # GSD-III Exercise Physiology
@@ -43,6 +43,7 @@ Exercise intolerance in GSD-IIIa has a *dynamic*, exercise-triggered energy-supp
 
 ## See also
 
+- [Habes 2026 — Prospective Gait Analysis, French Registry](Habes-2026-Gait-Analysis-French-Registry)
 - [Clinical Trials In GSD-III](Clinical-Trials-In-GSD-III)
 - [GSD-III Patient-Reported Burden And Quality Of Life](GSD-III-Patient-Reported-Burden-And-QoL)
 - [GSD-III Cardiomyopathy Prevalence And Progression](GSD-III-Cardiomyopathy-Prevalence-And-Progression)

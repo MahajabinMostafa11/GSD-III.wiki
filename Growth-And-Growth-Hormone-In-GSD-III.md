@@ -9,7 +9,7 @@ evidence: C
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-14
+updated: 2026-09-15
 ---
 
 # Growth And Growth Hormone In GSD-III
@@ -38,6 +38,7 @@ Growth retardation in GSD-III has at least two distinct mechanisms documented in
 
 ## See also
 
+- [Wu 2025 — Growth Impairment, GSD-I vs. Types III/VI/IX](Wu-2025-Growth-Impairment-GSD-I-vs-III-VI-IX)
 - [Calcado 1991 — Serum ECM Markers (Poor Linear Growth Correlation)](Calcado-1991-Serum-ECM-Markers-Metabolic-Control-Hepatic-Pathology)
 - [Diabetes And Pancreatic Findings In GSD-III](Diabetes-And-Pancreatic-Findings-In-GSD-III)
 - [Uniparental Isodisomy In GSD-III](Uniparental-Isodisomy-In-GSD-III)
