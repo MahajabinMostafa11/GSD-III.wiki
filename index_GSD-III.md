@@ -561,6 +561,7 @@ Entity pages for other diseases cited in this corpus for differential diagnosis,
 ## Corpus & Methodology
 - [Publications GSD Corpus](Publications-GSD-Corpus) — 811-record bibliographic corpus of GSD-III literature (Google Scholar/PubMed/Web of Science, 1959–2026)
 - [Corpus Curation Pipeline](Corpus-Curation-Pipeline) — three-source triangulation, needs_review/corpus_excluded quality flags, LLM-based enrichment methodology
+- [Corpus Excluded Papers](Corpus-Excluded-Papers) — the 224-paper catalog of records reviewed and found not to warrant a dedicated page (disease/subtype mismatch, unusable abstract, or too thin to synthesize), with what each one is and why
 
 ## Reference
 - [SCHEMA](SCHEMA_GSD-III) — wiki conventions, frontmatter, and maintenance operations
