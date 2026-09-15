@@ -4,6 +4,12 @@ title: "Tang 2002 — Intensive Haplotyping Establishes IVS32-12A>G as the First
 description: "Using 22 intragenic polymorphic markers, this paper shows a Chinese and a Japanese patient share the IVS32-12A>G mutation on different haplotypes, the first AGL recurrent mutation ever established by intensive haplotype analysis."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1007/s100380200000"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/2002_Asako Horinishi_11924557.pdf"
+fulltext_url: "https://drive.google.com/file/d/1tBCArZKl8LOD2tFDjOOdAiPyz0rxFmU0/view"
+fulltext_sha256: "5de1673caf90963b6f6e68858b31489c095898f5d15099ddc66a3a37940e12e0"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "open-access"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: ["[[AGL-Recurrent-Mutations]]", "[[Mutation-IVS32-Splice-Variant]]"]

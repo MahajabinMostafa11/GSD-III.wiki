@@ -4,6 +4,12 @@ title: "Strokova 2017 — The Paradox of Vascular Resistance to Atherosclerosis 
 description: "A review of lipid metabolism and cardiovascular findings in GSD types I and III frames the field's recognized paradox: apparent vascular resistance to early atherosclerosis despite a proatherogenic lipid profile."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.17116/terarkh201789888-94"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/2017_N V Polenova_28914857.pdf"
+fulltext_url: "https://drive.google.com/file/d/1Go15xcBFry5M8VLIS629GMTn5Ra8lGR8/view"
+fulltext_sha256: "c135b57e20d2144b651ac88956076acb7e7c8fc9a97909482c4abbff99b06bb2"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "open-access"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[Atherosclerosis-Risk-Dispute-In-GSD-III]]"

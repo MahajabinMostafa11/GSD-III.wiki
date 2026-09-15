@@ -4,6 +4,12 @@ title: "Abdusamad 2014 — IVS32-12A>G Splice Mutation Is a Founder Allele in Co
 description: "The first genetic mutation report for GSD-III from Saudi Arabia, identifying a shared-haplotype founder splice-acceptor mutation across five consanguineous families."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.5144/0256-4947.2014.390"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/2015_Sulman Basit_25827695.pdf"
+fulltext_url: "https://drive.google.com/file/d/1yb3-vMh6xen6053AmYXNH4LIhEyEWeKe/view"
+fulltext_sha256: "38a25a7fc58fd612629bcee127e9fa8e2450ac200fb89f5e00748db3e77923d3"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "open-access"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: ["[[AGL-Recurrent-Mutations]]", "[[Mutation-IVS32-Splice-Variant]]"]

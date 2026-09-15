@@ -4,6 +4,12 @@ title: "Ohnishi 1990 — Histopathology of a Juvenile Type III Glycogenosis Musc
 description: "Muscle biopsy in a juvenile GSD-III case shows vacuoles, PAS-positive material, selective type 2B fiber deficiency, and strong non-specific esterase reactivity, suggesting a membrane-bound glycogen-containing-sac origin."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.7888/juoeh.12.419"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/1991_K Hachisuka_2287842.pdf"
+fulltext_url: "https://drive.google.com/file/d/1loxfDAV9_pifmCU8wV8eLU6MqSKaxRFu/view"
+fulltext_sha256: "c1dfc29f59dddb98f1569ad4105672bf602d64afe8b04bb84bc4421fb959f9e9"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "open-access"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 tags: [evidence/case-series, system/muscle]

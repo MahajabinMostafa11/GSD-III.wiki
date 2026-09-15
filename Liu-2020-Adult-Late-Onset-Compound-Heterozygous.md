@@ -4,6 +4,12 @@ title: "Liu 2020 — Novel Compound Heterozygous AGL Mutations in a Chinese Fami
 description: "A Chinese family case documents adult late-onset GSD-IIIa with novel compound heterozygous AGL mutations, characterized by skeletal muscle imaging and pathology."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.3389/fneur.2020.554012"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/2020_Qianqian Qu_33329302.pdf"
+fulltext_url: "https://drive.google.com/file/d/13M7Jl4SUpdpAOXUA4HPFmRC_YUZhTuX7/view"
+fulltext_sha256: "48169c98311a844ef7dc72beb973eb33d3c376d3cca592d1309930ac97c81c8b"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "open-access"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[AGL-Mutation-Surveys-By-Region]]"

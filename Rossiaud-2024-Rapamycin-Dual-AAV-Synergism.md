@@ -4,6 +4,12 @@ title: "Rossiaud 2024 — Rapamycin Synergizes With Dual AAV Gene Therapy via Ly
 description: "Combining rapamycin with a dual-AAV GDE gene therapy produces a synergistic biochemical and functional effect in GSD-III mice, via correction of lysosomal impairment and reduced anti-AAV immune response."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1172/jci.insight.172614"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/2024_Louisa Jauze_38753465.pdf"
+fulltext_url: "https://drive.google.com/file/d/1BfZq_2hupTw1rI3m8SNgabcCJKLPGVyE/view"
+fulltext_sha256: "366ceea9e6307e55acaaa72d6692f2b6ce4b1ee18202c4dbfa0ad0060360b08f"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "open-access"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[Gene-Therapy-For-GSD-III]]"

@@ -4,6 +4,12 @@ title: "Tanaka 1995 — A GSD-III Case With Both Cirrhosis and Hypertrophic Card
 description: "A 26-year-old with GSD-III, liver cirrhosis, and hypertrophic cardiomyopathy leads the authors to hypothesize that some GSD-III subtypes cause cirrhosis via accumulation of abnormally structured glycogen, similar to the mechanism in GSD-IV."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1620/tjem.176.181"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/1996_A Kobayashi_8553356.pdf"
+fulltext_url: "https://drive.google.com/file/d/1PwRzuJnGbvCe7Q-QAC2K9tf6xBLXpXhT/view"
+fulltext_sha256: "2e631888b95b4c6f6dc78dccb329081e7e3e501574d34d3f66134e75ef1e1f26"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "open-access"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: ["[[GSD-III-Cardiac-Imaging-And-Arrhythmia-Risk]]", "[[GSD-III-Hepatic-Adenoma-And-HCC-Mechanisms]]"]

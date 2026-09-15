@@ -4,6 +4,12 @@ title: "Rossiaud 2023 — CRISPR-Edited Human iPSCs Create the First Human Skele
 description: "CRISPR/Cas9 AGL knockout in human induced pluripotent stem cells, differentiated to skeletal muscle, recapitulates GSD-III's glucose-starvation glycogen accumulation and is cleared by AAV-GDE treatment."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.3389/fcell.2023.1163427"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/2023_Lucille Rossiaud_37250895.pdf"
+fulltext_url: "https://drive.google.com/file/d/1VlOcdwSvfyQRvYhVXgWPXyTMNTdUcNQl/view"
+fulltext_sha256: "9e69254a3b572792adec63653c0993395ef2460297214bdeaae238ea79eae97b"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "open-access"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[GSD-III-Cell-And-Invertebrate-Models]]"

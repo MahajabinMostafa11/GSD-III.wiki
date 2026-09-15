@@ -4,6 +4,12 @@ title: "Perkoff 1962 — Glucagon Response Distinguishes Glycogen-Storage-Diseas
 description: "Glucagon challenge shows distinct glycemic/lactate responses across glycogen storage disease subtypes, tracking the underlying enzyme defect."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1172/JCI104561"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/1998_G T PERKOFF_14485387.pdf"
+fulltext_url: "https://drive.google.com/file/d/1EgKUdRk75porWvci3xmt5GtvPmpV_V3O/view"
+fulltext_sha256: "38f8a5e38712ce6ae80b60e47e47eac45c390ae98f418d56d4b435c378883f81"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "open-access"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[GSD-III-Functional-And-Enzymatic-Testing]]"

@@ -4,6 +4,12 @@ title: "Parker 2026 — First C. Elegans Model of GSD-III Identifies CHK1 Inhibi
 description: "The first Caenorhabditis elegans model of GSD-III enables high-throughput drug screening, identifying CHK1 inhibition as rescuing glycogen accumulation in a mutation-specific manner."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1038/s42003-026-09535-9"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/2026_Hiba Daghar_41577969.pdf"
+fulltext_url: "https://drive.google.com/file/d/1Jg07m_FY0ivd0T6EzO3MHty71SVO3Ge1/view"
+fulltext_sha256: "d81f72ebfd8a613f9bb3f1a97a800ea9ef2ee67cae4ce6817545012b317ce93e"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "nd-library"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[GSD-III-Cell-And-Invertebrate-Models]]"

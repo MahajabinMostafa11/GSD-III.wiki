@@ -4,6 +4,12 @@ title: "Shin 2005 — First AGL Mutation Report in Egypt Finds Three Distinct Al
 description: "Three consanguineous Egyptian GSD-IIIa patients from the same region each carry a distinct homozygous AGL mutation — two novel — each on a different haplotype, the first AGL mutation data ever reported from Egypt."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1007/s10038-005-0291-3"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/2006_Yoriko Endo_16189622.pdf"
+fulltext_url: "https://drive.google.com/file/d/1W6diqVbMlmAiwWjbuIUGztHZGfP7PZVb/view"
+fulltext_sha256: "9425fc7b7422cf2f99865b7de5ec3352392972a44555a1271b8df84b2d8d8ec2"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "open-access"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[AGL-Mutation-Surveys-By-Region]]"

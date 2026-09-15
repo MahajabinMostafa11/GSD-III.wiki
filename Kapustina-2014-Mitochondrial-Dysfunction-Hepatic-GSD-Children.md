@@ -4,6 +4,12 @@ title: "Kapustina 2014 — Mitochondrial Enzyme Dysfunction Across Hepatic GSD S
 description: "Cytochemical measurement of intracellular dehydrogenase activities in 53 children with hepatic GSD (types I, III, VI/IX) finds reduced SDH and GPDH activity and increased NADH-dehydrogenase activity versus healthy controls, indicating mitochondrial dysfunction."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.15690/vramn.v69i7-8.1112"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/2015_O V Kurbatova_25563007.pdf"
+fulltext_url: "https://drive.google.com/file/d/10NMaTiIsHOXF3caO2ANbHs3I7uRhUUNn/view"
+fulltext_sha256: "f33548f8f53de5405a8876b12294f83ce2f99221a7445c9de7c947d2b9188d7f"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "open-access"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 tags: [evidence/case-series, mechanism/mitochondrial, population/pediatric]

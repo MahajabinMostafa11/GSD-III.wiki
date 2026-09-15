@@ -4,6 +4,12 @@ title: "Rossi 2023 — A Low-Carbohydrate High-Fat Diet Shift Reduces Muscle and
 description: "A case report and critical literature appraisal describing a gradual dietary shift toward low-carbohydrate/high-fat/high-protein in adult GSD-IIIa, with 50-75% reductions in muscle/heart damage biomarkers."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.3389/fnut.2023.1178348"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/2023_Elena Massimino_37252245.pdf"
+fulltext_url: "https://drive.google.com/file/d/18tXZ9lwdGDT38eo3Rg86HOBTLlLa9Mou/view"
+fulltext_sha256: "c0de7fa39ad56d3deb3694798ba0997aa16097864d05f6f51fb839a37463bc4c"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "open-access"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[High-Protein-And-Ketogenic-Diets-For-GSD-III]]"

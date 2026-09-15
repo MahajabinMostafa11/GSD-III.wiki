@@ -4,6 +4,12 @@ title: "Lim 2022 — A Liver-Specific/Ubiquitous Dual Promoter Suppresses Pullul
 description: "A direct follow-up to Lim 2020's bacterial-enzyme gene therapy, using a dual promoter to reduce cytotoxic T-cell response while still achieving glycogen clearance and fibrosis reversal in adult mice."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1172/jci.insight.152970"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/2022_Jeong-A Lim_36264632.pdf"
+fulltext_url: "https://drive.google.com/file/d/1HTwwjftMkUEVZNN1B9xGN4EvXb0yGFxZ/view"
+fulltext_sha256: "d77afed35a96ff0cdd488bea71cef4983add8032a0c5dde8478939e32353b2d2"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "open-access"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[Gene-Therapy-For-GSD-III]]"

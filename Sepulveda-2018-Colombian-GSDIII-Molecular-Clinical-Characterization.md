@@ -4,6 +4,12 @@ title: "Sepulveda 2018 — Molecular and Clinical Characterization of 10 Colombi
 description: "Ten Colombian children with clinical/biochemical GSD-III diagnosis underwent AGL Sanger sequencing, all showing the classic phenotype, extending the AGL mutation spectrum to a previously uncharacterized population."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.7705/biomedica.v38i0.3454"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/2019_Carolina Mantilla_29809327.pdf"
+fulltext_url: "https://drive.google.com/file/d/1AU98MvCqSauFc4hJTZ7tTo7hb6_5DsQD/view"
+fulltext_sha256: "6b8fbad67945dd2447e6743e73d3907c4252c271d70aa6fc06eace6e62813712"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "open-access"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[AGL-Mutation-Surveys-By-Region]]"

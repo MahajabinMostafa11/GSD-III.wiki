@@ -4,6 +4,12 @@ title: "Al-Jbali 2011 — Consanguineous Homozygosity Confirms Two SNPs as Disea
 description: "Studying consanguineous populations, this paper shows two previously reported SNPs in COL6A2 and AGL are disease-causing (Ullrich muscular dystrophy and GSD-III respectively) when found in the homozygous state, arguing for caution interpreting SNP databases without such context."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1016/j.ejmg.2010.10.009"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/2011_Hanan E Shamseldin_21035572.pdf"
+fulltext_url: "https://drive.google.com/file/d/1bt1F3oJ7y6mqNhg5XoRMTTpEc--bBLDU/view"
+fulltext_sha256: "65197732dcd88e831268df0fec46cf9c20700b88881554610e401ff8ce3a7fec"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "open-access"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[AGL-Genotype-Phenotype-Correlation]]"

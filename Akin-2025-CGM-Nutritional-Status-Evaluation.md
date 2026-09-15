@@ -4,6 +4,12 @@ title: "Akin 2025 — CGM Confirms Growth Retardation Despite Guideline-Concorda
 description: "A 72-hour CGM study of 5 GSD-III and 7 GSD-Ia patients finding growth retardation and universal fatty liver/hepatomegaly despite nutritional intake matching guideline recommendations."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1515/jpem-2024-0597"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/2025_Burcu Kumru Akin_40056050.pdf"
+fulltext_url: "https://drive.google.com/file/d/1xoRFRfUtNuL0mnot_dnu60C1t9yFPeGN/view"
+fulltext_sha256: "adf52a8f32cdaf8d7e42bce6fa05fbd1fc33a609b7e759d4ca4f278c513b71b8"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "open-access"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[Continuous-Glucose-Monitoring-In-GSD-III]]"

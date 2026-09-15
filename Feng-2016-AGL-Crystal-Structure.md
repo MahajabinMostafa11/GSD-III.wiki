@@ -4,6 +4,12 @@ title: "Feng 2016 — Crystal Structure of Glycogen Debranching Enzyme Solved Us
 description: "The first crystal structure of glycogen debranching enzyme, solved using a fungal ortholog because the human enzyme resisted crystallization, reveals distinct catalytic domains and interprets disease mutations at the atomic level."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1038/ncomms11229"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/2016_Liting Zhai_27088557.pdf"
+fulltext_url: "https://drive.google.com/file/d/191DF1YsMjhSJVssX8DM4C8jszzatc3Qs/view"
+fulltext_sha256: "eafc4e39853c9b9032ba3efa233d67ed133e07fdd8e209c434638d66b982869f"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "nd-library"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[AGL-Protein-Structure-And-Catalytic-Mechanism]]"

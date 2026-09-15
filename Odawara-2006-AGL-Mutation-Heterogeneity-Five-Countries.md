@@ -4,6 +4,12 @@ title: "Odawara 2006 — Six Novel AGL Mutations Across German, Canadian, Afghan
 description: "Nine patients of diverse ethnic ancestry yield six novel AGL mutations plus three previously reported ones, all predicted to truncate the enzyme — the first AGL mutation report for these five populations."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1007/s10038-006-0045-x"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/2007_Yoriko Endo_17047887.pdf"
+fulltext_url: "https://drive.google.com/file/d/1iSgMR5IzTN00v5JCuuyDsdxVxG0EVU7T/view"
+fulltext_sha256: "a5ddf7bdfff295908b343b441ae74e15a9bc7d0be105f5afd0330319f9e19d3d"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "open-access"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[AGL-Mutation-Surveys-By-Region]]"

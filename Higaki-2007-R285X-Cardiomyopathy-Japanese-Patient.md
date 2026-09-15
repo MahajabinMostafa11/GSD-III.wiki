@@ -4,6 +4,12 @@ title: "Higaki 2007 — Novel AGL Nonsense Mutation R285X Causes Hypertrophic-Ca
 description: "A 42-year-old Japanese man with severe left ventricular hypertrophy resembling hypertrophic cardiomyopathy is found homozygous for a novel AGL nonsense mutation, R285X, alongside hepatomegaly and hypoglycemia."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1253/circj.71.1653"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/2007_Akiyoshi Ogimoto_17895567.pdf"
+fulltext_url: "https://drive.google.com/file/d/1DqIFDh4eGP9Yr-I_CT_1ORdccj-x2JiM/view"
+fulltext_sha256: "7c4defa9c60ca814d779c360332fb6e1919678aa0ce0385f686954ee1248469e"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "open-access"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: ["[[AGL-Recurrent-Mutations]]", "[[Mutation-R285X]]"]

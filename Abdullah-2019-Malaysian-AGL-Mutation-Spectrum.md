@@ -4,6 +4,12 @@ title: "Abdullah 2019 — First Malaysian AGL Mutation Report Identifies 6 Novel
 description: "The first Malaysian AGL mutation-spectrum report, in 11 patients across three ethnic groups, identifies 6 novel mutations, one causing intron retention and another a termination read-through."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1007/s13258-019-00815-9"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/2020_Ili Syazwana Abdullah_31028654.pdf"
+fulltext_url: "https://drive.google.com/file/d/1NIAUqa2-2CsLiBTlwlrhpod96ykC2RAL/view"
+fulltext_sha256: "8051c07367093b38307f5caa8500acb7f0101673bec49758e2a8fbdb4c5fba67"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "open-access"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[AGL-Mutation-Surveys-By-Region]]"

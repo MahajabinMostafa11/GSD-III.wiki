@@ -4,6 +4,12 @@ title: "Ahmed 2022 — Clinical, Pathological and Molecular Spectrum of GSDs in 
 description: "55 Pakistani GSD patients across 26 families, 91% consanguineous; GSD-III (n=9) was the second most common subtype, with a novel AGL variant among five novel disease-gene variants reported."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1515/jpem-2021-0575"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/2022_Sibtain Ahmed_34989216.pdf"
+fulltext_url: "https://drive.google.com/file/d/1B7SA-c2RTL43v6-iHfhDqOw31rdMY2MA/view"
+fulltext_sha256: "8ed2375e359bb2b44fc53e37a1af965ed6ae597aed96605102fb82aa1da3a474"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "open-access"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[AGL-Mutation-Surveys-By-Region]]"

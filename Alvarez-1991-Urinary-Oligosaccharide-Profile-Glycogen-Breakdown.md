@@ -4,6 +4,12 @@ title: "Alvarez 1991 — Urinary Oligosaccharide Profiling Across Hepatic Glycog
 description: "A title-only record (no abstract survived ingestion) profiling urinary oligosaccharides across GSD types II, III, and IV by MeSH indexing; no GSD-III-specific detail is extractable beyond the disease list."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1007/BF01811690"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/1992_M L Giros_1770780.pdf"
+fulltext_url: "https://drive.google.com/file/d/1nnGpWMtMJqsoh3hoelpf3I2OlALJV5z8/view"
+fulltext_sha256: "65197732dcd88e831268df0fec46cf9c20700b88881554610e401ff8ce3a7fec"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "open-access"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 related: "[[Biomarker-Glc4-In-GSD-III]]"

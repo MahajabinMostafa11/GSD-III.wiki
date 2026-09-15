@@ -4,6 +4,12 @@ title: "Oterdoom 2015 — First Documented Hepatocellular Carcinoma in Asymptoma
 description: "A case report of a 63-year-old man with recurrent hepatocellular carcinoma and multiple liver adenomas but no underlying cirrhosis -- the first documented HCC case in non-cirrhotic GSD-III."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.15403/jgld.2014.1121.244.had"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/2016_Leendert H Oterdoom_26697579.pdf"
+fulltext_url: "https://drive.google.com/file/d/1_XsU2CnncI9bOCXrBh7GcPadfAIada2X/view"
+fulltext_sha256: "30961afb59f5390ef823d9e2c056ce0cc08b3b80490088d48948c78c611a0a55"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "open-access"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[GSD-III-Hepatic-Adenoma-And-HCC-Risk]]"

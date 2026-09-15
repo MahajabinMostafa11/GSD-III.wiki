@@ -4,6 +4,12 @@ title: "Gokcay 2024 — Review Finds Only Case-Level Evidence for Ketogenic Diet
 description: "A review of ketogenic diet interventions across inborn errors of metabolism, finding favorable but only case-report/small-series-level evidence for myopathic GSDs."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.33808/clinexphealthsci.1310203"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/2024_Cansu Kok San_NoPMID.pdf"
+fulltext_url: "https://drive.google.com/file/d/1lv_13MS7a_PhlGT-gMnJ23qElE8UaLmp/view"
+fulltext_sha256: "917c5c42bd7fe59ad98bcdfc90cf06c1ea34b1b702059bd25e6b07645982b4d6"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "open-access"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[GSD-III-Dietary-Guidelines-And-Consensus]]"

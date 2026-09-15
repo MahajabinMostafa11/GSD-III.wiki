@@ -4,6 +4,12 @@ title: "Hashimoto 2004 — Post-Transplant Hypercalcemia Triggers Acute Renal Dy
 description: "After living-donor liver transplant for GSD-III, a patient developed unexplained hypercalcemia peaking at 13.2 mg/dL and hypercalcemia-induced acute renal dysfunction, both resolved with bisphosphonate treatment."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.2169/internalmedicine.43.802"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/2004_Yuichi Shirasawa_15497514.pdf"
+fulltext_url: "https://drive.google.com/file/d/1-yVztNEXYmlSn5gm2FFz01gW-hs4OdvT/view"
+fulltext_sha256: "c637a01f1bc9849a1ed9ea3acac7af3b10c9816422470dc4770a5929efdaaa9d"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "open-access"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[Liver-Transplantation-In-GSD-III]]"

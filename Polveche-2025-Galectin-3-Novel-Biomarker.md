@@ -4,6 +4,12 @@ title: "Polveche 2025 — Galectin-3 Identified as a Treatment-Responsive GSD-II
 description: "Comparative gene-expression analysis across GSD-III models identifies galectin-3 as a candidate biomarker, confirmed elevated in patient muscle and decreased by AAV gene therapy in mice."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1038/s41420-025-02452-6"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/2025_Lucille Rossiaud_40229243.pdf"
+fulltext_url: "https://drive.google.com/file/d/1ElzxDZ9uu76WIEhDJ-T6fQf2Jv_CZ5OY/view"
+fulltext_sha256: "70e8a42d3adbe854737d8a4d78aa9d659382b631f764086858b62e276d377546"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "nd-library"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[GSD-III-Other-Candidate-Biomarkers]]"

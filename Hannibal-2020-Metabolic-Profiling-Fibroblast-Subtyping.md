@@ -4,6 +4,12 @@ title: "Hannibal 2020 — Metabolomic Profiling Distinguishes Glycogen Storage D
 description: "Targeted metabolomics on cultured GSD-Ia/Ib/III fibroblasts finds normal mitochondrial content/morphology but distinct metabolite profiles including reduced antioxidant-system activity in GSD-III."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.3389/fendo.2020.579981"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/2021_Luciana Hannibal_33329388.pdf"
+fulltext_url: "https://drive.google.com/file/d/10kPDWtwMkIcnOJESd1UOpInY1CgAnc5_/view"
+fulltext_sha256: "b956ffa3d3751a8a3b944665c97b2a48ff4e899b7ebe4254f44ffe91a86e7cfd"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "open-access"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: ["[[AGL-Protein-Turnover-And-Autophagy]]", "[[Atherosclerosis-Risk-Dispute-In-GSD-III]]"]

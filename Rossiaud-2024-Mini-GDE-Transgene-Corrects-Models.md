@@ -4,6 +4,12 @@ title: "Rossiaud 2024 — A Truncated Mini-GDE Transgene Corrects GSD-III Across
 description: "An N-terminal-truncated GDE transgene, small enough for single-AAV packaging, corrects glycogen accumulation and muscle strength in mice, an independently generated Agl-/- rat, and human muscle cells."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1172/JCI172018"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/2024_Antoine Gardin_38015640.pdf"
+fulltext_url: "https://drive.google.com/file/d/1LW1-xGOQL3tXGMVHd16NtToIV6mmAXT3/view"
+fulltext_sha256: "b15db61b1f517ea3e520017d288dda59e35568238750164fe0f3585460b69a0d"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "open-access"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: ["[[GSD-III-Cell-And-Invertebrate-Models]]", "[[Gene-Therapy-For-GSD-III]]"]

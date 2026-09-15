@@ -4,6 +4,12 @@ title: "Smith 2019 — Severe Liver Fibrosis Can Occur at an Early Age in GSD-II
 description: "A natural history study of 26 pediatric GSD-III patients finds severe liver fibrosis on biopsy at a median age of 1.25 years, even as liver enzymes and Glc4 decline significantly with age -- arguing for systematic hepatic monitoring beyond aminotransferases."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1038/s41436-019-0561-7"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/2020_Carine A Halaby_31263214.pdf"
+fulltext_url: "https://drive.google.com/file/d/1wnA3JvE5KszN_su1lzlg7xFA_S8i7TaD/view"
+fulltext_sha256: "d41f02eae0a9b2edb1059bbf5abd12237238bfd68043df349aeef5a2e4134179"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "nd-library"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[GSD-III-Hepatic-Adenoma-And-HCC-Risk]]"

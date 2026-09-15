@@ -4,6 +4,12 @@ title: "Weinhaus 2017 — AGL Loss Drives Aggressive Bladder Cancer Growth Indep
 description: "A functional genomic screen identifies AGL as a novel tumor-suppressor-like regulator of bladder cancer growth, acting through a moonlighting role unrelated to its glycogen-debranching enzymatic function."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.3892/br.2017.907"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/2020_Benjamin Weinhaus_28584628.pdf"
+fulltext_url: "https://drive.google.com/file/d/1VRiwPLw1uAUSYt_80r8_LROzBqVwJ3RU/view"
+fulltext_sha256: "f84a7fb1f69216081d2ef53d36b2074797b9eea64dce484782c377b93d06ac9d"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "open-access"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[AGL-Protein-Structure-And-Catalytic-Mechanism]]"

@@ -4,6 +4,12 @@ title: "Takeda 2023 — Novel AGL Variants Co-Occur With Pulmonary Veno-Occlusiv
 description: "A 24-year-old with GSD-IIIb and two novel AGL null variants developed multi-drug-resistant pulmonary veno-occlusive disease of unknown mechanistic connection to the AGL loss."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.3389/fgene.2023.1148067"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/2023_Akito Shindo_37035733.pdf"
+fulltext_url: "https://drive.google.com/file/d/18kg4cML_JTT4sKVtZ2b_NGif_uf-0_4K/view"
+fulltext_sha256: "52ff9e6adb354ad588f837fe22db7847c95e7cd9a9fda30ed0e1cb600d5052a6"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "open-access"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[Pulmonary-Vascular-Disease-In-GSD-III]]"

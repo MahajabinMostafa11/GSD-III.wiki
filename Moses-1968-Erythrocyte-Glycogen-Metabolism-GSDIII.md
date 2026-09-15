@@ -4,6 +4,12 @@ title: "Moses 1968 — Active Glycogen Metabolism Demonstrated in GSD-III Erythr
 description: "Glycogen-rich GSD-III erythrocytes show active synthesis and degradation enzymology, with glucosyl units accumulating at the core of the glycogen molecule where amylo-1,6-glucosidase would normally act."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1172/JCI105826"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/1968_S W Moses_5240360.pdf"
+fulltext_url: "https://drive.google.com/file/d/1700tb81v5lOCvpNXIXOtW3uhbTxKN4Bw/view"
+fulltext_sha256: "3a5321a1d22f9e5431d36f34bcfedccfe3084af1e445d83afeb38167b143e89f"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "open-access"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 tags: [mechanism/enzyme-assay, evidence/mechanistic]

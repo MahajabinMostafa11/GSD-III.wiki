@@ -4,6 +4,12 @@ title: "Narayanachar 2022 — Molecular Profiling of the Largest Asian Indian Gl
 description: "The largest reported Indian GSD cohort (57 individuals, 7 subtypes), with GSD-III the single largest subgroup and 12 novel AGL variants identified."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.1371/journal.pone.0270373"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/2022_Tejashwini Vittal Kumar_35834487.pdf"
+fulltext_url: "https://drive.google.com/file/d/17YhGukyCvEKXNYuE0DMRmZub92qOfsxV/view"
+fulltext_sha256: "3db1ad98c1af3664235ebf53496a8b20885d53cdeeb935f076df64d34c44a0fd"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "open-access"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[AGL-Mutation-Surveys-By-Region]]"

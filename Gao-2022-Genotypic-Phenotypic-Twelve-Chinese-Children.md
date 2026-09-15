@@ -4,6 +4,12 @@ title: "Gao 2022 — Whole Exome Sequencing Distinguishes Overlapping GSD Subtyp
 description: "Whole exome sequencing of 12 Chinese children with suspected glycogen storage disease, identifying 18 variants (9 novel) across GAA, AGL, PYGL, and PHKA2 and noting GSD-III, VI, and IX are clinically indistinguishable by liver size or labs alone."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.3389/fgene.2022.932760"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/2022_Rui Dong_36105079.pdf"
+fulltext_url: "https://drive.google.com/file/d/1cdvBjC-_izR-n9BEAzGdL4QXoCeX79PY/view"
+fulltext_sha256: "fce4785c84f13943085eb3b69232e32f6ecc3faf93b9909a69cd5d3cbd77b79e"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "open-access"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[AGL-Mutation-Surveys-By-Region]]"

@@ -4,6 +4,12 @@ title: "Cekmen 2022 — Anesthetic Management for Dental Surgery in a Child With
 description: "A case report of general-anesthesia dental sedation in a GSD-IIIa child awaiting liver transplantation, highlighting airway, glucose, and drug-metabolism precautions."
 up: "[[Publications-GSD-Corpus]]"
 source: "https://doi.org/10.17245/jdapm.2022.22.6.451"
+fulltext: "gdrive:LLM-Wiki-FullText/GSD-III/2023_Bugra Aykenar_36601131.pdf"
+fulltext_url: "https://drive.google.com/file/d/1UpKGKpHcZYM7nZkkH7QGHy1HF_PF7jjH/view"
+fulltext_sha256: "26373676ae951cc67070aa47d36cd8496f61b9849e0cf179ffc673c08512eb1b"
+fulltext_fetched: "2026-09-15"
+fulltext_access: "open-access"
+fulltext_by: "MahajabinMostafa11"
 ingestion_depth: abstract
 concept: "[[GSD-III]]"
 supports: "[[GSD-III-Perioperative-Management]]"
