@@ -11,7 +11,7 @@ tags: [intervention/gene-therapy, evidence/mechanistic]
 evidence: C
 lifecycle: active
 sources: ["https://doi.org/10.1155/acg2/4639392"]
-updated: 2026-09-13
+updated: 2026-09-14
 ---
 
 # Sun 2025 — Long-Term AAV Dual-Promoter Gene Therapy Corrects Murine GSD-III
@@ -20,7 +20,7 @@ Sun, Choi, Yi, Lim & Liao, "Long-Term Correction of Murine Glycogen Storage Dise
 
 ## Contribution
 
-This is a genuinely distinct paper from the group's contemporaneous "Sun, Barzi & Eisner 2025" MyoAAV capsid study, despite the shared prolific Duke gene-therapy authorship and near-identical publication year — this paper's specific contribution is a long-term durability comparison isolating the dual promoter's mechanism, not a capsid-engineering dose-reduction strategy.
+This is a genuinely distinct paper from the group's contemporaneous "Sun, Barzi & Eisner 2025" MyoAAV capsid study, despite the shared prolific Duke gene-therapy authorship and near-identical publication year — this paper's specific contribution is a long-term durability comparison isolating the dual promoter's mechanism, not a capsid-engineering dose-reduction strategy. [Yi 2026](Yi-2026-MyoAAV4A-Aged-Mice-Long-Term-Correction) later combines this paper's dual-promoter transgene with the MyoAAV4A capsid and tests it in aged mice with established disease, a setting this paper did not cover.
 
 ## Key findings
 
@@ -38,6 +38,7 @@ This is a genuinely distinct paper from the group's contemporaneous "Sun, Barzi 
 DOI: [10.1155/acg2/4639392](https://doi.org/10.1155/acg2/4639392) · PMID: 41059362.
 
 ## See also
+- [Yi 2026 — MyoAAV4A Reverses GSD-III Pathology in Aged Mice, Long-Term Correction in Young Adults](Yi-2026-MyoAAV4A-Aged-Mice-Long-Term-Correction)
 - [Lim 2022 — A Liver-Specific/Ubiquitous Dual Promoter Suppresses Pullulanase-Induced Cytotoxic T Cell Response in Adult GSD IIIa Mice](Lim-2022-Dual-Promoter-Suppresses-Cytotoxic-T-Cell-Response)
 - [Gene Therapy For GSD-III](Gene-Therapy-For-GSD-III)
 - [Monteillet 2019 — Gene Therapy Challenges GSD I/III](Monteillet-2019-Gene-Therapy-Challenges-GSD-I-III)

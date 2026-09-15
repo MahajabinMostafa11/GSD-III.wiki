@@ -28,7 +28,7 @@ Several documented cases show GSD-III confused with other conditions in both dir
 
 ## A comorbidity, not a misdiagnosis
 
-**Vahabi, Nilipour & Hosseini 2024** (see [Dual-Diagnosis Cases In GSD-III](Dual-Diagnosis-Cases-In-GSD-III)): a case where [celiac disease](Celiac-Disease) dominated the presenting picture and delayed recognition of co-occurring GSD-III — a comorbidity that complicates diagnosis without being a true misdiagnosis.
+**[Vahabi, Nilipour & Hosseini 2024](Vahabi-2023-Celiac-Disease-GSD-III-Comorbidity)** (see [Dual-Diagnosis Cases In GSD-III](Dual-Diagnosis-Cases-In-GSD-III)): a case where [celiac disease](Celiac-Disease) dominated the presenting picture and delayed recognition of co-occurring GSD-III — a comorbidity that complicates diagnosis without being a true misdiagnosis.
 
 Each comparator disease above links to its own entity page carrying a verified MONDO binding in frontmatter (looked up via `scripts/kg/lookup-ontology-term.py lookup --prefix mondo --query "<term>" --exact`, or a stated fuzzy fallback), never hand-typed.
 

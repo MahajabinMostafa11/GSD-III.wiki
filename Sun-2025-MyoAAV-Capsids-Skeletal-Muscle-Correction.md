@@ -11,7 +11,7 @@ tags: [intervention/gene-therapy, evidence/mechanistic]
 evidence: C
 lifecycle: active
 sources: ["https://doi.org/10.1016/j.omtm.2025.101567"]
-updated: 2026-09-13
+updated: 2026-09-14
 ---
 
 # Sun 2025 — High-Potency MyoAAV Capsids Enable Skeletal Muscle Correction at 10-Fold Lower Dose
@@ -31,13 +31,14 @@ This is a genuinely distinct paper from the group's contemporaneous "Sun, Choi &
 
 ## Where this intersects with the project
 
-[Gene Therapy For GSD-III](Gene-Therapy-For-GSD-III) already cites this paper directly, describing "Yi, Liao & Zhang 2026 and **Sun, Barzi & Eisner 2025**: packaged the same dual-promoter transgene into muscle-tropic 'MyoAAV' capsids, achieving markedly higher transduction at **10-fold lower doses**." [Monteillet 2019](Monteillet-2019-Gene-Therapy-Challenges-GSD-I-III) is reciprocally cited as identifying "the need for high vector doses to reach muscle/kidney" as a translational obstacle this MyoAAV capsid work directly addresses. [Puzzo 2018](Puzzo-2018-Liver-Muscle-Targeted-Gene-Transfer) is cited as the foundational paper establishing the liver/muscle dual-organ-targeting requirement that this capsid work, alongside Lim 2020's Pullulanase approach, builds on and addresses.
+[Gene Therapy For GSD-III](Gene-Therapy-For-GSD-III) already cites this paper directly, describing "[Yi, Liao & Zhang 2026](Yi-2026-MyoAAV4A-Aged-Mice-Long-Term-Correction) and **Sun, Barzi & Eisner 2025**: packaged the same dual-promoter transgene into muscle-tropic 'MyoAAV' capsids, achieving markedly higher transduction at **10-fold lower doses**." [Yi 2026](Yi-2026-MyoAAV4A-Aged-Mice-Long-Term-Correction) extends this paper's MyoAAV4A capsid to aged mice with established disease and to 9-month durability — a translatability check this 6-week study didn't perform. [Monteillet 2019](Monteillet-2019-Gene-Therapy-Challenges-GSD-I-III) is reciprocally cited as identifying "the need for high vector doses to reach muscle/kidney" as a translational obstacle this MyoAAV capsid work directly addresses. [Puzzo 2018](Puzzo-2018-Liver-Muscle-Targeted-Gene-Transfer) is cited as the foundational paper establishing the liver/muscle dual-organ-targeting requirement that this capsid work, alongside Lim 2020's Pullulanase approach, builds on and addresses.
 
 ## Link to the source
 
 DOI: [10.1016/j.omtm.2025.101567](https://doi.org/10.1016/j.omtm.2025.101567) · PMID: 40932992.
 
 ## See also
+- [Yi 2026 — MyoAAV4A Reverses GSD-III Pathology in Aged Mice, Long-Term Correction in Young Adults](Yi-2026-MyoAAV4A-Aged-Mice-Long-Term-Correction)
 - [Lim 2022 — A Liver-Specific/Ubiquitous Dual Promoter Suppresses Pullulanase-Induced Cytotoxic T Cell Response in Adult GSD IIIa Mice](Lim-2022-Dual-Promoter-Suppresses-Cytotoxic-T-Cell-Response)
 - [Gene Therapy For GSD-III](Gene-Therapy-For-GSD-III)
 - [Monteillet 2019 — Gene Therapy Challenges GSD I/III](Monteillet-2019-Gene-Therapy-Challenges-GSD-I-III)

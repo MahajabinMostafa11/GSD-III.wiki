@@ -47,7 +47,7 @@ updated: 2026-09-14
 
 ## Animal-model corroboration
 
-**[Moggio et al. 2018](Moggio-2018-Glucose-Free-High-Protein-Diet-Mice)**: a glucose-free/high-protein diet improved muscle performance and reduced hepatomegaly ~20% through 10 months in GSD-III mice, outperforming high-protein-only — the same "reduce carbohydrate, raise protein" direction as the human case reports, with a controlled comparison arm no human study here has. **Du, Zhang & Cao 2026**: in a cardiac-specific knockout mouse, both High-Protein and High-Protein-High-Fat diets restored systolic function, but the High-Fat variant induced hyperlipidemia the other avoided — the first controlled, randomized animal-model test of the high-protein-vs-high-fat question Rigoldi 2020 raised but couldn't answer with a control arm.
+**[Moggio et al. 2018](Moggio-2018-Glucose-Free-High-Protein-Diet-Mice)**: a glucose-free/high-protein diet improved muscle performance and reduced hepatomegaly ~20% through 10 months in GSD-III mice, outperforming high-protein-only — the same "reduce carbohydrate, raise protein" direction as the human case reports, with a controlled comparison arm no human study here has. **[Du, Zhang & Cao 2026](Du-2026-High-Protein-Diet-Cardiac-AGL-Knockout)**: in a cardiac-specific knockout mouse, both High-Protein and High-Protein-High-Fat diets restored systolic function, but the High-Fat variant induced hyperlipidemia the other avoided — the first controlled, randomized animal-model test of the high-protein-vs-high-fat question Rigoldi 2020 raised but couldn't answer with a control arm.
 
 ## Guidelines and consensus
 

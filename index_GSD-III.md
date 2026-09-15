@@ -542,6 +542,22 @@ Entity pages for other diseases cited in this corpus for differential diagnosis,
 - [Hoeller 2015](Hoeller-2015-Ketogenic-Diets-Inherited-Metabolic-Disorders-Review) — ketogenic diets across inherited metabolic disorders (general review, GSD included but not singled out)
 - [Sepulveda 2018](Sepulveda-2018-Colombian-GSDIII-Molecular-Clinical-Characterization) — molecular and clinical characterization of 10 Colombian GSD-III patients
 
+#### Batch 3 (2019–2026, 12 pages) — final batch, Group B filtered-subset backfill complete
+- [Franconi 2020](Franconi-2020-Plant-Expression-Recombinant-hGDE) — recombinant human GDE expressed, soluble and active, in plants and hairy roots
+- [Korula 2020](Korula-2020-Hepatic-Glycogenoses-Single-Center-Study) — 20-patient single-center hepatic-GSD cohort including 3 GSD-III
+- [Tylki-Szymanska 2020](Tylki-Szymanska-2020-Over-20-Year-Follow-Up-Hepatic-GSD) — 20+ year follow-up across hepatic GSD-I/III/VI/IX
+- [Hu 2020](Hu-2020-Chinese-Cohort-Genetic-Treatment-Monitoring) — 11 Chinese GSD-IIIa children, 20 AGL variants, 6 developed ventricular hypertrophy despite treatment
+- [Matsubara 2020](Matsubara-2020-Fluorogenic-Branched-Dextrin-GDE-Assay) — a 48-fold higher-yield fluorogenic substrate for GDE activity assays
+- [Feng 2021](Feng-2021-Novel-Homozygous-Splicing-Mutation-Severe-Myopathy) — novel AGL splicing mutation with unusually early, severe myopathy
+- [Ahmed 2022](Ahmed-2022-Pakistan-GSD-Cohort-Molecular-Spectrum) — 55-patient/26-family Pakistani cohort, GSD-III the most common subtype
+- [Vahabi 2023](Vahabi-2023-Celiac-Disease-GSD-III-Comorbidity) — co-occurring celiac disease and GSD-III in a 5-year-old
+- [Franconi 2024](Franconi-2024-Synthetic-Gene-Functional-hGDE) — synthetic codon-optimized GDE gene functional in E. coli and human cells
+- [Koralla 2026](Koralla-2026-Pediatric-Case-Report-Molecular-Diagnosis) — pediatric case with a homozygous AGL nonsense mutation, persistent hepatomegaly despite therapy
+- [Yi 2026](Yi-2026-MyoAAV4A-Aged-Mice-Long-Term-Correction) — MyoAAV4A gene therapy reverses established disease in aged mice, durable to 9 months in young adults
+- [Du 2026](Du-2026-High-Protein-Diet-Cardiac-AGL-Knockout) — high-protein diet corrects cardiomyopathy in a cardiac-specific AGL knockout mouse without high-fat's hyperlipidemia
+
+**Group B filtered-subset backfill complete**: 45 (batch 1) + 46 (batch 2) + 12 (batch 3) = 103 pages created against the 116-paper filtered-subset estimate. The 13-page gap is accounted for, not silently absorbed: several candidates turned out on individual review to be undocumented recall-imprecision mismatches or too-thin-to-synthesize records (routed instead into [Corpus Curation Pipeline](Corpus-Curation-Pipeline)'s exclusion lists across all three batches), and a handful of others turned out to already be cited inline by author/year elsewhere in this wiki without a literal PMID string — missed by the original Group A/B literal-PMID-match split — and were linked back to their existing hub mentions instead of being double-counted as new pages once found (Yi 2026, Du 2026, and Vahabi 2023 in this batch).
+
 ## Corpus & Methodology
 - [Publications GSD Corpus](Publications-GSD-Corpus) — 811-record bibliographic corpus of GSD-III literature (Google Scholar/PubMed/Web of Science, 1959–2026)
 - [Corpus Curation Pipeline](Corpus-Curation-Pipeline) — three-source triangulation, needs_review/corpus_excluded quality flags, LLM-based enrichment methodology
