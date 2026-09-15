@@ -32,6 +32,7 @@ GSD-III's combination of hypoglycemia risk, delayed anesthetic recovery, and ble
 
 ## See also
 
+- [Veyckemans 2010 — Perioperative Management of Metabolic Disease](Veyckemans-2010-Perioperative-Management-Metabolic-Disease-Child)
 - [Liver Transplantation In GSD-III](Liver-Transplantation-In-GSD-III)
 - [GSD-III Cardiomyopathy Prevalence And Progression](GSD-III-Cardiomyopathy-Prevalence-And-Progression)
 - [GSD-III](GSD-III)

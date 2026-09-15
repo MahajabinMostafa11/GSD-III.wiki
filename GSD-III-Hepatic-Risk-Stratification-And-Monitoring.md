@@ -29,6 +29,7 @@ These thresholds complement the biomarker candidates on [GSD-III Other Candidate
 
 ## See also
 
+- [Calcado 1991 — Serum ECM Markers Across GSD-I/III/IX](Calcado-1991-Serum-ECM-Markers-Metabolic-Control-Hepatic-Pathology)
 - [GSD-III Hepatic Adenoma And HCC Risk](GSD-III-Hepatic-Adenoma-And-HCC-Risk)
 - [GSD-III Other Candidate Biomarkers](GSD-III-Other-Candidate-Biomarkers)
 - [GSD-III](GSD-III)

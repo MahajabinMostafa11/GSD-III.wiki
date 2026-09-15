@@ -23,6 +23,7 @@ Non-invasive imaging and spectroscopy findings that distinguish GSD-III from oth
 
 ## See also
 
+- [Wick 1990 — In Vivo 13C NMR Glycogen Quantification](Wick-1990-In-Vivo-13C-NMR-Glycogen-Quantification)
 - [GSD-III Differential Diagnosis Pitfalls](GSD-III-Differential-Diagnosis-Pitfalls)
 - [GSD-III Functional And Enzymatic Testing](GSD-III-Functional-And-Enzymatic-Testing)
 - [GSD-III](GSD-III)

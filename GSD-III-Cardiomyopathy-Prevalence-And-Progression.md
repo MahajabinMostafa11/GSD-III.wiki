@@ -43,6 +43,8 @@ This page is marked `hub: true`: several treatment, comorbidity, and case pages 
 
 ## See also
 
+- [Kobayashi 1992 — Myocardial Fibrosis and Cardiac Failure Case](Kobayashi-1992-Myocardial-Fibrosis-Cardiac-Failure-Case)
+- [Tsurui 1996 — Nine Cases of Debrancher Deficiency With Muscle Weakness](Tsurui-1996-Nine-Cases-Muscle-Weakness-Clinicobiochemical)
 - [GSD-III Cardiac Imaging And Arrhythmia Risk](GSD-III-Cardiac-Imaging-And-Arrhythmia-Risk)
 - [Cornstarch Therapy For GSD-III](Cornstarch-Therapy-For-GSD-III)
 - [Hubert 2016](Hubert-2016-GSDIII-Natural-History)

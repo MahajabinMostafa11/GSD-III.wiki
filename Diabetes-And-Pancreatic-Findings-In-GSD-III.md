@@ -37,6 +37,8 @@ Three further single-cohort or single-case findings, of the same evidentiary wei
 
 ## See also
 
+- [Ferguson 1997 — Hyperinsulinism Reversed by Dietary Manipulation](Ferguson-1997-Hyperinsulinism-Reversed-Dietary-Manipulation)
+- [Wemeau 2012 — Adult Hypoglycemia From Inherited Metabolic Disease](Wemeau-2012-Adult-Hypoglycemia-Inherited-Metabolic-Disease-Review)
 - [Reproductive Endocrinology In GSD-III](Reproductive-Endocrinology-In-GSD-III)
 - [Growth And Growth Hormone In GSD-III](Growth-And-Growth-Hormone-In-GSD-III)
 - [GSD-III](GSD-III)

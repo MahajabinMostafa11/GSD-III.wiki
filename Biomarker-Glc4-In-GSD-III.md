@@ -35,6 +35,8 @@ Urinary glucose tetrasaccharide (Glc4), an established [GSD-II (Pompe disease)](
 
 ## See also
 
+- [Kumlien 1989 — Limit-Dextrin Oligosaccharide Structures](Kumlien-1989-Alpha-Limit-Dextrin-Oligosaccharide-Structures)
+- [Alvarez 1991 — Urinary Oligosaccharide Profile](Alvarez-1991-Urinary-Oligosaccharide-Profile-Glycogen-Breakdown)
 - [Creatine Kinase As A GSD-III Biomarker](Biomarker-Creatine-Kinase-In-GSD-III)
 - [GSD-III Other Candidate Biomarkers](GSD-III-Other-Candidate-Biomarkers)
 - [Canine Models Of GSD-III](Canine-Models-Of-GSD-III)

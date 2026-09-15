@@ -9,7 +9,7 @@ evidence: C
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-13
+updated: 2026-09-14
 ---
 
 # AGL Mutation Surveys By Region
@@ -48,6 +48,9 @@ Korea: **[Choi, Kim & Eun 2008](Choi-2008-First-Adult-GSD-IIIa-Korea)** (first a
 
 ## See also
 
+- [Jinno 2000 — 5' Splice-Junction Mutation, Japanese GSD-IIIa](Jinno-2000-Splice-Junction-Mutation-Japanese-GSDIIIa)
+- [Comi 2007 — Italian GSD-III Cohort Review](Comi-2007-Italian-GSDIII-Cohort-Clinical-Molecular-Review)
+- [Sepulveda 2018 — Colombian GSD-III Cohort](Sepulveda-2018-Colombian-GSDIII-Molecular-Clinical-Characterization)
 - [c.1735+1G>T — Recurrent Chinese AGL Splice Variant](Mutation-c1735plus1GT)
 - [c.2681+1G>A — Most Frequent Italian AGL Mutation](Mutation-c2681plus1GA)
 - [AGL Genotype-Phenotype Correlation](AGL-Genotype-Phenotype-Correlation)

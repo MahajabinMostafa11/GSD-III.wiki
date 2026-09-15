@@ -37,6 +37,8 @@ Complements [Clinical Trials In GSD-III](Clinical-Trials-In-GSD-III) (GLYDE is o
 
 ## See also
 
+- [Antillon Klussmann 1991 — New Aspects in Nutritional Management](Antillon-Klussmann-1991-Nutritional-Management-New-Aspects)
+- [Constantine 1998 — Successful Pregnancy Managed With Cornstarch](Constantine-1998-Successful-Pregnancy-Cornstarch-Supplements)
 - [Creatine Kinase As A GSD-III Biomarker](Biomarker-Creatine-Kinase-In-GSD-III)
 - [GSD-III Dietary Guidelines, Consensus, And Decompensation Triggers](GSD-III-Dietary-Guidelines-And-Consensus)
 - [GSD-III Gut Microbiome Research](GSD-III-Gut-Microbiome-Research)

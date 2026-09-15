@@ -51,6 +51,8 @@ This page is marked `hub: true`: all 17 named-mutation entity pages carry `up:` 
 
 ## See also
 
+- [Nonaka 2001 — Exon 11 Skipping Mutation, Fatal GSD-IIId](Nonaka-2001-Exon-11-Skipping-Mutation-GSDIIId-Fatal)
+- [Al-Jbali 2011 — Consanguineous SNP Annotation (AGL/COL6A2)](Al-Jbali-2011-Consanguineous-SNP-Annotation-AGL-COL6A2)
 - [AGL Recurrent Mutations](AGL-Recurrent-Mutations)
 - [AGL Mutation Surveys By Region](AGL-Mutation-Surveys-By-Region)
 - [Uniparental Isodisomy In GSD-III](Uniparental-Isodisomy-In-GSD-III)

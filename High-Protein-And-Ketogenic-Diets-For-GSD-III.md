@@ -10,7 +10,7 @@ evidence: C
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-13
+updated: 2026-09-14
 ---
 
 # High-Protein And Ketogenic Diets For GSD-III
@@ -59,6 +59,8 @@ Across case reports, small series, two randomized trials, a national guideline, 
 
 ## See also
 
+- [Burda 2015 — Recent Advances in Hepatic GSD](Burda-2015-Hepatic-Glycogen-Storage-Disorders-Recent-Advances-Review)
+- [Hoeller 2015 — Ketogenic Diets Across Inherited Metabolic Disorders](Hoeller-2015-Ketogenic-Diets-Inherited-Metabolic-Disorders-Review)
 - [Biotinidase Activity As A GSD-III Biomarker](Biomarker-Biotinidase-In-GSD-III)
 - [Creatine Kinase As A GSD-III Biomarker](Biomarker-Creatine-Kinase-In-GSD-III)
 - [GSD-III Dietary Guidelines, Consensus, And Decompensation Triggers](GSD-III-Dietary-Guidelines-And-Consensus)

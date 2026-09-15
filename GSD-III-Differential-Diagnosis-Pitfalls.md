@@ -34,6 +34,8 @@ Each comparator disease above links to its own entity page carrying a verified M
 
 ## See also
 
+- [Zeybek 2015 — Suspected Fabry Disease, Confirmed GSD-III](Zeybek-2015-Fabry-Suspected-GSDIII-Confirmed-Diagnostic-Ambiguity)
+- [Kappes-Horn 2006 — Polyglycosan Body Myopathy Differential](Kappes-Horn-2006-Polyglycosan-Body-Myopathy-Differential-Diagnosis)
 - [The GSD-III Facial-Phenotype Dispute](GSD-III-Facial-Phenotype-Dispute)
 - [GSD-III Functional And Enzymatic Testing](GSD-III-Functional-And-Enzymatic-Testing)
 - [GSD-III Imaging And Spectroscopy](GSD-III-Imaging-And-Spectroscopy)

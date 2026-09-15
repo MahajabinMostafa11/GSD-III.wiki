@@ -30,6 +30,7 @@ GSD-III's hyperlipidemia is not a single uniform phenomenon across hepatic GSD s
 
 ## See also
 
+- [Li 2014 — Inherent Lipid Metabolic Dysfunction in GSD-IIIa](Li-2014-Inherent-Lipid-Metabolic-Dysfunction-GSDIIIa)
 - [Bone Density In GSD-III](Bone-Density-In-GSD-III)
 - [Atherosclerosis Risk Dispute In GSD-III](Atherosclerosis-Risk-Dispute-In-GSD-III)
 - [High-Protein And Ketogenic Diets For GSD-III](High-Protein-And-Ketogenic-Diets-For-GSD-III)

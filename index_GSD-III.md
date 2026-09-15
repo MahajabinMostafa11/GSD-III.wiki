@@ -494,6 +494,54 @@ Entity pages for other diseases cited in this corpus for differential diagnosis,
 - [Chistova 1988](Chistova-1988-Hepatic-Form-Glycogenosis-Children) — clinico-biochemical and morphological characteristics of hepatic glycogenosis in children
 - [Murase 1988](Murase-1988-31P-NMR-Case-Type-III-Glycogenosis) — 31P-NMR study of a case of type III glycogenosis
 
+#### Batch 2 (1988–2018, 46 pages)
+- [Sawicka 1988](Sawicka-1988-Ultrastructural-Muscle-Fiber-Splitting) — ultrastructural EM study of muscle fiber splitting in GSD-III (title-only record, MeSH-confirmed)
+- [Nadjari 1989](Nadjari-1989-Hepatomegaly-In-Utero-Type-III-Glycogenosis) — fetal hepatomegaly detected in utero, later diagnosed as type III glycogenosis (title-only record)
+- [Kumlien 1989](Kumlien-1989-Alpha-Limit-Dextrin-Oligosaccharide-Structures) — full structural/immunochemical analysis of three urinary limit-dextrin oligosaccharides, precursor to Glc4 biomarker work
+- [Lapidot 1990](Lapidot-1990-13C-Labelled-Precursors-Carbohydrate-Disorders) — 13C-labelled precursor study finds glucose-isotopomer changes specific to GSD-III, not GSD-I
+- [Wick 1990](Wick-1990-In-Vivo-13C-NMR-Glycogen-Quantification) — in vivo 13C NMR shows 2-3x elevated liver/muscle glycogen in a GSD-IIIA patient
+- [Furutani 1990](Furutani-1990-Cultured-Fibroblast-Debrancher-Properties) — cultured fibroblasts retain ~50% debrancher activity but show minimal glycogen accumulation
+- [Ohnishi 1990](Ohnishi-1990-Juvenile-Muscle-Histopathology) — histopathology of a juvenile type III glycogenosis muscle biopsy
+- [Kobayashi 1990](Kobayashi-1990-Purine-Degradation-Hyperthyroidism-GSDIII) — excess purine degradation in skeletal muscle with comorbid hyperthyroidism (title-only record, MeSH-confirmed)
+- [Kazlas 1991](Kazlas-1991-Amylo-Glucosidase-Chorion-Biopsy-Prenatal) — chorionic-villus debrancher-enzyme assay for first-trimester GSD-III prenatal diagnosis
+- [Antillon Klussmann 1991](Antillon-Klussmann-1991-Nutritional-Management-New-Aspects) — new aspects in GSD-III nutritional management (title-only record)
+- [Alvarez 1991](Alvarez-1991-Urinary-Oligosaccharide-Profile-Glycogen-Breakdown) — urinary oligosaccharide profiling across hepatic glycogenoses with glycogen-breakdown-pathway defects (title-only record)
+- [Veneselli 1991](Veneselli-1991-Electromyographic-Aspects-Metabolic-Myopathies) — EMG differential diagnosis across pediatric metabolic myopathies including GSD-III (title-only record, MeSH-confirmed)
+- [Calcado 1991](Calcado-1991-Serum-ECM-Markers-Metabolic-Control-Hepatic-Pathology) — serum extracellular-matrix markers track hepatic pathology across GSD-I/III/IX
+- [Oehme 1991](Oehme-1991-Gerty-Theresa-Cori-Biography) — historical biography of Gerty Theresa Cori, GSD-III's eponymous discoverer (non-clinical)
+- [Arias 1992](Arias-1992-Hepatic-Glycogenosis-Pediatric-Clinical-Biochemical) — clinical/biochemical characterization of 8 pediatric GSD-III patients (Venezuela)
+- [Kobayashi 1992](Kobayashi-1992-Myocardial-Fibrosis-Cardiac-Failure-Case) — a case of type III glycogenosis with marked myocardial fibrosis and cardiac failure (title-only record)
+- [Ladero Quesada 1994](Ladero-Quesada-1994-GSDIII-Crohn-Amyloidosis-Coincidence) — coincidental GSD-III, Crohn disease, ankylosing spondylitis, and secondary amyloidosis in one patient
+- [Tsurui 1996](Tsurui-1996-Nine-Cases-Muscle-Weakness-Clinicobiochemical) — progressive muscle weakness and cardiac involvement common in 9 Japanese debrancher-deficiency patients
+- [Alaejos Fuentes 1997](Alaejos-Fuentes-1997-Central-Motor-Conduction-Distal-Weakness) — normal central motor conduction despite distal myopathic weakness in a GSD-III case
+- [Bodamer 1997](Bodamer-1997-Glucose-Turnover-Measurement-Methodology) — stable-isotope glucose-turnover methodology applied to GSD-I and GSD-III
+- [Ferguson 1997](Ferguson-1997-Hyperinsulinism-Reversed-Dietary-Manipulation) — symptomatic hyperinsulinism reversed by dietary manipulation (title-only record)
+- [Bodamer 1997 (leucine kinetics)](Bodamer-1997-Leucine-Glucose-Kinetics-GSDIIIa) — leucine and glucose kinetics in GSD-IIIa (title-only record)
+- [Owada 1998](Owada-1998-Glycogen-Debranching-Enzyme-Deficiency-Review) — glycogen debranching enzyme deficiency (Japanese syndrome-series review chapter, title-only record)
+- [Constantine 1998](Constantine-1998-Successful-Pregnancy-Cornstarch-Supplements) — successful pregnancy in GSD-III managed with cornstarch supplements (title-only record)
+- [Lee 1999](Lee-1999-Successful-Pregnancy-Cornstarch-Reply) — reply to Constantine 1998's cornstarch-managed-pregnancy case (title-only record)
+- [Elpeleg 1999](Elpeleg-1999-Molecular-Background-Glycogen-Metabolism-Disorders) — review of the molecular background of glycogen metabolism disorders
+- [Amato 2000](Amato-2000-Acid-Maltase-Deficiency-Related-Myopathies-Review) — static glycogen-storage myopathies review including debrancher-enzyme deficiency
+- [Kyle 2000](Kyle-2000-Gerty-Cori-Nobel-Laureate-Biography) — historical biography of Gerty Cori, Nobel laureate and GSD-III's eponymous discoverer (non-clinical)
+- [Jinno 2000](Jinno-2000-Splice-Junction-Mutation-Japanese-GSDIIIa) — 5' splice-junction AGL mutation identified in a Japanese GSD-IIIa patient
+- [Tsujino 2001](Tsujino-2001-Glycogen-Debranching-Enzyme-Deficiency-Review) — glycogen debranching enzyme deficiency/Forbes-Cori disease (Japanese syndrome-series review chapter, title-only record)
+- [Nonaka 2001](Nonaka-2001-Exon-11-Skipping-Mutation-GSDIIId-Fatal) — novel exon 11 skipping mutation in a fatal GSD-IIId case
+- [Yamasaki 2003](Yamasaki-2003-Secondary-Hyperuricemia-GSD-Types) — secondary hyperuricemia across GSD types I, III, V, and VII (title-only record)
+- [Kappes-Horn 2006](Kappes-Horn-2006-Polyglycosan-Body-Myopathy-Differential-Diagnosis) — adult polyglycosan body myopathy differential spanning branching- and debranching-enzyme deficiency
+- [Comi 2007](Comi-2007-Italian-GSDIII-Cohort-Clinical-Molecular-Review) — clinical, biochemical, and genetic features across a large Italian GSD-III cohort
+- [Veyckemans 2010](Veyckemans-2010-Perioperative-Management-Metabolic-Disease-Child) — perioperative management of the child with a known metabolic disease, including GSD-III (title-only record, MeSH-confirmed)
+- [Donner 2010](Donner-2010-Metabolic-Liver-Disorders-Review-Part2) — metabolic liver disorders review, part 2: GSD among hereditary hepatic conditions (title-only record, MeSH-confirmed)
+- [Al-Jbali 2011](Al-Jbali-2011-Consanguineous-SNP-Annotation-AGL-COL6A2) — consanguineous homozygosity confirms two SNPs (AGL, COL6A2) as disease-causing
+- [Wemeau 2012](Wemeau-2012-Adult-Hypoglycemia-Inherited-Metabolic-Disease-Review) — adult hypoglycemia from inherited metabolic disease, with GSD-III as a presenting example
+- [Biedron 2014](Biedron-2014-Polish-Twins-Epilepsy-GSDIIIb) — epilepsy co-occurring with GSD-IIIb in Polish twin sisters
+- [Li 2014](Li-2014-Inherent-Lipid-Metabolic-Dysfunction-GSDIIIa) — compound heterozygous AGL mutations underlie inherent lipid dysfunction in GSD-IIIa
+- [Kapustina 2014](Kapustina-2014-Mitochondrial-Dysfunction-Hepatic-GSD-Children) — mitochondrial enzyme dysfunction across hepatic GSD subtypes in 53 children
+- [Evans 2015](Evans-2015-Founder-Mutations-Old-Meets-New-Commentary) — commentary on identifying founder mutations, illustrated by the Inuit GSD-III debrancher-enzyme mutation
+- [Zeybek 2015](Zeybek-2015-Fabry-Suspected-GSDIII-Confirmed-Diagnostic-Ambiguity) — two cases referred for suspected Fabry disease, one confirmed as GSD-III
+- [Burda 2015](Burda-2015-Hepatic-Glycogen-Storage-Disorders-Recent-Advances-Review) — recent-advances review: high-protein/fat diet improves GSD-III cardiomyopathy, long-term benefit unproven
+- [Hoeller 2015](Hoeller-2015-Ketogenic-Diets-Inherited-Metabolic-Disorders-Review) — ketogenic diets across inherited metabolic disorders (general review, GSD included but not singled out)
+- [Sepulveda 2018](Sepulveda-2018-Colombian-GSDIII-Molecular-Clinical-Characterization) — molecular and clinical characterization of 10 Colombian GSD-III patients
+
 ## Corpus & Methodology
 - [Publications GSD Corpus](Publications-GSD-Corpus) — 811-record bibliographic corpus of GSD-III literature (Google Scholar/PubMed/Web of Science, 1959–2026)
 - [Corpus Curation Pipeline](Corpus-Curation-Pipeline) — three-source triangulation, needs_review/corpus_excluded quality flags, LLM-based enrichment methodology

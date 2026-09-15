@@ -41,6 +41,8 @@ Draws on the same subtype-genotype link documented in [AGL Genotype-Phenotype Co
 
 ## See also
 
+- [Nadjari 1989 — Hepatomegaly Detected In Utero](Nadjari-1989-Hepatomegaly-In-Utero-Type-III-Glycogenosis)
+- [Kazlas 1991 — Chorionic Villus Debrancher-Enzyme Assay](Kazlas-1991-Amylo-Glucosidase-Chorion-Biopsy-Prenatal)
 - [Fahiminiya 2014 — WES in Consanguineous Qatari Families Reclassifies a GSD-III Diagnosis](Fahiminiya-2014-WES-Qatar-GSD9C-Misdiagnosis)
 - [GSD-III Functional And Enzymatic Testing](GSD-III-Functional-And-Enzymatic-Testing)
 - [AGL Genotype-Phenotype Correlation](AGL-Genotype-Phenotype-Correlation)

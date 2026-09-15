@@ -38,6 +38,12 @@ Before genetic testing existed, GSD-III diagnosis and carrier detection relied o
 
 ## See also
 
+- [Lapidot 1990 — 13C-Labelled Precursor Study](Lapidot-1990-13C-Labelled-Precursors-Carbohydrate-Disorders)
+- [Furutani 1990 — Cultured Fibroblast Debrancher Properties](Furutani-1990-Cultured-Fibroblast-Debrancher-Properties)
+- [Arias 1992 — Pediatric Hepatic Glycogenosis Characterization](Arias-1992-Hepatic-Glycogenosis-Pediatric-Clinical-Biochemical)
+- [Bodamer 1997 — Glucose-Turnover Measurement Methodology](Bodamer-1997-Glucose-Turnover-Measurement-Methodology)
+- [Bodamer 1997 — Leucine and Glucose Kinetics in GSD-IIIa](Bodamer-1997-Leucine-Glucose-Kinetics-GSDIIIa)
+- [Veneselli 1991 — EMG Differential Diagnosis Across Metabolic Myopathies](Veneselli-1991-Electromyographic-Aspects-Metabolic-Myopathies)
 - [The GSD-III Atherosclerosis-Risk Dispute](Atherosclerosis-Risk-Dispute-In-GSD-III)
 - [GSD-III Imaging And Spectroscopy](GSD-III-Imaging-And-Spectroscopy)
 - [GSD-III Genetic And Prenatal Testing](GSD-III-Genetic-And-Prenatal-Testing)

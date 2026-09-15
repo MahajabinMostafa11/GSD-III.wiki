@@ -9,7 +9,7 @@ evidence: D
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-13
+updated: 2026-09-14
 ---
 
 # Dual-Diagnosis Cases In GSD-III
@@ -30,6 +30,8 @@ Each comparator disease above links to its own entity page carrying a verified M
 
 ## See also
 
+- [Ladero Quesada 1994 — GSD-III, Crohn Disease, and Amyloidosis Coincidence](Ladero-Quesada-1994-GSDIII-Crohn-Amyloidosis-Coincidence)
+- [Kobayashi 1990 — Purine Degradation With Comorbid Hyperthyroidism](Kobayashi-1990-Purine-Degradation-Hyperthyroidism-GSDIII)
 - [GSD-III Differential Diagnosis Pitfalls](GSD-III-Differential-Diagnosis-Pitfalls)
 - [Uniparental Isodisomy In GSD-III](Uniparental-Isodisomy-In-GSD-III)
 - [AGL Genotype-Phenotype Correlation](AGL-Genotype-Phenotype-Correlation)
