@@ -9,7 +9,7 @@ evidence: C
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-14
+updated: 2026-09-15
 ---
 
 # Cornstarch Therapy For GSD-III
@@ -18,6 +18,7 @@ updated: 2026-09-14
 
 ## The cornstarch era
 
+- **Bohles, Scharf & Dick 1982** (PMID 6813261, *Infusionstherapie und Klinische Ernährung*): a 4-year-old with hypoglycemic attacks and life-threatening respiratory insufficiency from massive hepatomegaly was managed with total parenteral nutrition, constant nocturnal intragastric drip feeding, and D-thyroxine, achieving liver-size shrinkage — an early (pre-cornstarch-era) precedent for the continuous-feeding strategy Van Teeffelen-Heithoff 1988 and De Parscau 1986 later refined with cornstarch specifically.
 - **Van Teeffelen-Heithoff, Schmidt & Ullrich 1988**: 3 patients successfully switched from continuous nocturnal gastric drip feeding to nocturnal uncooked-cornstarch-in-yogurt, unchanged clinical/laboratory findings over up to 30 months — cornstarch as a more convenient substitute for tube feeding.
 - **Balistreri & Bucuvalas 1990**: in 3 patients with growth failure and asymptomatic hypoglycemia, oral cornstarch as an *initial* treatment maintained normoglycemia, increased growth velocity, decreased aminotransferases — the historical starting point this page's later evidence moves away from.
 - **[Medina Benitez, Leon Sanz & Urruzuno Telleria 1998](Medina-Benitez-1998-Corn-Starch-Treatment-Glycogenosis-I)**: an early Spanish case series (2 GSD-I, 1 GSD-III) dosed raw cornstarch twice nightly (2 g/kg at 1:00 and 5:00 AM); over 1 year this maintained normoglycemia overnight, increased growth rate in 2 of the 3 patients, reduced hepatomegaly in all cases, and — in the 2 patients who had them — reduced existing hepatic adenoma size.

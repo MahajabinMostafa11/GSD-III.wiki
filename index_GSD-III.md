@@ -558,6 +558,20 @@ Entity pages for other diseases cited in this corpus for differential diagnosis,
 
 **Group B filtered-subset backfill complete**: 45 (batch 1) + 46 (batch 2) + 12 (batch 3) = 103 pages created against the 116-paper filtered-subset estimate. The 13-page gap is accounted for, not silently absorbed: several candidates turned out on individual review to be undocumented recall-imprecision mismatches or too-thin-to-synthesize records (routed instead into [Corpus Curation Pipeline](Corpus-Curation-Pipeline)'s exclusion lists across all three batches), and a handful of others turned out to already be cited inline by author/year elsewhere in this wiki without a literal PMID string — missed by the original Group A/B literal-PMID-match split — and were linked back to their existing hub mentions instead of being double-counted as new pages once found (Yi 2026, Du 2026, and Vahabi 2023 in this batch).
 
+### Group B correction batch 1 of 3 (1959–1984, 11 pages) — heuristic-exclusion re-review
+The remaining 138 Group B papers (254 minus the 116-paper filtered subset above) had been presumed already excluded by matching each one's title/authors against `Corpus-Curation-Pipeline.md`'s prose using loose text-overlap heuristics (shared title phrases, author-surname proximity). That heuristic proved unreliable: most of the 138 turned out to be genuine, substantive, on-topic GSD-III papers never actually documented as exclusions anywhere. This is the first of three corrective batches individually re-reviewing all 138, sorted by year. Of this batch's 46 candidates (1959-1984): 11 got a dedicated page, 6 were folded into an existing hub page's body as additional cited evidence rather than given a separate page, 10 were confirmed genuine exclusions not previously catalogued (added to [Corpus Excluded Papers](Corpus-Excluded-Papers)), and 19 were confirmed as already-catalogued genuine exclusions whose PMID had simply never been recorded (added to the existing catalog entries, no new pages).
+- [Di Sant'Agnese 1959](Di-SantAgnese-1959-Generalized-Glycogenosis-Cardiac-Type) — distinguishes GSD-III's mild myocardial glycogen excess from GSD-II's fatal cardiac type
+- [Iida 1965](Iida-1965-Limit-Dextrinosis-Lowered-G6Pase) — limit dextrinosis case with lowered glucose-6-phosphatase activity
+- [Tokatli 1967](Tokatli-1967-Combined-Debrancher-G6Pase-Deficiency-Myopathy) — combined hepatic G6Pase and muscle debrancher deficiency with McArdle-like myopathy
+- [Moses 1968](Moses-1968-Erythrocyte-Glycogen-Metabolism-GSDIII) — active glycogen synthesis/degradation enzymology demonstrated in GSD-III erythrocytes
+- [Van Creveld 1968](Van-Creveld-1968-Debranching-Enzyme-Leucocytes-Genetic-Study) — leucocyte debranching-enzyme genetic study, GSD type 3
+- [Chibisov 1975](Chibisov-1975-Liver-Tissue-Glycogen-Metabolism-Study) — liver-tissue glycogen metabolism confirms absent debrancher activity, anomalous glycogen shared with erythrocytes
+- [Schaub 1975](Schaub-1975-Incidence-GSD-German-Federal-Republic) — GSD-III markedly under-represented in a German national incidence survey
+- [Leont'ev 1978](Leontev-1978-Serum-Lipoproteins-Generalized-GSDIII) — elevated serum lipoproteins in generalized-form GSD-III, normalizing with clinical improvement
+- [Faugère 1979](Faugere-1979-Type-III-Glycogenosis-Multicore-Structures) — infantile GSD-III co-occurring with multicore myopathy as two distinct entities
+- [Olarte 1979](Olarte-1979-Debrancher-Deficiency-Neuromuscular-Disorder-Five-Adults) — 5-adult cohort argues debrancher-deficiency myopathy is under-recognized, not rare
+- [Hernández-Pando 1983](Hernandez-Pando-1983-Amylo-Glucosidase-Deficiency-Functional-Histologic) — Mexican case with functional and histologic enzyme studies
+
 ## Corpus & Methodology
 - [Publications GSD Corpus](Publications-GSD-Corpus) — 811-record bibliographic corpus of GSD-III literature (Google Scholar/PubMed/Web of Science, 1959–2026)
 - [Corpus Curation Pipeline](Corpus-Curation-Pipeline) — three-source triangulation, needs_review/corpus_excluded quality flags, LLM-based enrichment methodology

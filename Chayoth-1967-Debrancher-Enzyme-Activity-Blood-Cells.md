@@ -35,6 +35,7 @@ PMID: [5317552](https://pubmed.ncbi.nlm.nih.gov/5317552/).
 
 ## See also
 
+- [Van Creveld 1968 — Debranching-Enzyme Activity in Leucocytes](Van-Creveld-1968-Debranching-Enzyme-Leucocytes-Genetic-Study) — overlapping leucocyte-carrier-detection tradition
 - [GSD III Functional And Enzymatic Testing](GSD-III-Functional-And-Enzymatic-Testing)
 - [GSD III Genetic And Prenatal Testing](GSD-III-Genetic-And-Prenatal-Testing)
 - [Publications GSD Corpus](Publications-GSD-Corpus)

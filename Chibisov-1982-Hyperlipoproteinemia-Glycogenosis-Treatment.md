@@ -32,6 +32,7 @@ PMID: [6951139](https://pubmed.ncbi.nlm.nih.gov/6951139/).
 
 ## See also
 
+- [Chibisov 1975 — Liver-Tissue Glycogen Metabolism Study](Chibisov-1975-Liver-Tissue-Glycogen-Metabolism-Study) — same lead author, earlier single-patient biochemical study
 - [Lipid Metabolism In GSD III](Lipid-Metabolism-In-GSD-III)
 - [Publications GSD Corpus](Publications-GSD-Corpus)
 - [GSD-III](GSD-III)

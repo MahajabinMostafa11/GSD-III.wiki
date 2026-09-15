@@ -42,7 +42,9 @@ Distinct again from misdiagnosis and recall imprecision: some records' stored `a
 
 ## Papers read but too thin on GSD-III specifically to synthesize
 
-A fourth, distinct category from misdiagnosis, recall imprecision, and abstract quality: some records are genuinely, correctly about GSD-III, but GSD-III is such a minor or incidental part of the paper (a single comparator patient among a series primarily about other conditions, a passing mention in a broad multi-subtype review, or an abstract truncated before any GSD-III-specific content) that no single-paper claim can honestly be extracted. 113 such records have surfaced so far. This differs from recall imprecision: these papers are correctly about glycogen storage disease, just not substantively about GSD-III specifically. The full per-paper list is on [Corpus Excluded Papers](Corpus-Excluded-Papers).
+A fourth, distinct category from misdiagnosis, recall imprecision, and abstract quality: some records are genuinely, correctly about GSD-III, but GSD-III is such a minor or incidental part of the paper (a single comparator patient among a series primarily about other conditions, a passing mention in a broad multi-subtype review, or an abstract truncated before any GSD-III-specific content) that no single-paper claim can honestly be extracted. 123 such records have surfaced so far. This differs from recall imprecision: these papers are correctly about glycogen storage disease, just not substantively about GSD-III specifically. The full per-paper list is on [Corpus Excluded Papers](Corpus-Excluded-Papers).
+
+**Correction (2026-09-15)**: a batch of 10 records added to this category during the Group-B heuristic-exclusion re-review (see `log_GSD-III.md`) were found by individually reading each abstract/title, not by the loose text-matching heuristic that produced false positives elsewhere in this project — see that log entry for the full account of the bug this re-review corrects.
 
 This page is marked `hub: true`: pages carrying a citation-scaling note link here, and this page is not expected to individually link back to each one — see the Index for the full page catalog.
 

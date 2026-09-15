@@ -10,7 +10,7 @@ evidence: C
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-14
+updated: 2026-09-15
 ---
 
 # GSD-III Genetic And Prenatal Testing
@@ -19,6 +19,7 @@ Genetic testing — targeted at first, exome-wide more recently — is now the p
 
 ## Genetic and molecular testing
 
+- **Ungar, Rieth & Endres 1984** (PMID 6236913, *Clinical Chemistry*): developed a simple amylo-1,6-glucosidase assay in erythrocytes specifically to detect GSD-III heterozygote carriers — an erythrocyte-based parallel to Chayoth 1967's leukocyte-based carrier-detection approach above, and one of this corpus's earliest carrier-screening methods papers; no abstract survives in this corpus, so no further methodological detail is recorded here.
 - **Bao, Shen & Chen 1997** (*Human Mutation*, PMID 8990006): identified 4529insA/Y1510X, the first disease-causing AGL mutation ever found, in a fatal pediatric GSD-IIIa case — confirmed pathogenic (rather than a benign polymorphism) by its absence from 20 controls and 18 other GSD-III patients — the historical starting point for direct-sequencing-based GSD-III diagnosis, a year before the linkage-based alternative below.
 - **Bao, Liu & Shen 1997** (*Journal of Medical Genetics*): identified three polymorphic AGL markers — −10G/A (heterozygosity 0.50) and 2001+8C/T (heterozygosity 0.46), both highly informative, plus a less informative 3199C/T/P1067S (0.26) — validated in two GSD-III families, enabling linkage-based carrier detection and prenatal diagnosis even without knowing the disease-causing mutation.
 - **Brown, De Barsy & Chen 1990** (*Journal of Pediatrics*): a 41-patient immunoblot survey found debrancher protein absent or greatly reduced in classic GSD-IIIA/IIIB (31 IIIA, 4 IIIB, 3 unknown) but nearly normal in the rarer IIID subtype (n=3, isolated transferase deficiency) — distinguishing IIID immunochemically from the rest of the spectrum — and detectable equally in accessible tissues (skin fibroblasts, lymphoblastoid cells, lymphocytes), with parents of affected patients showing intermediate, carrier-consistent protein levels.

@@ -9,7 +9,7 @@ evidence: C
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-14
+updated: 2026-09-15
 ---
 
 # GSD-III Hepatic Adenoma And HCC Risk
@@ -18,6 +18,7 @@ Liver-cancer risk in GSD-III is real, but comparatively modest, and became more 
 
 ## The core evolving picture
 
+- **Shimizu, Miyazaki & Sakurabayashi 1982** (PMID 6300490, *Nihon Shokakibyo Gakkai Zasshi*): one of the earliest reports in this corpus of primary liver cancer complicating GSD-III, in an adult with established liver cirrhosis — predates the Trioche/Demo lineage below by 15 and 25 years respectively; no abstract survives in this corpus, so no further clinical detail is recorded here.
 - **[Trioche 1997](Trioche-1997-Hepatocellular-Adenomas-GSD-I-III)** (43 patients, cited 221 times): 25% had hepatic adenomas; **no malignant transformation observed** during follow-up. Yearly ultrasound + alpha-fetoprotein surveillance still recommended.
 - **[Demo 2007](Demo-2007-GSDIII-Hepatocellular-Carcinoma)** (45-patient series, a decade later, partially overlapping authorship via Y.T. Chen): **2 of 45 patients with confirmed HCC**, cirrhosis present in every HCC case. Genuine risk, no reliable biomarker yet to monitor for it.
 - **[Weinstein 2008](Weinstein-2008-Liver-Transplantation-GSD)**: liver pathology is **"not the major source of morbidity"** in GSD-IIIa relative to GSD-I/IV — only 2 of 44 reviewed pediatric GSD liver-transplant cases were GSD-III at all.

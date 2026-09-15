@@ -10,7 +10,7 @@ evidence: C
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-14
+updated: 2026-09-15
 ---
 
 # GSD-III Cardiomyopathy Prevalence And Progression
@@ -19,6 +19,8 @@ Cardiac involvement in GSD-III consistently tracks with the GSD-IIIa/IIId (both-
 
 ## Large natural-history and comparative cohorts
 
+- **[Di Sant'Agnese 1959](Di-SantAgnese-1959-Generalized-Glycogenosis-Cardiac-Type)**: the earliest source in this corpus to draw an explicit cardiac-severity contrast with GSD-II — myocardial glycogen excess in two of Cori's GSD-III (limit dextrinosis) cases was under 5% of wet weight with no clinical cardiac symptoms, well below the fatal accumulation seen in the generalized cardiac (GSD-II) type. A useful historical baseline against which the cohorts below establish that GSD-III cardiac involvement, while typically milder than GSD-II's, is nonetheless real and progressive with age.
+- **Brooks, Alleyne & Miller 1972** (PMID 4262699, *British Heart Journal*): one of the earliest reports in this corpus to document substantial cardiac involvement in GSD-III specifically, predating the Ben-David 1986 cohort below by over a decade; no abstract survives in this corpus, so no further clinical detail is recorded here.
 - **Ben-David, Moses & Wanderman 1986**: 16 patients, 15/16 had ECG or echo cardiomyopathy evidence.
 - **Moses, Wanderman & Frydman 1989**: 20 patients, 17/20 had subclinical cardiac involvement by ECG, but only 2/20 had cardiomegaly visible on plain X-ray — echo/ECG, not chest film, is the necessary screening tool.
 - **Odièvre & Labrune 1991**: in 18 patients, only echocardiography (not exam/ECG/enzymes) found cardiomyopathy, in 5/16 tested.

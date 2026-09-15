@@ -34,6 +34,7 @@ This case series is an early demonstration that the biochemical phenotype of GSD
 DOI: [10.1016/0009-8981(76)90250-3](https://doi.org/10.1016/0009-8981(76)90250-3) · PMID: [1061645](https://pubmed.ncbi.nlm.nih.gov/1061645/).
 
 ## See also
+- [Chibisov 1975 — Liver-Tissue Glycogen Metabolism Study](Chibisov-1975-Liver-Tissue-Glycogen-Metabolism-Study) — same lead author, earlier single-patient biochemical study
 - [Popova 1976 — Liver Glycogen Metabolism Disorder in Type III Glycogenosis](Popova-1976-Liver-Metabolism-Glycogenosis)
 - [Chibisov 1982](Chibisov-1982-Hyperlipoproteinemia-Glycogenosis-Treatment) — same lead author, later report on hyperlipoproteinemia treatment
 - [AGL Gene Structure And Cloning](AGL-Gene-Structure-And-Cloning)

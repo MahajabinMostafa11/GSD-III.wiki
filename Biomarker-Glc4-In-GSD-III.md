@@ -9,7 +9,7 @@ evidence: C
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-14
+updated: 2026-09-15
 ---
 
 # Glc4 (Urinary Tetraglucoside) As A GSD-III Biomarker
@@ -19,6 +19,7 @@ Urinary glucose tetrasaccharide (Glc4), an established [GSD-II (Pompe disease)](
 ## Origin and methodology
 
 - **Lundblad, Lundsten & Svensson 1978** (*European Journal of Biochemistry*): the original structural characterization of the urinary tetrasaccharide in GSD-II and GSD-III patients — the chemical discovery this thread's later clinical papers build on. A follow-up structural study by the same group isolated further, larger glucose-only oligosaccharides beyond Glc4 itself (3 species from GSD-II urine, 4 from GSD-III urine, including a partially-characterized branched heptasaccharide), all built from α1→4 and α1→6 linked glucose consistent with a glycogen origin — but with a genuine anomaly: the observed density of α1→6 branch-point linkages was *higher* than expected from glycogen's generally assumed branching frequency, an unresolved structural puzzle. Glc4 is therefore one member of a family of branched glycogen-derived oligosaccharides shed in urine, not an isolated compound.
+- **Ng, McLaren & Roe 1980** (PMID 6934040, *Clinical Chemistry*): reported an abnormal urinary oligosaccharide pattern in GSD-III patients, two years after Lundblad 1978's structural characterization above — an independent clinical-chemistry confirmation of the same basic observation, an abnormal glucose-oligosaccharide signature in GSD-III urine, that this entire biomarker thread builds on; no abstract survives in this corpus, so no further methodological detail is recorded here.
 - **[Goudriaan, Van Der Ploeg & Van Gelder 2012](Goudriaan-2012-Glc4-UPLC-MS-Assay-Validation)** (*Clinical Chemistry*): developed and validated the UPLC-MS/MS assay (linear to 1500 μmol/L, limit of quantification 2.8 μmol/L, interference-free from the M4 isomer) and age-dependent reference ranges in 116 controls, where mean Glc4 fell from 8.9 to 1.0 mmol/mol creatinine with age. An important scope caveat: Glc4 is markedly elevated in GSD-II/Pompe disease too (39.4–10.3 mmol/mol creatinine across age groups in 66 untreated patients, far above the control range) — it is a general glycogen-turnover marker, not GSD-III-specific, so elevated Glc4 alone does not distinguish GSD-III from other glycogen storage diseases.
 
 ## Clinical evidence

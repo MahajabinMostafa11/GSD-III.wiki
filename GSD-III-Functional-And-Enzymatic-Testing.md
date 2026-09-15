@@ -9,7 +9,7 @@ evidence: C
 hub: true
 lifecycle: stable
 sources: ["raw sources/publications_gsd.json"]
-updated: 2026-09-14
+updated: 2026-09-15
 ---
 
 # GSD-III Functional And Enzymatic Testing
@@ -25,6 +25,7 @@ Before genetic testing existed, GSD-III diagnosis and carrier detection relied o
 
 ## Enzyme-activity assays and carrier detection
 
+- **Whelan & Taylor 1966** (PMID 5221002, *Archives of Biochemistry and Biophysics*): developed the new chromogenic substrate this corpus's earliest amylo-1,6-glucosidase detection methods build on, applying it directly to the study of GSD-III — a year before Chayoth 1967's leukocyte-carrier application below; no abstract survives in this corpus, so no further methodological detail is recorded here.
 - **Chayoth, Steinitz & Moses 1967**: the earliest diagnostic paper in this corpus — leukocyte debrancher activity could separate heterozygous carriers from normal individuals, decades before genetic testing, with confirmed carriers showing roughly **50% of normal activity** (consistent with simple autosomal-recessive gene dosage); separation was cleaner in leukocytes than erythrocytes, and with the U-¹⁴C-glucose incorporation method rather than the phosphorylase-limit-dextrin method.
 - **Huijing, Obbink & Van Creveld**: tested leukocyte activity in 31 relatives and found **all values within the normal range**, explicitly concluding heterozygotes could not be detected this way — a **direct contradiction** of Chayoth 1967 this wiki does not resolve.
 - **Janse, Van Diggelen & Smit 1985**: identified why debrancher deficiency had been difficult to detect in cultured fibroblasts — acid alpha-glucosidase (the GSD-II enzyme) independently hydrolyzes the same limit-dextrin substrate, masking the true deficiency — and developed a method to remove that interference, restoring clear patient/control discrimination (with carriers showing intermediate values, echoing Chayoth 1967's gene-dosage pattern by an independent method and tissue) and enabling reliable fibroblast-based and prenatal testing.
